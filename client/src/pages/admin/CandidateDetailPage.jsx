@@ -2739,7 +2739,7 @@ const getStoredAdminUser = () => {
                         </div>
                         <div className="flex-1 overflow-y-auto p-5 space-y-4">
                             <div className="rounded-xl border border-indigo-100 bg-indigo-50 px-3.5 py-3 text-sm text-indigo-900">
-                                The candidate must complete this AI interview within 24 hours of forwarding. {recordingOff ? 'MCQ and chat' : 'MCQ, chat, and video'} run together based on the job settings.
+                                The candidate must complete this AI interview by the time set below. {recordingOff ? 'MCQ and chat' : 'MCQ, chat, and video'} run together based on the job settings.
                             </div>
                             <div>
                                 <label className={labelCls}>MCQ Questions</label>

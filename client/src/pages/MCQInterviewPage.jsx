@@ -7,6 +7,17 @@ import { useRecordingOff } from '../hooks/useDemoConfig';
 import { API_BASE } from '../api/apiBase';
 import { dashboardPath } from '../utils/dashboardPath';
 
+// The page after this round. The counts are read from the top level of the interview's
+// details, where every kind of interview has them.
+const pageAfterMcq = (interviewId, details) => {
+    const assignment = details?.assignment;
+    if (Number(details?.questionCount ?? 0) > 0) return `/chat/${interviewId}?autostart=1`;
+    if (Number(details?.videoQuestionCount ?? 0) > 0 && assignment?.videoRoundEnabled !== false) return `/record/${interviewId}`;
+    return assignment?.applicationId
+        ? (assignment.redirectRoute || `/candidate/interview-invite/${assignment.applicationId}`)
+        : `/report/${interviewId}`;
+};
+
 function MCQInterviewPage() {
     const { interviewId } = useParams();
     const navigate = useNavigate();
@@ -14,7 +25,7 @@ function MCQInterviewPage() {
     const [questions, setQuestions] = useState([]);
     const [currentIndex, setCurrentIndex] = useState(0);
     const [answers, setAnswers] = useState({}); // { questionIndex: selectedOptionIndex }
-    const [interviewMeta, setInterviewMeta] = useState(null);
+    const [details, setDetails] = useState(null);
     const [hasStarted, setHasStarted] = useState(searchParams.get('autostart') === '1');
     const [isTerminated, setIsTerminated] = useState(false);
     const [terminationReason, setTerminationReason] = useState("");
@@ -124,17 +135,11 @@ function MCQInterviewPage() {
 
                 const mcqQs = res.data.mcqQuestions || [];
                 setQuestions(mcqQs);
-                setInterviewMeta(res.data.assignment || null);
+                setDetails(res.data);
 
                 // If already completed or no questions, move to next round
                 if (res.data.assignment?.mcqCompleted || mcqQs.length === 0) {
-                    const chatCount = Number(res.data.questionCount ?? 0);
-                    const videoCount = Number(res.data.videoQuestionCount ?? 0);
-                    if (chatCount > 0) navigate(`/chat/${interviewId}?autostart=1`);
-                    else if (videoCount > 0 && res.data.assignment?.videoRoundEnabled !== false) navigate(`/record/${interviewId}`);
-                    else navigate(res.data.assignment?.applicationId
-                        ? (res.data.assignment.redirectRoute || `/candidate/interview-invite/${res.data.assignment.applicationId}`)
-                        : `/report/${interviewId}`);
+                    navigate(pageAfterMcq(interviewId, res.data));
                     return;
                 }
             } catch (err) {
@@ -210,20 +215,10 @@ function MCQInterviewPage() {
                 }
             }
 
-            const chatCount = Number(interviewMeta?.questionCount ?? 0);
-            const videoCount = Number(interviewMeta?.videoQuestionCount ?? 0);
-            if (chatCount > 0) {
-                // Stay in fullscreen — chat page will auto-start
-                navigate(`/chat/${interviewId}?autostart=1`);
-            } else if (videoCount > 0 && interviewMeta?.videoRoundEnabled !== false) {
-                // Keep fullscreen active — video round will detect it and start automatically
-                navigate(`/record/${interviewId}`);
-            } else {
-                if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-                navigate(interviewMeta?.applicationId
-                    ? (interviewMeta.redirectRoute || `/candidate/interview-invite/${interviewMeta.applicationId}`)
-                    : `/report/${interviewId}`);
-            }
+            // Stay in full screen for the next round, which then starts by itself.
+            const next = pageAfterMcq(interviewId, details);
+            if (!/^\/(chat|record)\//.test(next) && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+            navigate(next);
         } catch (err) {
             console.error(err);
             toast(err.response?.data?.error || 'Failed to submit results', 'error', 6000);

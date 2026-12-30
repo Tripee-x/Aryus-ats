@@ -35,7 +35,7 @@ export default function PaginationBar({
             <div className="flex flex-wrap items-center gap-3 sm:gap-4">
                 <span className="font-semibold text-slate-800 text-sm tracking-tight">
                     {totalItems > 0
-                        ? `${start}–${end} of ${totalItems} ${itemLabel}`
+                        ? `${start}–${end} of ${totalItems} ${totalItems === 1 ? itemLabel.replace(/ies$/, 'y').replace(/s$/, '') : itemLabel}`
                         : `0 ${itemLabel}`}
                 </span>
 

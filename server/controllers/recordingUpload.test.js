@@ -14,6 +14,7 @@ const interview = { id: 'i1', candidateId: 'cand-1', jobRole: 'QA', videoQuestio
 stub('../utils/prismaClient', {
     interview: { findUnique: async () => interview, update: async ({ data }) => { saved = JSON.parse(data.videoRounds); } },
     interviewAssignment: { findFirst: async () => null },
+    mockInterview: { findFirst: async () => null },
 });
 stub('../config/cloudinary', { uploader: { upload: async () => { throw new Error('not configured'); } } });
 const groq = require('../services/groq');

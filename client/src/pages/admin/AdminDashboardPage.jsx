@@ -159,7 +159,7 @@ function PipelineColumnChart({ pipeline, onBarClick }) {
                             borderTop: f === 1 ? '1.5px solid #e2e8f0' : '1px solid #f1f5f9', zIndex: 0,
                         }} />
                     ))}
-                    <div style={{ display: 'flex', alignItems: 'flex-end', gap: 10, height: '100%', position: 'relative', zIndex: 1 }}>
+                    <div className="flex items-end gap-1 sm:gap-2.5 h-full relative z-[1]">
                         {PIPELINE_STAGES.map((s, i) => {
                             const v     = values[i];
                             const pct   = (v / max) * 100;
@@ -174,7 +174,7 @@ function PipelineColumnChart({ pipeline, onBarClick }) {
                                     onMouseEnter={() => !empty && setHovered(s.key)}
                                     onMouseLeave={() => setHovered(null)}
                                     style={{
-                                        flex: 1, display: 'flex', flexDirection: 'column',
+                                        flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column',
                                         alignItems: 'center', justifyContent: 'flex-end',
                                         height: '100%', gap: 4,
                                         cursor: empty ? 'default' : 'pointer',
@@ -213,13 +213,14 @@ function PipelineColumnChart({ pipeline, onBarClick }) {
                         })}
                     </div>
                 </div>
-                <div className="flex gap-2.5 mt-2 pt-2 border-t border-slate-100">
+                {/* Same gaps as the bars above; on a phone the names stand upright so all of them fit. */}
+                <div className="flex gap-1 sm:gap-2.5 mt-2 pt-2 border-t border-slate-100">
                     {PIPELINE_STAGES.map((s, i) => (
-                        <div key={s.key} style={{ flex: 1, textAlign: 'center' }}>
-                            <span style={{
+                        <div key={s.key} className="flex-1 min-w-0 flex justify-center">
+                            <span className="max-sm:[writing-mode:vertical-rl] whitespace-nowrap" style={{
                                 fontSize: '0.6rem', fontWeight: 700, fontFamily: CHART_FONT,
                                 color: values[i] > 0 ? s.label_c : '#cbd5e1',
-                                lineHeight: 1.3, display: 'block',
+                                lineHeight: 1.3,
                             }}>
                                 {s.label}
                             </span>

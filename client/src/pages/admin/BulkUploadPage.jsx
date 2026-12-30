@@ -532,8 +532,8 @@ export function BulkUploadPanel({ initialJobId = '', onJobChange }) {
                                     : readyRows.length === 0
                                         ? 'No candidates ready to upload'
                                         : needsPhone
-                                            ? `Upload ${readyRows.length} candidates for AI screening`
-                                            : `Upload & score ${readyRows.length} candidates`}
+                                            ? `Upload ${readyRows.length} ${readyRows.length === 1 ? 'candidate' : 'candidates'} for AI screening`
+                                            : `Upload & score ${readyRows.length} ${readyRows.length === 1 ? 'candidate' : 'candidates'}`}
                         </button>
                     </div>
                 </div>
@@ -546,12 +546,12 @@ export function BulkUploadPanel({ initialJobId = '', onJobChange }) {
                             {phase === 'progress' ? (
                                 <>
                                     <FontAwesomeIcon icon={faSpinner} spin className="text-indigo-600" />
-                                    <span className="text-sm text-slate-600">Scoring {processedCount} of {items.length} candidates...</span>
+                                    <span className="text-sm text-slate-600">Scoring {processedCount} of {items.length} {items.length === 1 ? 'candidate' : 'candidates'}...</span>
                                 </>
                             ) : (
                                 <>
                                     <FontAwesomeIcon icon={faCircleCheck} className="text-emerald-600" />
-                                    <span className="text-sm text-slate-600 font-semibold">Batch complete — {items.length} candidates processed.</span>
+                                    <span className="text-sm text-slate-600 font-semibold">Batch complete — {items.length} {items.length === 1 ? 'candidate' : 'candidates'} processed.</span>
                                 </>
                             )}
                             {items.some((i) => i.status === 'failed' && i.applicationId) && (

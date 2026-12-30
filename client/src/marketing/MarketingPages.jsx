@@ -120,7 +120,7 @@ export function AboutPage(){return <><PageHero compact eyebrow="About Ats" title
 export function CareersRedirect(){return <Navigate to="/jobs" replace/>}
 
 export function LegalPage({ type }) {
-  const { demoMode, notice } = useDemoConfig();
+  const { demoMode, notice, recordingOff } = useDemoConfig();
   const isPrivacy = type === 'privacy';
   return <section className="mk-legal"><span className="mk-eyebrow">Legal</span><h1>{isPrivacy ? 'Privacy' : 'Terms of use'}</h1><p className="mk-legal-date">Last updated: December 29, 2026</p><article>
     <p>This site is a demonstration of a personal project. It is not operated by a company, it is not a commercial service, and this page is a plain description rather than a contract.</p>
@@ -129,9 +129,10 @@ export function LegalPage({ type }) {
       <h2>Do not enter real personal data</h2>
       <p>Use made-up details and a sample resume. Demo accounts are shared, so other visitors can see what you enter.</p>
       <h2>What is stored</h2>
-      <p>What you type or upload is saved in the application’s database and file storage: account name and email, a hashed password, resumes, applications, notes, and interview answers and recordings. Your browser keeps a sign-in token and your basic profile in local storage until you log out.</p>
+      <p>What you type or upload is saved in the application’s database and file storage: account name and email, a hashed password, resumes, applications, notes, and interview answers{recordingOff ? '' : ' and recordings'}. Your browser keeps a sign-in token and your basic profile in local storage until you log out.</p>
       <h2>Who else receives it</h2>
-      <p>When AI features are switched on, resume text, job descriptions and interview answers are sent to the AI provider that processes them. Pages load fonts from Google, and video interviews load a face-detection model from the jsDelivr CDN.</p>
+      <p>When AI features are switched on, resume text, job descriptions and interview answers are sent to the AI provider that processes them. Pages load fonts from Google{recordingOff ? '' : ', and video interviews load a face-detection model from the jsDelivr CDN'}.</p>
+      {recordingOff && <p>In this demo your camera and microphone are not used, and no picture or sound is recorded.</p>}
     </> : <>
       <h2>Using the site</h2>
       <p>You are welcome to explore it. Please do not upload real resumes, other people’s information or anything unlawful, and do not try to disrupt it for other visitors.</p>

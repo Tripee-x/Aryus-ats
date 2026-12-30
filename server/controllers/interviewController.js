@@ -28,10 +28,11 @@ const {
     canRevealMcqAnswers, questionsForReport,
 } = require('../utils/mcq');
 const { isStaffUser } = require('../utils/publicJob');
+const {
+    CHAT_VIDEO_NEXT_MESSAGE, CHAT_COMPLETE_MESSAGE, CHAT_COMPLETION_MESSAGES,
+    isChatRoundComplete, isVideoRoundComplete, completeMockIfDone,
+} = require('../utils/interviewRounds');
 const MIN_UPLOAD_BYTES = 1024;
-const CHAT_VIDEO_NEXT_MESSAGE = "Thanks for the responses. Please proceed to the video round when you're ready.";
-const CHAT_COMPLETE_MESSAGE = "Thanks for your responses. Your AI assessment has been submitted for review.";
-const CHAT_COMPLETION_MESSAGES = [CHAT_VIDEO_NEXT_MESSAGE, CHAT_COMPLETE_MESSAGE];
 const REPORT_STAFF_ROLES = ['hr_admin', 'super_admin', 'recruitment_manager'];
 // Whisper sometimes emits bracketed labels or punctuation for silence/noise.
 const WHISPER_SILENCE_ARTIFACTS = /^\s*(\[.*?\]|<.*?>|\.{1,3}|\(.*?\))\s*$/i;
@@ -91,35 +92,6 @@ const parseQuestionSlots = (raw) => {
             videoSlots: Array.isArray(p.videoSlots) ? p.videoSlots : []
         };
     } catch { return { chatSlots: [], videoSlots: [] }; }
-};
-
-const getCompletedVideoRounds = (interview) => {
-    const rounds = safeParseArray(interview?.videoRounds);
-    return rounds.filter((round) => round && (round.transcript || round.videoPath));
-};
-
-const isChatRoundComplete = (interview) => {
-    if (!interview) return false;
-
-    const totalQuestions = Number(interview.questionCount ?? 0);
-    if (totalQuestions <= 0) {
-        return true;
-    }
-
-    const transcript = safeParseArray(interview.chatTranscript);
-    const lastAiMessage = [...transcript].reverse().find((item) => item?.sender === 'ai');
-    return CHAT_COMPLETION_MESSAGES.includes(lastAiMessage?.text);
-};
-
-const isVideoRoundComplete = (interview) => {
-    if (!interview) return false;
-
-    const totalRounds = Number(interview.videoQuestionCount ?? 0);
-    if (totalRounds <= 0) {
-        return true;
-    }
-
-    return getCompletedVideoRounds(interview).length >= totalRounds;
 };
 
 const getApplicationForInterviewNotification = async (applicationId) => {
@@ -302,7 +274,7 @@ const reportMatchesVideoRounds = (reportRounds, completedRounds) => {
 };
 
 // Whether GET /report must (re)generate: no usable report yet, the video rounds changed,
-// or the MCQ score is not folded in yet. A failed generation (generation_failed) is only
+// the MCQ score is not folded in yet, or a mock's chat went on after it. A failed generation (generation_failed) is only
 // retried on an explicit request. Older reports have no such flag and are recognised
 // by the fallback summary groq.generateReport writes when the model call fails.
 const FAILED_REPORT_SUMMARY = 'AI analysis failed.';
@@ -310,10 +282,11 @@ const isFailedReport = (report) => Boolean(
     report && (report.generation_failed === true
         || (typeof report.summary === 'string' && report.summary.startsWith(FAILED_REPORT_SUMMARY)))
 );
-const reportNeedsGeneration = ({ report, videoRounds, hasMcq, wantsRetry }) => {
+const reportNeedsGeneration = ({ report, videoRounds, hasMcq, wantsRetry, chatChanged }) => {
+    if (report && chatChanged) return true;
     if (isFailedReport(report)) return Boolean(wantsRetry);
     if (!report || !reportMatchesVideoRounds(report.video_round_ratings, videoRounds)) return true;
-    return Boolean(hasMcq && report.mcq_score === undefined);
+    return Boolean(hasMcq && report.mcq_score == null);
 };
 
 // The resume as an AI interviewer may see it: no contact details, first name only.
@@ -554,6 +527,7 @@ const chat = async (req, res) => {
             };
             const assignmentContext = await getInterviewAssignmentContext(interviewId, updatedInterview);
             await completeAiRoundIfDone(assignmentContext, updatedInterview);
+            if (!assignmentContext) await completeMockIfDone(prisma, await prisma.mockInterview.findFirst({ where: { interviewId } }), updatedInterview);
             return res.json({
                 reply: completionMessage,
                 complete: !hasVideoRound,
@@ -1106,7 +1080,12 @@ const getReport = async (req, res) => {
         // A report whose generation failed is kept until the viewer asks for a retry
         // (?retry=1); regenerating it on every view would pay for a model call each time.
         const wantsRetry = ['1', 'true'].includes(String(req.query?.retry ?? ''));
-        if (reportNeedsGeneration({ report, videoRounds, hasMcq, wantsRetry })) {
+        // A candidate can open a mock's report between two rounds. It notes how many chat answers it
+        // covers; one from before that note existed covers the chat only if it scored it.
+        const chatAnswers = transcript.filter(m => m.sender === 'user').length;
+        const chatChanged = Boolean(mockInterview) && hasChat
+            && (report?.chat_answers ?? (report?.chat_score == null ? 0 : chatAnswers)) !== chatAnswers;
+        if (reportNeedsGeneration({ report, videoRounds, hasMcq, wantsRetry, chatChanged })) {
             const { chatSlots, videoSlots } = parseQuestionSlots(interview.sampleQuestions);
             const allHRQuestions = [...chatSlots, ...videoSlots];
             report = await generateReport(interview.jobRole, transcript, videoRounds, {
@@ -1115,6 +1094,7 @@ const getReport = async (req, res) => {
                 mcqResults: hasMcq ? mcqResults : null,
                 mcqScore
             });
+            if (mockInterview && report) report = { ...report, chat_answers: chatAnswers };
 
             await prisma.interview.update({
                 where: { id },
@@ -1126,6 +1106,8 @@ const getReport = async (req, res) => {
         if (isFailedReport(report) && (!report.generation_failed || report.score != null)) {
             report = { ...report, generation_failed: true, score: null };
         }
+
+        await completeMockIfDone(prisma, mockInterview, interview);
 
         // Mock interviews are self-serve practice with per-candidate questions, so the
         // owning candidate gets the answer key back once their own attempt is graded.
@@ -1296,6 +1278,7 @@ const submitVideoRound = async (req, res) => {
                     where: { id: interviewId },
                     data: { videoRounds: JSON.stringify(rounds) }
                 });
+                if (!assignmentContext) await completeMockIfDone(prisma, await prisma.mockInterview.findFirst({ where: { interviewId } }), { ...interview, videoRounds: JSON.stringify(rounds) });
             }
             return res.json({
                 complete: true,
@@ -1385,8 +1368,10 @@ const getInterviewDetails = async (req, res) => {
                 redirectRoute: assignmentContext.redirectRoute
             } : mockInterview ? {
                 mcqCompleted,
-                chatCompleted: false,
-                videoCompleted: false,
+                chatCompleted: isChatRoundComplete(interview),
+                videoCompleted: isVideoRoundComplete(interview),
+                questionCount: interview.questionCount ?? 10,
+                videoQuestionCount: interview.videoQuestionCount ?? 5,
                 videoRoundEnabled: JSON.parse(mockInterview.rounds || '[]').includes('video'),
                 isMock: true
             } : null,
@@ -1408,12 +1393,13 @@ const submitMcqResults = async (req, res) => {
         if (alreadySubmitted(interview.mcqResults)) {
             return res.status(409).json({ error: 'MCQ answers were already submitted for this interview.' });
         }
-        const { questions } = await loadMcqQuestions(interviewId, interview);
+        const { questions, mockInterview } = await loadMcqQuestions(interviewId, interview);
         const results = gradeMcq(questions, selectedFrom(req.body));
         await prisma.interview.update({ where: { id: interviewId }, data: { mcqResults: JSON.stringify(results) } });
         const updatedInterview = { ...interview, mcqResults: JSON.stringify(results) };
         const assignmentContext = await getInterviewAssignmentContext(interviewId, updatedInterview);
         await completeAiRoundIfDone(assignmentContext, updatedInterview);
+        await completeMockIfDone(prisma, mockInterview, updatedInterview);
         res.json({ message: 'MCQ results saved successfully', ...candidateSubmitResponse(results) });
     } catch (err) {
         res.status(500).json({ error: err.message });

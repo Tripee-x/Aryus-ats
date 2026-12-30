@@ -4,6 +4,7 @@ const { generateMockMCQs, parseMockJDText, isRateLimitError, QUOTA_LIMIT_MESSAGE
 const { decrypt } = require('../utils/encryption');
 const prisma = require('../utils/prismaClient');
 const { isDemoMode, isDemoError, sendDemoError } = require('../services/demo/config');
+const { nextMockRound, completeMockIfDone } = require('../utils/interviewRounds');
 const { shuffleOptions, stripAnswers, stripAnswersJson } = require('../utils/mcq');
 
 // A mock row as a candidate may see it: the stored MCQ bank without correctOption or
@@ -170,7 +171,7 @@ const startMock = async (id, candidateId, res) => {
         const mock = await prisma.mockInterview.findUnique({ where: { id } });
         if (!mock) return res.status(404).json({ error: 'Mock interview not found' });
         if (mock.candidateId !== candidateId) return res.status(403).json({ error: 'Forbidden' });
-        if (mock.status === 'active' && mock.interviewId) {
+        if (mock.interviewId) {
             return res.status(400).json({ error: 'Interview already started', interviewId: mock.interviewId, status: mock.status });
         }
 
@@ -336,24 +337,10 @@ const continueMockInterview = async (req, res) => {
 
         const rounds = JSON.parse(mock.rounds || '[]');
         const mcqQuestions = JSON.parse(mock.mcqQuestions || '[]');
-        const mcqResults = JSON.parse(interview.mcqResults || '[]');
-        const transcript = JSON.parse(interview.chatTranscript || '[]');
-        const videoRounds = JSON.parse(interview.videoRounds || '[]');
 
-        const mcqDone = mcqResults.length > 0;
-        const chatDone = transcript.some(m => m.sender === 'ai' && m.text?.includes("Please proceed to the video round"));
-        const videoDone = videoRounds.filter(r => r?.transcript || r?.videoPath).length >= (mock.videoCount || 1);
-
-        let nextRoute;
-        if (rounds.includes('video') && chatDone && !videoDone) {
-            nextRoute = `/record/${mock.interviewId}`;
-        } else if (rounds.includes('chat') && !chatDone) {
-            nextRoute = `/chat/${mock.interviewId}`;
-        } else if (rounds.includes('mcq') && !mcqDone) {
-            nextRoute = `/mcq/${mock.interviewId}`;
-        } else {
-            nextRoute = `/report/${mock.interviewId}`;
-        }
+        const pages = { mcq: 'mcq', chat: 'chat', video: 'record' };
+        const nextRoute = `/${pages[nextMockRound(mock, interview)] || 'report'}/${mock.interviewId}`;
+        await completeMockIfDone(prisma, mock, interview);
 
         res.json({ mockInterviewId: id, interviewId: mock.interviewId, nextRoute, mcqQuestions: stripAnswers(mcqQuestions), rounds });
     } catch (err) {

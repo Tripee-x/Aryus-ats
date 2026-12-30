@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { CandidateLayout } from '../../components/candidate/CandidateLayout';
 import { RecordingOffError, openMedia } from '../../utils/recording';
-import { useRecordingOff } from '../../hooks/useDemoConfig';
+import useDemoConfig, { useRecordingOff } from '../../hooks/useDemoConfig';
 import apiClient from '../../api/apiClient';
 import { formatISTDateTime } from '../../utils/dateUtils';
 import UnlockMockInterviewsModal from '../../components/candidate/UnlockMockInterviewsModal';
@@ -62,6 +62,7 @@ export default function CandidateSettingsPage() {
 
     // ── Live Camera Selfie States ──
     const recordingOff = useRecordingOff();
+    const { demoMode } = useDemoConfig();
     const [photoData, setPhotoData] = useState(null);
     const [photoBlob, setPhotoBlob] = useState(null);
     const [savedPhotoUrl, setSavedPhotoUrl] = useState(null);
@@ -1002,12 +1003,12 @@ export default function CandidateSettingsPage() {
                                     <p className="text-[11px] text-slate-500">Encrypted token used exclusively on your account for self-practice</p>
                                 </div>
                             </div>
-                            <button
+                            {(!demoMode || aiStatus?.isUnlocked) && <button
                                 onClick={() => setUnlockModalOpen(true)}
                                 className="px-3 py-1.5 bg-violet-50 hover:bg-violet-100 text-violet-700 font-bold rounded-xl text-xs transition-colors cursor-pointer"
                             >
                                 {aiStatus?.isUnlocked ? 'Change AI Provider' : 'Unlock Mock Interviews'}
-                            </button>
+                            </button>}
                         </div>
                         <div className="p-6">
                             {aiStatus?.isUnlocked ? (
@@ -1034,6 +1035,8 @@ export default function CandidateSettingsPage() {
                                         <div>Consent Date: <strong>{formatISTDateTime(aiStatus.activeCredential.consentTime)}</strong></div>
                                     </div>
                                 </div>
+                            ) : demoMode ? (
+                                <p className="text-xs text-slate-600">Mock interviews are free in this demo. You do not need your own AI key.</p>
                             ) : !aiStatus ? (
                                 <p className="text-xs text-slate-500">Your mock interview status could not be loaded. Please try again later.</p>
                             ) : (
