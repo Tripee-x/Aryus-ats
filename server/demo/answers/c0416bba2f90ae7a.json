@@ -1,0 +1,143 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": [
+      "Own the vendor payout service, including its Postgres schema, its deployments and its share of the",
+      "Built the daily job that matches payouts against two partner banks' settlement files; items needing manual"
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Owns a vendor payout service and built its settlement-file matching job, but end-to-end ownership of a dedicated reconciliation or settlement service is not shown."
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": [
+      "Built the daily job that matches payouts against two partner banks' settlement files; items needing manual",
+      "review fell from 3.1% to 1.2%."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "Traced a duplicate-payout incident to a retry without an idempotency key and added keys across the",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P5",
+     "value_from_resume": "Moved order events from polling to Kafka, cutting refund status delays from minutes to seconds.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted work under a financial regulation or audit; the resume mentions no compliance or audit work."
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": "Moved order events from polling to Kafka, cutting refund status delays from minutes to seconds.",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a live datastore migration without downtime; the resume shows order events moved to Kafka, not a datastore migrated."
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": [
+      "Built order and refund APIs in Node.js with TypeScript for a storefront handling 20,000 orders a day.",
+      "Built the daily job that matches payouts against two partner banks' settlement files; items needing manual"
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": [
+      "Own the vendor payout service, including its Postgres schema, its deployments and its share of the",
+      "on-call rotation.",
+      "Built order and refund APIs in Node.js with TypeScript for a storefront handling 20,000 orders a day."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": [
+      "Own the vendor payout service, including its Postgres schema, its deployments and its share of the",
+      "Built the daily job that matches payouts against two partner banks' settlement files; items needing manual"
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R5",
+     "value_from_resume": "Own the vendor payout service, including its Postgres schema, its deployments and its share of the",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Owns the payout service's Postgres schema, but no specific design, tuning, transaction or integrity work is described."
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": "Traced a duplicate-payout incident to a retry without an idempotency key and added keys across the",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": [
+      "Moved order events from polling to Kafka, cutting refund status delays from minutes to seconds.",
+      "Traced a duplicate-payout incident to a retry without an idempotency key and added keys across the"
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    }
+   ],
+   "red_flags_found": [],
+   "strengths": [
+    {
+     "rule_id": "P2",
+     "claim": "They built a daily job matching payouts to bank settlement files, and items needing manual review fell from 3.1% to 1.2%.",
+     "value_from_resume": [
+      "Built the daily job that matches payouts against two partner banks' settlement files; items needing manual",
+      "review fell from 3.1% to 1.2%."
+     ]
+    },
+    {
+     "rule_id": "R6",
+     "claim": "They traced a duplicate-payout incident to its cause and put the fix in place.",
+     "value_from_resume": "Traced a duplicate-payout incident to a retry without an idempotency key and added keys across the"
+    },
+    {
+     "rule_id": "P3",
+     "claim": "They made payouts safe to retry by adding idempotency keys across the payout API.",
+     "value_from_resume": "Traced a duplicate-payout incident to a retry without an idempotency key and added keys across the"
+    },
+    {
+     "rule_id": "P5",
+     "claim": "They moved live order events onto Kafka, cutting refund status delays from minutes to seconds.",
+     "value_from_resume": "Moved order events from polling to Kafka, cutting refund status delays from minutes to seconds."
+    },
+    {
+     "rule_id": "R3",
+     "claim": "They own a live payout service, including its deployments and a share of on-call.",
+     "value_from_resume": "Own the vendor payout service, including its Postgres schema, its deployments and its share of the"
+    }
+   ]
+  }
+ ]
+}

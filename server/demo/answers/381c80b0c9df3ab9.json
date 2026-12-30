@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They have owned Meridian Bank's nostro reconciliation service end to end since March 2024, including its Postgres schema, on-call rotation and quarterly audit evidence. Earlier they built and operated a general-ledger posting service.",
+ "domain_proximity": "Their work sits directly in this problem space: nostro reconciliation and settlement matching at a bank, and general-ledger posting at a financial services company. Transaction volumes and company scale are not stated.",
+ "craft_signals": "They rewrote matching rules in Java, cutting unmatched day-end settlement entries from 240 to under 30. They designed exactly-once handling for clearing-house resends and migrated a transaction store to PostgreSQL without downtime.",
+ "experience_profile": "They are hands-on in both jobs, about three and a half years at Coastal Financial Services and at Meridian Bank since March 2024. Both roles include on-call or pager duty.",
+ "trajectory": "They moved from Backend Engineer to Senior Engineer, and from building and operating a ledger posting service to owning a reconciliation service, including its schema, on-call and audit evidence.",
+ "hm_flag": "Ask about the duplicate posting incident: how they found the cause, what options they weighed, and why they chose their exactly-once design. The resume names the fix and postmortem but not the diagnosis."
+}

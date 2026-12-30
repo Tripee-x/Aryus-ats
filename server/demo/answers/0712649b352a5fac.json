@@ -1,0 +1,39 @@
+{
+  "chat_score": 72,
+  "summary": "The candidate is a backend engineer at Harbour Payments who looks after a settlement reconciliation service, which is close to this role. They answered all four questions with relevant, practical points. Their best answer was on safe retries, where they paired stored request keys with a daily check against the bank. Their answers were short. They did not explain how they traced the root cause of the netting delay, and they gave no specific example of working with finance. This report covers the chat round only, as there was no video round.",
+  "strengths": [
+    "They look after a settlement reconciliation service, including its Go matching engine, deployments, dashboards and pager.",
+    "They store a key and result for each request, and want a daily comparison with the bank because keys do not protect against bugs in their own code.",
+    "They named a clear cause for late netting, a planner scanning a grown breaks queue table, and fixed it by partitioning on value date.",
+    "They have a commerce background and say they can read finance ledgers, so both sides discuss the same numbers."
+  ],
+  "areas_for_improvement": [
+    "They gave the cause and the fix for the netting delay, but not the steps they took to find the cause.",
+    "Their diagnosis example was about a slow run, not a mismatch between records. Ask for an example of a true reconciliation break.",
+    "They did not say how a retry should behave when the first attempt has an unknown outcome, such as a timeout.",
+    "They listed what they look after but gave no detail on scale, incidents or design decisions.",
+    "They gave no specific example of resolving an issue with finance or operations."
+  ],
+  "hr_coverage": [
+    {
+      "question": "Tell me about a production system you owned end to end. What did owning it involve?",
+      "covered": true,
+      "note": "They named the settlement reconciliation service and listed the matching engine, deployments, dashboards and pager. They gave no further detail."
+    },
+    {
+      "question": "Describe a reconciliation break you diagnosed. How did you find the root cause?",
+      "covered": true,
+      "note": "Partly answered. They described late netting, its cause and the fix. They did not explain how they found the cause, and the example was a performance problem rather than a mismatch."
+    },
+    {
+      "question": "How do you make a retry safe when the first attempt may already have moved money?",
+      "covered": true,
+      "note": "They described keys stored with results and said they would want a daily comparison with bank records. They did not cover attempts with an unknown outcome."
+    },
+    {
+      "question": "How do you work with finance or operations teams who depend on your system?",
+      "covered": true,
+      "note": "Answered briefly. They said their commerce background lets them read finance ledgers. They gave no example and did not mention operations."
+    }
+  ]
+}

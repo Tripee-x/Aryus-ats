@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They owned a settlement service end to end and led its migration to a new datastore; earlier they built reconciliation jobs and the alerting around them. How long they held either is not stated.",
+ "domain_proximity": "Their work sits directly on settlement and reconciliation, in a platform group and a payments role. Employers, company type and transaction scale are not stated.",
+ "craft_signals": "They led a settlement service's datastore migration and built reconciliation jobs with alerting. Java, Kotlin, PostgreSQL and Kafka appear only as listed skills; no incidents, failure handling, downtime or results are described.",
+ "experience_profile": "The work reads as hands-on, with leadership of one migration and no mention of managing people. Dates, tenure and employment type are not stated for either role.",
+ "trajectory": "The titles go from Engineer to Senior Engineer, and scope from building reconciliation jobs to owning a settlement service, if the roles are listed most recent first. No dates confirm the order.",
+ "hm_flag": "Ask when and for how long they ran the settlement service, and have them walk through the datastore migration and a production break they diagnosed. The resume gives no dates, scale or incidents."
+}

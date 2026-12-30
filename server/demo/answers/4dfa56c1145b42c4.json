@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They have owned Zenith Payments' settlement reconciliation service end to end since June 2021: design, deployment, on-call and roadmap, on a platform processing 40M transactions a month. They led response for three P1 outages.",
+ "domain_proximity": "Their work sits directly in this problem space: settlement reconciliation and a ledger datastore at Zenith Payments, after subscription billing at Northwind Software. The summary describes a mid-size PSP.",
+ "craft_signals": "They rewrote the matching engine, cutting unmatched transactions needing manual intervention from 4.1% to 0.7%, moved the ledger from MySQL to PostgreSQL with zero downtime, and designed idempotent retries after duplicate credits.",
+ "experience_profile": "Hands-on throughout, carrying the pager as well as building. They have been at Zenith since June 2021, after over two years at Northwind and about six months at Cognizant. No people management is mentioned.",
+ "trajectory": "Scope widened from client banking work, to building and maintaining a billing service, to owning a reconciliation service and its roadmap, with a step up to Senior Backend Engineer at Zenith.",
+ "hm_flag": "Ask why they rewrote the matching engine rather than repairing it, and how they kept it safe while live. This role takes over a fragile platform, and the resume omits that reasoning."
+}

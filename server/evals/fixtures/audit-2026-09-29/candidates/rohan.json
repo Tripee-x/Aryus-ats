@@ -1,0 +1,639 @@
+{
+  "slug": "rohan",
+  "sourcePdf": "01_Rohan_Fablewala_Strong.pdf",
+  "resumeTextSource": "Application.resumeText as stored by the app at upload (decrypted)",
+  "candidate": {
+    "id": "8450a0c7-a49d-43db-87b8-f784b6b25c07",
+    "name": "Rohan Fablewala"
+  },
+  "application": {
+    "id": "2b6efcdf-c0b7-48ec-81dc-c878211897fd",
+    "jobId": "27a76cf2-399f-473c-b6f7-bd5245f4c528",
+    "resumeFileName": "01_Rohan_Fablewala_Strong.pdf",
+    "resumeHash": null,
+    "resumeText": "Rohan Fablewala\n\nSenior Backend Engineer | Python, Distributed Systems, Event-Driven Architecture\n\nNagpur, India | rohan.fablewala@example.test | +91 00000 00001 | linkedin.example.test/in/rohan-fablewala |\ngithub.example.test/rohan-fablewala\n\nPROFESSIONAL SUMMARY\n\nBackend engineer with 9 years of experience designing and operating high-throughput microservices in Python\n(FastAPI, Django) and Node.js. Built Kafka-based event pipelines processing 25M+ events/day, designed polyglot\ndata layers across PostgreSQL, MongoDB and Cassandra, and ran services on Kubernetes at 99.95% availability.\nCurrently leads a team of 6 engineers and drives system design reviews and engineering standards.\n\nTECHNICAL SKILLS\n\nLanguages: Python, JavaScript/TypeScript (Node.js), Go (working), SQL\n\nFrameworks: FastAPI, Django, Django REST Framework, Express.js, Celery, Pydantic, SQLAlchemy\n\nMessaging & Streaming: Apache Kafka, Kafka Connect, Schema Registry (Avro), RabbitMQ\n\nDatabases: PostgreSQL, MongoDB, Apache Cassandra, Redis, Elasticsearch\n\nDevOps & Cloud: Docker, Kubernetes, Helm, AWS (EKS, RDS, S3, SQS), Terraform, GitHub Actions, Jenkins,\nArgoCD\n\nObservability: Prometheus, Grafana, OpenTelemetry, Jaeger, ELK Stack, Sentry\n\nPractices: Microservices, REST API design, CQRS, Saga pattern, TDD, Pytest, system design, code review,\nmentoring\n\nWORK EXPERIENCE\n\nStaff / Senior Backend Engineer | Kiravolt Commerce (Series C, B2B retail platform)\n\nNagpur | Nov 2021 – Present\n\n• \nLed redesign of the monolithic order service into 9 FastAPI microservices communicating over Kafka; reduced\np99 checkout latency from 1.6s to 290ms.\n\n• \nDesigned Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for\npayment and inventory events.\n\n• \nMoved inventory time-series and audit logs from PostgreSQL to Cassandra, cutting write latency by 70% and\nstorage cost by 35%.\n\n• \nIntroduced Redis read-through caching and rate limiting for catalog APIs, lowering database load by 60% during\n10x sale-day traffic spikes.\n\n• \nOwned Kubernetes deployment strategy (Helm, HPA, canary releases via ArgoCD); maintained 99.95% availability\nover 24 months.\n\n• \nBuilt GitHub Actions CI/CD with contract tests and automated rollbacks; deploy frequency grew from weekly to 30+\ntimes/day.\n\n• \nMentor 6 engineers (2 promoted to SDE-2); run weekly system design reviews and authored the team's API design\nguidelines.\n\nSenior Software Engineer | Paylorin Technologies (fintech)\n\nIndore | Aug 2018 – Oct 2021\n\n• \nBuilt Django REST APIs for merchant onboarding and settlements serving 90K merchants and 5K requests/sec at\npeak.\n\n• \nImplemented event-driven reconciliation using Kafka and Celery, reducing settlement mismatches by 92%.\n\n• \nDesigned MongoDB schemas for KYC documents and PostgreSQL partitioning for 2B-row ledger tables.\n\n• \nContainerized 20+ services with Docker and led migration from EC2 VMs to Kubernetes (EKS).\n\n• \nLed on-call rotation and incident postmortems; cut mean time to recovery from 48 to 12 minutes.\n\nSoftware Engineer | Tessorin Labs\n\nIndore | Jul 2016 – Jul 2018\n\n• \nDeveloped Node.js and Python backend services for a logistics tracking product; built Jenkins pipelines for\nautomated testing.\n\n• \nWrote PostgreSQL query optimizations and indexes that reduced report generation time from 40s to 3s.\n\nPROJECTS\n\nstream-rewind (open source, 500+ GitHub stars) — Python CLI to replay and filter Kafka topics for debugging and\nbackfills.\n\nEDUCATION\n\nB.Tech, Computer Science and Engineering — Vellanki Institute of Technology, Nagpur | 2012 – 2016 | CGPA\n7.9/10\n\nCERTIFICATIONS\n\nCertified Kubernetes Application Developer (CKAD) — CNCF, 2023\n\nConfluent Certified Developer for Apache Kafka — 2022",
+    "parsedResumeJson": {
+      "name": "Rohan Fablewala",
+      "work_experience": [
+        {
+          "company": "Staff / Senior Backend Engineer",
+          "role": "Kiravolt Commerce (Series C, B2B retail platform)",
+          "type": null,
+          "description": "Led redesign of the monolithic order service into 9 FastAPI microservices communicating over Kafka; reduced p99 checkout latency from 1.6s to 290ms. Designed Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for payment and inventory events. Moved inventory time-series and audit logs from PostgreSQL to Cassandra, cutting write latency by 70% and storage cost by 35%. Introduced Redis read-through caching and rate limiting for catalog APIs, lowering database load by 60% during 10x sale-day traffic spikes. Owned Kubernetes deployment strategy (Helm, HPA, canary releases via ArgoCD); maintained 99.95% availability over 24 months. Built GitHub Actions CI/CD with contract tests and automated rollbacks; deploy frequency grew from weekly to 30+ times/day. Mentor 6 engineers (2 promoted to SDE-2); run weekly system design reviews and authored the team's API design guidelines. Senior Software Engineer | Paylorin Technologies (fintech)",
+          "location": "Nagpur",
+          "start_date": "2021-11",
+          "end_date": "present",
+          "duration_months": 58
+        },
+        {
+          "company": "Senior Software Engineer",
+          "role": "Paylorin Technologies (fintech)",
+          "type": null,
+          "description": "Built Django REST APIs for merchant onboarding and settlements serving 90K merchants and 5K requests/sec at peak. Implemented event-driven reconciliation using Kafka and Celery, reducing settlement mismatches by 92%. Designed MongoDB schemas for KYC documents and PostgreSQL partitioning for 2B-row ledger tables. Containerized 20+ services with Docker and led migration from EC2 VMs to Kubernetes (EKS). Led on-call rotation and incident postmortems; cut mean time to recovery from 48 to 12 minutes. Software Engineer | Tessorin Labs",
+          "location": "Indore",
+          "start_date": "2018-08",
+          "end_date": "2021-10",
+          "duration_months": 38
+        },
+        {
+          "company": "Software Engineer",
+          "role": "Tessorin Labs",
+          "type": null,
+          "description": "Developed Node.js and Python backend services for a logistics tracking product; built Jenkins pipelines for automated testing. Wrote PostgreSQL query optimizations and indexes that reduced report generation time from 40s to 3s.",
+          "location": "Indore",
+          "start_date": "2016-07",
+          "end_date": "2018-07",
+          "duration_months": 24
+        }
+      ],
+      "total_experience_years": 9,
+      "education": [
+        {
+          "degree": "B.Tech",
+          "institution": "Vellanki Institute of Technology",
+          "year": 2016,
+          "fieldOfStudy": "Computer Science and Engineering",
+          "start_year": 2012,
+          "end_year": 2016
+        }
+      ],
+      "skills": [
+        "Python",
+        "JavaScript/TypeScript (Node.js)",
+        "Go (working)",
+        "SQL",
+        "FastAPI",
+        "Django",
+        "Django REST Framework",
+        "Express.js",
+        "Celery",
+        "Pydantic",
+        "SQLAlchemy",
+        "Apache Kafka",
+        "Kafka Connect",
+        "Schema Registry (Avro)",
+        "RabbitMQ",
+        "PostgreSQL",
+        "MongoDB",
+        "Apache Cassandra",
+        "Redis",
+        "Elasticsearch",
+        "Docker",
+        "Kubernetes",
+        "Helm",
+        "AWS (EKS",
+        "RDS",
+        "S3",
+        "SQS)",
+        "Terraform",
+        "GitHub Actions",
+        "Jenkins"
+      ],
+      "certifications": [
+        "Certified Kubernetes Application Developer (CKAD) — CNCF, 2023",
+        "Confluent Certified Developer for Apache Kafka — 2022"
+      ],
+      "projects": [
+        {
+          "name": "stream-rewind (open source, 500+ GitHub stars)",
+          "description": "Python CLI to replay and filter Kafka topics for debugging and backfills.",
+          "technologies": [
+            "Kafka",
+            "Python"
+          ]
+        }
+      ],
+      "education_to_career_gap_months": 1
+    },
+    "ingestionIntegrityJson": {
+      "hiddenTextFindings": []
+    },
+    "totalExperience": null,
+    "relevantExperience": null,
+    "atsScore": 87,
+    "atsBreakdown": "{\"technical\":{\"score\":89,\"mappingSummary\":\"Cleared every requirement for this role, scoring 87 out of 100.\",\"pros\":[\"Owned a high-throughput Kafka event backbone and Kubernetes deployment strategy at named scale, with measured latency and availability outcomes. — “Designed Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for payment and inventory events.”\",\"Carried production on-call and ran incident postmortems, cutting mean time to recovery from 48 to 12 minutes. — “Led on-call rotation and incident postmortems; cut mean time to recovery from 48 to 12 minutes.”\",\"Grew from building backend services into leading a monolith-to-microservices redesign and setting the team's API design standards. — “Led redesign of the monolithic order service into 9 FastAPI microservices communicating over Kafka; reduced p99 checkout latency from 1.6s to 290ms.”\",\"Mentored engineers and raised the bar — “Mentor 6 engineers (2 promoted to SDE-2); run weekly system design reviews and authored the team's API design guidelines.”\"],\"concerns\":[\"Partly met: Solved a hard distributed systems problem. Hard problems (exactly-once semantics, settlement reconciliation correctness) are named with solutions and outcomes, but no tradeoffs, alternatives considered, or failed attempts…\"]},\"hr\":{\"score\":100,\"consistency\":\"No inconsistencies flagged in the parsed resume.\",\"educationGap\":\"No education gaps detected.\",\"careerGap\":\"No gaps detected between roles.\",\"pros\":[],\"concerns\":[],\"mustHavePct\":100,\"flags\":[],\"timeline\":{\"careerGaps\":[],\"educationGaps\":[],\"ambiguities\":[]}},\"engine\":\"advanced\",\"p0Score\":89,\"band\":\"P0\",\"p0Threshold\":75,\"scoreId\":\"33f52f25-0eef-4468-b0c2-726859745a78\",\"mustHaves\":[{\"label\":\"Total_experience_years >= 7 (from the job's minimum experience field)\",\"status\":\"Met\",\"quote\":\"total time worked across every role = 9, at or above the required 7 — this counts every role, not time in any particular discipline.\"}],\"keyPoints\":[\"Cleared every requirement for this role, scoring 87 out of 100.\",\"Must-haves: 1 of 1 met.\",\"Experience: 9 years against 7 required — meets the bar.\",\"Skill checks: 4 of 5 evidenced.\",\"Nothing flagged — no risk signal matched, the dates are consistent, and every claim above traces to a quote or a date calculation.\"],\"recruiterRead\":{\"ownershipArc\":\"At Kiravolt Commerce since Nov 2021 they led the monolith-to-9-microservices redesign, designed the Kafka backbone, owned the Kubernetes deployment strategy, and now lead 6 engineers; earlier at Paylorin they built merchant settlement APIs and led on-call.\",\"domainProximity\":\"Directly in the target space: high-throughput Python microservices, Kafka event pipelines, polyglot PostgreSQL/MongoDB/Cassandra, Kubernetes on AWS EKS — the exact stack and problem shape the role names.\",\"craftSignals\":\"Redesigned order service to 9 FastAPI microservices cutting p99 from 1.6s to 290ms, built a 36-topic Kafka backbone at 25M+ events/day with exactly-once semantics, moved time-series to Cassandra, and shipped an 500-star stream-rewind CLI.\",\"experienceProfile\":\"Nine years hands-on across three product companies (Kiravolt Series C B2B retail, Paylorin fintech, Tessorin Labs), with steady multi-year tenures and a current staff/senior title that includes leading 6 engineers.\",\"trajectory\":\"Clear widening arc: Node/Python services at Tessellate, then settlement APIs and on-call ownership at Paylorin, now staff-level architecture, standards authorship and mentoring at Kiravolt.\",\"hmFlag\":\"Probe whether the Kafka exactly-once and Cassandra migration decisions were genuinely theirs versus team-executed, and whether the 'leads a team of 6' scope is real people management or tech lead.\",\"redFlagNotes\":\"None — tenures are multi-year, ownership language is active ('led', 'designed', 'owned'), and no unexplained gaps appear.\"}}",
+    "matchedSkills": [
+      "Python",
+      "Django",
+      "Fastapi",
+      "Rest APIs",
+      "Microservices",
+      "Kafka",
+      "Cassandra",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Node.js"
+    ],
+    "missingSkills": [
+      "Distributed Systems"
+    ],
+    "aiSummary": "Strong match — 1 of 1 must-haves evidenced — Owned a high-throughput Kafka event backbone and Kubernetes deployment strategy at named scale, with measured latency and availab…",
+    "status": "ats_reviewed",
+    "pipelineStage": "shortlist",
+    "screeningMode": "deferred",
+    "createdAt": "2026-09-29T02:16:26.411"
+  },
+  "score": {
+    "id": "33f52f25-0eef-4468-b0c2-726859745a78",
+    "applicationId": "2b6efcdf-c0b7-48ec-81dc-c878211897fd",
+    "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+    "screeningRunId": null,
+    "classification": "P0",
+    "overallScore": 87,
+    "p0Score": 89,
+    "baselinePass": true,
+    "confidence": "high",
+    "needsHumanReview": false,
+    "reasoning": "Both baseline checks pass: named production REST/microservices with stated ownership, and explicit on-call ownership with a measured MTTR improvement. P0 signals are strongly evidenced — named scale (25M+ events/day, 99.95% availability, p99 1.6s→290ms), architectural decisions across Kafka, Cassandra and Kubernetes, and a documented scope arc into standards authorship and mentoring. The only shortfall is P2, where the hard problems are named with solutions but without the tradeoffs or failed attempts the signal asks for. YoE = 9 years (from verifiable_fields), consistent with the senior bar.",
+    "summaryJson": {
+      "score": 87,
+      "verdictLabel": "Strong match",
+      "coveragePercent": 100,
+      "reason": "Cleared every requirement for this role, scoring 87 out of 100.",
+      "keyPoints": [
+        "Cleared every requirement for this role, scoring 87 out of 100.",
+        "Must-haves: 1 of 1 met.",
+        "Experience: 9 years against 7 required — meets the bar.",
+        "Skill checks: 4 of 5 evidenced.",
+        "Nothing flagged — no risk signal matched, the dates are consistent, and every claim above traces to a quote or a date calculation."
+      ],
+      "headline": "Rohan Fablewala: strong match — 1 of 1 must-haves evidenced.",
+      "provisionalVerdict": "Strong match",
+      "confidenceLabel": "High confidence",
+      "oneLine": "Strong match — 1 of 1 must-haves evidenced — Owned a high-throughput Kafka event backbone and Kubernetes deployment strategy at named scale, with measured latency and availab…",
+      "whyStrong": [
+        "Owned a high-throughput Kafka event backbone and Kubernetes deployment strategy at named scale, with measured latency and availability outcomes. — “Designed Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for payment and inventory events.”",
+        "Carried production on-call and ran incident postmortems, cutting mean time to recovery from 48 to 12 minutes. — “Led on-call rotation and incident postmortems; cut mean time to recovery from 48 to 12 minutes.”",
+        "Grew from building backend services into leading a monolith-to-microservices redesign and setting the team's API design standards. — “Led redesign of the monolithic order service into 9 FastAPI microservices communicating over Kafka; reduced p99 checkout latency from 1.6s to 290ms.”",
+        "Mentored engineers and raised the bar — “Mentor 6 engineers (2 promoted to SDE-2); run weekly system design reviews and authored the team's API design guidelines.”"
+      ],
+      "whyCautious": [
+        "Partly met: Solved a hard distributed systems problem. Hard problems (exactly-once semantics, settlement reconciliation correctness) are named with solutions and outcomes, but no tradeoffs, alternatives considered, or failed attempts…"
+      ],
+      "mustHaves": [
+        {
+          "label": "Total_experience_years >= 7 (from the job's minimum experience field)",
+          "status": "Met",
+          "quote": "total time worked across every role = 9, at or above the required 7 — this counts every role, not time in any particular discipline."
+        }
+      ],
+      "reviewNeeded": [],
+      "contributions": [
+        {
+          "ruleId": "P1-work-experience-shows-the-9283d2",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and impro…",
+          "kind": "Differentiator",
+          "status": "Met",
+          "weight": 26,
+          "pointsEarned": 26,
+          "counted": true,
+          "quote": "Designed Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for payment and inventory events. … Owned Kubernetes deployment strategy (Helm, HPA, canary…",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P2-work-experience-describes-a-88dfbc",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs wer…",
+          "kind": "Differentiator",
+          "status": "Partly met",
+          "weight": 22,
+          "pointsEarned": 11,
+          "counted": true,
+          "quote": "Designed Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for payment and inventory events. … Implemented event-driven reconciliation using Kafka and…",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P3-work-experience-shows-a-833b65",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural d…",
+          "kind": "Differentiator",
+          "status": "Met",
+          "weight": 15,
+          "pointsEarned": 15,
+          "counted": true,
+          "quote": "Led redesign of the monolithic order service into 9 FastAPI microservices communicating over Kafka; reduced p99 checkout latency from 1.6s to 290ms. … Mentor 6 engineers (2 promoted to SDE-2); run w…",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P4-work-experience-shows-the-c75c8f",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns…",
+          "kind": "Differentiator",
+          "status": "Met",
+          "weight": 11,
+          "pointsEarned": 11,
+          "counted": true,
+          "quote": "Mentor 6 engineers (2 promoted to SDE-2); run weekly system design reviews and authored the team's API design guidelines.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "R2-work-experience-contains-at-bc5ff4",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API na…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 6,
+          "pointsEarned": 6,
+          "counted": true,
+          "quote": "Led redesign of the monolithic order service into 9 FastAPI microservices communicating over Kafka; reduced p99 checkout latency from 1.6s to 290ms. … Built Django REST APIs for merchant onboarding…",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "R1-work-experience-shows-the-6c9b37",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience shows the candidate has held hands-on backend/software engineering roles producing production backend code as their own professional output, wi…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "total time worked across every role = 9, inside the 7–10 band — this counts every role, not time in any particular discipline.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R4-work-experience-or-projects-223652",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience or projects describes building event-driven systems with Kafka or an equivalent streaming platform (Pulsar, Kinesis, RabbitMQ, NATS) for real-t…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "\"Kafka\" is described in work_experience.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R5-work-experience-contains-at-de8072",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience contains at least one role where the candidate containerized applications with Docker and deployed or operated them on Kubernetes, with CI/CD p…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "\"Docker\" is described in work_experience.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R6-work-experience-contains-at-290b24",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "Led on-call rotation and incident postmortems; cut mean time to recovery from 48 to 12 minutes.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        }
+      ],
+      "undecided": [],
+      "scoreBasis": {
+        "realized": 89,
+        "evaluated": 89,
+        "redFlagPenalty": 0,
+        "evaluatedWeight": 100,
+        "totalWeight": 100
+      },
+      "modelVsComputed": {
+        "computed": 87,
+        "modelClaimed": 88,
+        "difference": -1,
+        "classificationChanged": false
+      },
+      "redFlags": [],
+      "dropped": {
+        "strengths": 0,
+        "redFlags": 0,
+        "evidenceCards": 1
+      }
+    },
+    "resumeQualityJson": {
+      "score": 95,
+      "blocking": [],
+      "scoreable": true,
+      "wordCount": 513,
+      "ambiguities": [],
+      "documentTooThin": false,
+      "populatedFields": 5,
+      "textExtractable": true,
+      "missingCriticalFields": []
+    },
+    "integrityJson": [],
+    "lensDegraded": false,
+    "lensJson": {
+      "hm_flag": "Probe whether the Kafka exactly-once and Cassandra migration decisions were genuinely theirs versus team-executed, and whether the 'leads a team of 6' scope is real people management or tech lead.",
+      "file_name": "resume.pdf",
+      "trajectory": "Clear widening arc: Node/Python services at Tessellate, then settlement APIs and on-call ownership at Paylorin, now staff-level architecture, standards authorship and mentoring at Kiravolt.",
+      "craft_signals": "Redesigned order service to 9 FastAPI microservices cutting p99 from 1.6s to 290ms, built a 36-topic Kafka backbone at 25M+ events/day with exactly-once semantics, moved time-series to Cassandra, and shipped an 500-star stream-rewind CLI.",
+      "ownership_arc": "At Kiravolt Commerce since Nov 2021 they led the monolith-to-9-microservices redesign, designed the Kafka backbone, owned the Kubernetes deployment strategy, and now lead 6 engineers; earlier at Paylorin they built merchant settlement APIs and led on-call.",
+      "red_flag_notes": "None — tenures are multi-year, ownership language is active ('led', 'designed', 'owned'), and no unexplained gaps appear.",
+      "domain_proximity": "Directly in the target space: high-throughput Python microservices, Kafka event pipelines, polyglot PostgreSQL/MongoDB/Cassandra, Kubernetes on AWS EKS — the exact stack and problem shape the role names.",
+      "experience_profile": "Nine years hands-on across three product companies (Kiravolt Series C B2B retail, Paylorin fintech, Tessorin Labs), with steady multi-year tenures and a current staff/senior title that includes leading 6 engineers."
+    },
+    "modelInfo": {
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "latency_ms": 5572
+    },
+    "evidenceCoverage": 1,
+    "verifiedQuoteRate": 1,
+    "coverageLimited": false,
+    "scoreMetricsJson": {
+      "coverage": 1,
+      "per_rule": [
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R1-work-experience-shows-the-6c9b37",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 6,
+          "weight": 6,
+          "counted": true,
+          "rule_id": "R2-work-experience-contains-at-bc5ff4",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R4-work-experience-or-projects-223652",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R5-work-experience-contains-at-de8072",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R6-work-experience-contains-at-290b24",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 26,
+          "weight": 26,
+          "counted": true,
+          "rule_id": "P1-work-experience-shows-the-9283d2",
+          "verdict": "pass",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 11,
+          "weight": 22,
+          "counted": true,
+          "rule_id": "P2-work-experience-describes-a-88dfbc",
+          "verdict": "partial",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 15,
+          "weight": 15,
+          "counted": true,
+          "rule_id": "P3-work-experience-shows-a-833b65",
+          "verdict": "pass",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 11,
+          "weight": 11,
+          "counted": true,
+          "rule_id": "P4-work-experience-shows-the-c75c8f",
+          "verdict": "pass",
+          "rule_type": "p0"
+        }
+      ],
+      "red_flags": [],
+      "cap_reason": "cleared_every_gate",
+      "thresholds": {
+        "graded": true,
+        "min_coverage": 0.6,
+        "p0_threshold": 75,
+        "must_have_credit_floor": 0.6667
+      },
+      "total_weight": 100,
+      "quotes_checked": 6,
+      "realized_score": 89,
+      "evaluated_score": 89,
+      "quotes_verified": 6,
+      "coverage_limited": false,
+      "evaluated_weight": 100,
+      "must_have_credit": 1,
+      "must_have_weight": 26,
+      "red_flag_penalty": 0,
+      "red_flags_dropped": 0,
+      "verified_quote_rate": 1,
+      "must_have_credit_floor": 0.6667,
+      "must_have_floor_missed": false,
+      "stated_must_have_missed": false,
+      "failed_stated_must_haves": [],
+      "must_have_evaluated_weight": 26
+    },
+    "modelReportedJson": {
+      "p0Score": 88,
+      "confidence": "high",
+      "overallScore": 88,
+      "classification": "P0"
+    },
+    "capReason": "cleared_every_gate",
+    "mustHaveCredit": 1,
+    "mustHaveWeight": 26,
+    "mustHaveEvaluatedWeight": 26,
+    "gateJson": {
+      "ceiling": null,
+      "coverage": {
+        "ratio": 1,
+        "total": 1,
+        "proven": 1,
+        "unproven": 0,
+        "forced_review": false,
+        "structurally_unprovable": false
+      }
+    },
+    "edgeCaseFlags": [],
+    "secondOpinionJson": null,
+    "promptHash": "d2113ea0c5c04e13",
+    "promptTokens": 12004,
+    "reviewedById": null,
+    "reviewedAt": null,
+    "reviewNote": null,
+    "createdAt": "2026-09-29T02:16:34.591",
+    "updatedAt": "2026-09-29T02:16:34.591",
+    "resumeHash": "0c2ec164ccb0d699fee9e16fc089863aa38a0dc8582389ec8db6c90cb2889c4e"
+  },
+  "evidence": [
+    {
+      "id": "591f14ee-a564-4830-a36f-9a9719662900",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "HF-MIN-YEARS-7",
+      "verdict": "pass",
+      "evidenceQuote": "total time worked across every role = 9, at or above the required 7 — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:min_years",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "6f6b7ac7-3fcd-4a35-b602-ecc745fc96d8",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "P1-work-experience-shows-the-9283d2",
+      "verdict": "pass",
+      "evidenceQuote": "Designed Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for payment and inventory events. … Owned Kubernetes deployment strategy (Helm, HPA, canary releases via ArgoCD); maintained 99.95% availability over 24 months. … Moved inventory time-series and audit logs from PostgreSQL to Cassandra, cutting write latency by 70% and storage cost by 35%.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "3ecd6e9a-efd2-4603-b1ab-e5afcdf28d19",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "P2-work-experience-describes-a-88dfbc",
+      "verdict": "partial",
+      "evidenceQuote": "Designed Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for payment and inventory events. … Implemented event-driven reconciliation using Kafka and Celery, reducing settlement mismatches by 92%.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "f00581ac-57ec-4da7-90be-b842dc842013",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "P3-work-experience-shows-a-833b65",
+      "verdict": "pass",
+      "evidenceQuote": "Led redesign of the monolithic order service into 9 FastAPI microservices communicating over Kafka; reduced p99 checkout latency from 1.6s to 290ms. … Mentor 6 engineers (2 promoted to SDE-2); run weekly system design reviews and authored the team's API design guidelines.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "9de79a42-fb8a-421d-a52f-ad3a78e71f19",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "P4-work-experience-shows-the-c75c8f",
+      "verdict": "pass",
+      "evidenceQuote": "Mentor 6 engineers (2 promoted to SDE-2); run weekly system design reviews and authored the team's API design guidelines.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "ea7b002e-5f59-4057-8892-38bba136fa55",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "R1-work-experience-shows-the-6c9b37",
+      "verdict": "pass",
+      "evidenceQuote": "total time worked across every role = 9, inside the 7–10 band — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:range",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "2673d755-16ed-4825-85bc-f36de4094571",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "R2-work-experience-contains-at-bc5ff4",
+      "verdict": "pass",
+      "evidenceQuote": "Led redesign of the monolithic order service into 9 FastAPI microservices communicating over Kafka; reduced p99 checkout latency from 1.6s to 290ms. … Built Django REST APIs for merchant onboarding and settlements serving 90K merchants and 5K requests/sec at peak.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "9bad9a5b-d87b-4d8a-8f0a-dcee8ce8c050",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "R4-work-experience-or-projects-223652",
+      "verdict": "pass",
+      "evidenceQuote": "\"Kafka\" is described in work_experience.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "55a12840-d05a-4e9e-b456-c885e4bb2e89",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "R5-work-experience-contains-at-de8072",
+      "verdict": "pass",
+      "evidenceQuote": "\"Docker\" is described in work_experience.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "36c7cf79-18ff-48bb-8c31-e48fe27b9573",
+      "candidateScoreId": "33f52f25-0eef-4468-b0c2-726859745a78",
+      "ruleId": "R6-work-experience-contains-at-290b24",
+      "verdict": "pass",
+      "evidenceQuote": "Led on-call rotation and incident postmortems; cut mean time to recovery from 48 to 12 minutes.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    }
+  ]
+}

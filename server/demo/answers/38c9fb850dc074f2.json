@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They own the vendor payout service at Saffron Ledger, including its Postgres schema, deployments and its share of on-call, since July 2022. At Brightcart they built APIs, with no ownership stated.",
+ "domain_proximity": "Their current work sits close: vendor payouts matched daily against two partner banks' settlement files. The earlier storefront order and refund APIs sit further away. Payout volume is not stated.",
+ "craft_signals": "They built the daily payout matching job, manual-review items falling from 3.1% to 1.2%, and added idempotency keys across the payout API after tracing a duplicate-payout incident. Query optimisation is not mentioned.",
+ "experience_profile": "Hands-on engineer throughout, with two years at Brightcart and the current role running since July 2022. No people management is mentioned, and the resume does not label either role as contract or internship.",
+ "trajectory": "Scope widened from building order and refund APIs to owning a payout service with its schema, deployments and on-call share. The title moved from Software Engineer to Backend Engineer, with no senior title written.",
+ "hm_flag": "Ask them to walk through the duplicate-payout incident: how it surfaced, how affected payouts were corrected, and who decided the fix. The resume omits its size and recovery."
+}

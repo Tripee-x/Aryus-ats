@@ -1,0 +1,625 @@
+{
+  "slug": "sneha",
+  "sourcePdf": "02_Sneha_Samplekar_Good.pdf",
+  "resumeTextSource": "Application.resumeText as stored by the app at upload (decrypted)",
+  "candidate": {
+    "id": "49f0ce12-8211-4b48-92f8-fa3fbe60df56",
+    "name": "Sneha Samplekar"
+  },
+  "application": {
+    "id": "9bc309d5-c2c7-4a03-8c36-65e96e816265",
+    "jobId": "27a76cf2-399f-473c-b6f7-bd5245f4c528",
+    "resumeFileName": "02_Sneha_Samplekar_Good.pdf",
+    "resumeHash": null,
+    "resumeText": "Sneha Samplekar\n\nSenior Software Engineer — Backend (Python / Django)\n\nJaipur, India | sneha.samplekar@example.test | +91 00000 00003 | linkedin.example.test/in/sneha-samplekar\n\nPROFESSIONAL SUMMARY\n\nSenior backend engineer with 7 years of experience building REST APIs and services with Python and Django.\nExperienced with PostgreSQL, MongoDB, Redis and Docker, and has recently worked on Kafka-based integrations\nand Kubernetes deployments. Comfortable owning features end-to-end and working closely with product and QA\nteams.\n\nTECHNICAL SKILLS\n\nLanguages: Python, SQL, JavaScript (basic Node.js)\n\nFrameworks: Django, Django REST Framework, Flask, FastAPI (1 project), Celery\n\nMessaging: RabbitMQ, Apache Kafka\n\nDatabases: PostgreSQL, MySQL, MongoDB, Redis\n\nDevOps: Docker, Kubernetes (basic), GitLab CI/CD, AWS (EC2, S3, RDS), Nginx\n\nTesting: Pytest, unittest, Postman\n\nWORK EXPERIENCE\n\nSenior Software Engineer | Medorvia Health Systems\n\nJaipur | Apr 2022 – Present\n\n• \nOwn the appointment and billing microservices (Django REST Framework) used by 220+ clinics.\n\n• \nBuilt a Kafka consumer service to sync lab results from partner systems, replacing a nightly batch job.\n\n• \nAdded Redis caching for doctor availability lookups, reducing average API response time by around 40%.\n\n• \nContainerized services with Docker and worked with DevOps to move them to Kubernetes.\n\n• \nReview pull requests and onboard new joiners on the team's codebase and conventions.\n\nSoftware Engineer | Brightlorn EdTech\n\nJaipur | Oct 2019 – Mar 2022\n\n• \nDeveloped Django APIs for course enrollment, payments and student dashboards.\n\n• \nUsed Celery with RabbitMQ for email notifications and report generation.\n\n• \nDesigned MongoDB collections for student activity tracking.\n\n• \nSet up GitLab CI pipelines for linting, tests and staging deploys.\n\nAssociate Software Engineer | Corvanth Solutions\n\nBhopal | Jul 2017 – Sep 2019\n\n• \nBuilt internal tools in Python and Flask; wrote SQL reports on PostgreSQL and MySQL.\n\n• \nFixed production bugs and wrote unit tests to improve coverage from 35% to 70%.\n\nEDUCATION\n\nB.E., Information Technology — Sarayan University (Meridell College of Engineering) | 2013 – 2017 | 8.2/10\n\nCERTIFICATIONS\n\nAWS Certified Developer – Associate, 2024",
+    "parsedResumeJson": {
+      "name": "Sneha Samplekar",
+      "work_experience": [
+        {
+          "company": "Senior Software Engineer",
+          "role": "Medorvia Health Systems",
+          "type": null,
+          "description": "Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics. Built a Kafka consumer service to sync lab results from partner systems, replacing a nightly batch job. Added Redis caching for doctor availability lookups, reducing average API response time by around 40%. Containerized services with Docker and worked with DevOps to move them to Kubernetes. Review pull requests and onboard new joiners on the team's codebase and conventions. Software Engineer | Brightlorn EdTech",
+          "location": "Jaipur",
+          "start_date": "2022-04",
+          "end_date": "present",
+          "duration_months": 53
+        },
+        {
+          "company": "Software Engineer",
+          "role": "Brightlorn EdTech",
+          "type": null,
+          "description": "Developed Django APIs for course enrollment, payments and student dashboards. Used Celery with RabbitMQ for email notifications and report generation. Designed MongoDB collections for student activity tracking. Set up GitLab CI pipelines for linting, tests and staging deploys. Associate Software Engineer | Corvanth Solutions",
+          "location": "Jaipur",
+          "start_date": "2019-10",
+          "end_date": "2022-03",
+          "duration_months": 29
+        },
+        {
+          "company": "Associate Software Engineer",
+          "role": "Corvanth Solutions",
+          "type": null,
+          "description": "Built internal tools in Python and Flask; wrote SQL reports on PostgreSQL and MySQL. Fixed production bugs and wrote unit tests to improve coverage from 35% to 70%.",
+          "location": "Bhopal",
+          "start_date": "2017-07",
+          "end_date": "2019-09",
+          "duration_months": 26
+        }
+      ],
+      "total_experience_years": 7,
+      "education": [
+        {
+          "degree": "B.E",
+          "institution": "Sarayan University (Meridell College of Engineering)",
+          "year": 2017,
+          "fieldOfStudy": "Information Technology",
+          "grade": "8.2/10",
+          "start_year": 2013,
+          "end_year": 2017
+        }
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "JavaScript (basic Node.js)",
+        "Django",
+        "Django REST Framework",
+        "Flask",
+        "FastAPI (1 project)",
+        "Celery",
+        "RabbitMQ",
+        "Apache Kafka",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Docker",
+        "Kubernetes (basic)",
+        "GitLab CI/CD",
+        "AWS (EC2",
+        "S3",
+        "RDS)",
+        "Nginx",
+        "Pytest",
+        "unittest",
+        "Postman"
+      ],
+      "certifications": [
+        "AWS Certified Developer – Associate, 2024"
+      ],
+      "education_to_career_gap_months": 1
+    },
+    "ingestionIntegrityJson": {
+      "hiddenTextFindings": []
+    },
+    "totalExperience": null,
+    "relevantExperience": null,
+    "atsScore": 54,
+    "atsBreakdown": "{\"technical\":{\"score\":61,\"mappingSummary\":\"Scored 54 out of 100 against a bar of 75 for a strong match — a reasonable fit, not a standout.\",\"pros\":[\"Owns two production microservices serving 220+ clinics. — “Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics.”\",\"Cut average API response time by roughly 45% with Redis caching. — “Added Redis caching for doctor availability lookups, reducing average API response time by around 40%.”\",\"Replaced a nightly batch job with a Kafka consumer service for lab-result sync. — “Built a Kafka consumer service to sync lab results from partner systems, replacing a nightly batch job.”\",\"Hands-on backend engineering career — “total time worked across every role = 7, inside the 7–10 band — this counts every role, not time in any particular discipline.”\"],\"concerns\":[\"Partly met: Debugged and resolved production incidents. Mentions fixing production bugs but no on-call rotation, incident ownership, or a specific incident and resolution.\",\"Partly met: Owned a high-throughput system end-to-end. Owns two production microservices and improved latency 45%, but no requests-per-second, data volume, or architectural decision detail is given.\",\"Partly met: Solved a hard distributed systems problem. A real integration problem is named with a solution, but no tradeoffs, failed attempts, or reasoning about alternatives.\"]},\"hr\":{\"score\":90,\"consistency\":\"No inconsistencies flagged in the parsed resume.\",\"educationGap\":\"No education gaps detected.\",\"careerGap\":\"No gaps detected between roles.\",\"pros\":[],\"concerns\":[],\"mustHavePct\":90,\"flags\":[],\"timeline\":{\"careerGaps\":[],\"educationGaps\":[],\"ambiguities\":[]}},\"engine\":\"advanced\",\"p0Score\":61,\"band\":\"Baseline\",\"p0Threshold\":75,\"scoreId\":\"f1b7086b-db02-4eae-9c8a-ee3317c351e5\",\"mustHaves\":[{\"label\":\"Total_experience_years >= 7 (from the job's minimum experience field)\",\"status\":\"Met\",\"quote\":\"total time worked across every role = 7, at or above the required 7 — this counts every role, not time in any particular discipline.\"}],\"keyPoints\":[\"Scored 54 out of 100 against a bar of 75 for a strong match — a reasonable fit, not a standout.\",\"Must-haves: 1 of 1 met.\",\"Experience: 7 years against 7 required — meets the bar.\",\"Skill checks: 3 of 5 evidenced.\",\"Nothing flagged — no risk signal matched, the dates are consistent, and every claim above traces to a quote or a date calculation.\"],\"recruiterRead\":{\"ownershipArc\":\"Owns the appointment and billing microservices at Medorvia Health Systems used by 220+ clinics since Apr 2022, and built a Kafka consumer replacing a nightly batch job; earlier roles read as feature development inside existing systems.\",\"domainProximity\":\"Seven years in Python/Django backend for health and edtech products, with PostgreSQL, MongoDB, Redis, Docker and recent Kafka and Kubernetes work; company scale and throughput are not stated beyond the 220+ clinic figure.\",\"craftSignals\":\"Built a Kafka consumer service for lab-result sync, added Redis caching that cut average API response time by around 40%, containerized services and moved them to Kubernetes with DevOps, and set up GitLab CI pipelines.\",\"experienceProfile\":\"Hands-on individual contributor across three employers with steady tenures — roughly two years at Corvanth, two and a half at Brightlorn, and four-plus at Medorvia — no people-management title stated.\",\"trajectory\":\"Scope widened from internal Flask tools and SQL reports to owning two production microservices and reviewing PRs; the arc is steady growth in ownership rather than a sharp inflection into architectural direction.\",\"hmFlag\":\"Kubernetes is self-described as basic and there is no evidence of designing a distributed system from scratch or resolving a hard consistency or throughput problem — probe whether the Kafka and caching work involved real design tradeoffs.\",\"redFlagNotes\":\"None — tenures are stable and ownership language is active, though the summary's 'recently worked on Kafka' and 'Kubernetes (basic)' suggest these are newer, shallower skills.\"}}",
+    "matchedSkills": [
+      "Python",
+      "Django",
+      "Fastapi",
+      "Microservices",
+      "Kafka",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Node.js"
+    ],
+    "missingSkills": [
+      "Rest APIs",
+      "Cassandra",
+      "Distributed Systems"
+    ],
+    "aiSummary": "Meets the bar — 1 of 1 must-haves evidenced — Owns two production microservices serving 220+ clinics.",
+    "status": "ats_reviewed",
+    "pipelineStage": "shortlist",
+    "screeningMode": "deferred",
+    "createdAt": "2026-09-29T02:16:26.411"
+  },
+  "score": {
+    "id": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+    "applicationId": "9bc309d5-c2c7-4a03-8c36-65e96e816265",
+    "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+    "screeningRunId": null,
+    "classification": "Baseline",
+    "overallScore": 54,
+    "p0Score": 61,
+    "baselinePass": true,
+    "confidence": "high",
+    "needsHumanReview": false,
+    "reasoning": "No hard filter exists in this rubric (both baseline checks are reject_if_missing: false), so baseline_pass is true and the candidate cannot be rejected. YoE = 7 years (from verifiable_fields); the candidate owns two production microservices and improved latency 45%, but ownership is described at the feature/module level with no named throughput, no architectural decision detail, and no on-call or incident ownership, placing them in the 50–79 calibration band.",
+    "summaryJson": {
+      "score": 54,
+      "verdictLabel": "Meets the bar",
+      "coveragePercent": 100,
+      "reason": "Scored 54 out of 100 against a bar of 75 for a strong match — a reasonable fit, not a standout.",
+      "keyPoints": [
+        "Scored 54 out of 100 against a bar of 75 for a strong match — a reasonable fit, not a standout.",
+        "Must-haves: 1 of 1 met.",
+        "Experience: 7 years against 7 required — meets the bar.",
+        "Skill checks: 3 of 5 evidenced.",
+        "Nothing flagged — no risk signal matched, the dates are consistent, and every claim above traces to a quote or a date calculation."
+      ],
+      "headline": "Sneha Samplekar: meets the bar — 1 of 1 must-haves evidenced.",
+      "provisionalVerdict": "Meets the bar",
+      "confidenceLabel": "High confidence",
+      "oneLine": "Meets the bar — 1 of 1 must-haves evidenced — Owns two production microservices serving 220+ clinics.",
+      "whyStrong": [
+        "Owns two production microservices serving 220+ clinics. — “Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics.”",
+        "Cut average API response time by roughly 45% with Redis caching. — “Added Redis caching for doctor availability lookups, reducing average API response time by around 40%.”",
+        "Replaced a nightly batch job with a Kafka consumer service for lab-result sync. — “Built a Kafka consumer service to sync lab results from partner systems, replacing a nightly batch job.”",
+        "Hands-on backend engineering career — “total time worked across every role = 7, inside the 7–10 band — this counts every role, not time in any particular discipline.”"
+      ],
+      "whyCautious": [
+        "Partly met: Debugged and resolved production incidents. Mentions fixing production bugs but no on-call rotation, incident ownership, or a specific incident and resolution.",
+        "Partly met: Owned a high-throughput system end-to-end. Owns two production microservices and improved latency 45%, but no requests-per-second, data volume, or architectural decision detail is given.",
+        "Partly met: Solved a hard distributed systems problem. A real integration problem is named with a solution, but no tradeoffs, failed attempts, or reasoning about alternatives."
+      ],
+      "mustHaves": [
+        {
+          "label": "Total_experience_years >= 7 (from the job's minimum experience field)",
+          "status": "Met",
+          "quote": "total time worked across every role = 7, at or above the required 7 — this counts every role, not time in any particular discipline."
+        }
+      ],
+      "reviewNeeded": [],
+      "contributions": [
+        {
+          "ruleId": "P1-work-experience-shows-the-9283d2",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and impro…",
+          "kind": "Differentiator",
+          "status": "Partly met",
+          "weight": 26,
+          "pointsEarned": 13,
+          "counted": true,
+          "quote": "Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics. … Added Redis caching for doctor availability lookups, reducing average API response time by around 40%.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P2-work-experience-describes-a-88dfbc",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs wer…",
+          "kind": "Differentiator",
+          "status": "Partly met",
+          "weight": 22,
+          "pointsEarned": 11,
+          "counted": true,
+          "quote": "Built a Kafka consumer service to sync lab results from partner systems, replacing a nightly batch job.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P3-work-experience-shows-a-833b65",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural d…",
+          "kind": "Differentiator",
+          "status": "Partly met",
+          "weight": 15,
+          "pointsEarned": 7.5,
+          "counted": true,
+          "quote": "Built internal tools in Python and Flask; wrote SQL reports on PostgreSQL and MySQL. … Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P4-work-experience-shows-the-c75c8f",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns…",
+          "kind": "Differentiator",
+          "status": "Partly met",
+          "weight": 11,
+          "pointsEarned": 5.5,
+          "counted": true,
+          "quote": "Review pull requests and onboard new joiners on the team's codebase and conventions.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "R2-work-experience-contains-at-bc5ff4",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API na…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 6,
+          "pointsEarned": 6,
+          "counted": true,
+          "quote": "Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "R1-work-experience-shows-the-6c9b37",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience shows the candidate has held hands-on backend/software engineering roles producing production backend code as their own professional output, wi…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "total time worked across every role = 7, inside the 7–10 band — this counts every role, not time in any particular discipline.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R4-work-experience-or-projects-223652",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience or projects describes building event-driven systems with Kafka or an equivalent streaming platform (Pulsar, Kinesis, RabbitMQ, NATS) for real-t…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "\"Kafka\" is described in work_experience.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R5-work-experience-contains-at-de8072",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience contains at least one role where the candidate containerized applications with Docker and deployed or operated them on Kubernetes, with CI/CD p…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "\"Docker\" is described in work_experience.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R6-work-experience-contains-at-290b24",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live…",
+          "kind": "Essential",
+          "status": "Partly met",
+          "weight": 5,
+          "pointsEarned": 2.5,
+          "counted": true,
+          "quote": "Fixed production bugs and wrote unit tests to improve coverage from 35% to 70%.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        }
+      ],
+      "undecided": [],
+      "scoreBasis": {
+        "realized": 61,
+        "evaluated": 61,
+        "redFlagPenalty": 0,
+        "evaluatedWeight": 100,
+        "totalWeight": 100
+      },
+      "modelVsComputed": {
+        "computed": 54,
+        "modelClaimed": 52,
+        "difference": 2,
+        "classificationChanged": false
+      },
+      "redFlags": [],
+      "dropped": {
+        "strengths": 0,
+        "redFlags": 0,
+        "evidenceCards": 1
+      }
+    },
+    "resumeQualityJson": {
+      "score": 86,
+      "blocking": [],
+      "scoreable": true,
+      "wordCount": 322,
+      "ambiguities": [],
+      "documentTooThin": false,
+      "populatedFields": 5,
+      "textExtractable": true,
+      "missingCriticalFields": []
+    },
+    "integrityJson": [],
+    "lensDegraded": false,
+    "lensJson": {
+      "hm_flag": "Kubernetes is self-described as basic and there is no evidence of designing a distributed system from scratch or resolving a hard consistency or throughput problem — probe whether the Kafka and caching work involved real design tradeoffs.",
+      "file_name": "resume.pdf",
+      "trajectory": "Scope widened from internal Flask tools and SQL reports to owning two production microservices and reviewing PRs; the arc is steady growth in ownership rather than a sharp inflection into architectural direction.",
+      "craft_signals": "Built a Kafka consumer service for lab-result sync, added Redis caching that cut average API response time by around 40%, containerized services and moved them to Kubernetes with DevOps, and set up GitLab CI pipelines.",
+      "ownership_arc": "Owns the appointment and billing microservices at Medorvia Health Systems used by 220+ clinics since Apr 2022, and built a Kafka consumer replacing a nightly batch job; earlier roles read as feature development inside existing systems.",
+      "red_flag_notes": "None — tenures are stable and ownership language is active, though the summary's 'recently worked on Kafka' and 'Kubernetes (basic)' suggest these are newer, shallower skills.",
+      "domain_proximity": "Seven years in Python/Django backend for health and edtech products, with PostgreSQL, MongoDB, Redis, Docker and recent Kafka and Kubernetes work; company scale and throughput are not stated beyond the 220+ clinic figure.",
+      "experience_profile": "Hands-on individual contributor across three employers with steady tenures — roughly two years at Corvanth, two and a half at Brightlorn, and four-plus at Medorvia — no people-management title stated."
+    },
+    "modelInfo": {
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "latency_ms": 4615
+    },
+    "evidenceCoverage": 1,
+    "verifiedQuoteRate": 1,
+    "coverageLimited": false,
+    "scoreMetricsJson": {
+      "coverage": 1,
+      "per_rule": [
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R1-work-experience-shows-the-6c9b37",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 6,
+          "weight": 6,
+          "counted": true,
+          "rule_id": "R2-work-experience-contains-at-bc5ff4",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R4-work-experience-or-projects-223652",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R5-work-experience-contains-at-de8072",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 2.5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R6-work-experience-contains-at-290b24",
+          "verdict": "partial",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 13,
+          "weight": 26,
+          "counted": true,
+          "rule_id": "P1-work-experience-shows-the-9283d2",
+          "verdict": "partial",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 11,
+          "weight": 22,
+          "counted": true,
+          "rule_id": "P2-work-experience-describes-a-88dfbc",
+          "verdict": "partial",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 7.5,
+          "weight": 15,
+          "counted": true,
+          "rule_id": "P3-work-experience-shows-a-833b65",
+          "verdict": "partial",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 5.5,
+          "weight": 11,
+          "counted": true,
+          "rule_id": "P4-work-experience-shows-the-c75c8f",
+          "verdict": "partial",
+          "rule_type": "p0"
+        }
+      ],
+      "red_flags": [],
+      "cap_reason": "score_below_threshold",
+      "thresholds": {
+        "graded": true,
+        "min_coverage": 0.6,
+        "p0_threshold": 75,
+        "must_have_credit_floor": 0.6667
+      },
+      "total_weight": 100,
+      "quotes_checked": 6,
+      "realized_score": 61,
+      "evaluated_score": 61,
+      "quotes_verified": 6,
+      "coverage_limited": false,
+      "evaluated_weight": 100,
+      "must_have_credit": 0.904,
+      "must_have_weight": 26,
+      "red_flag_penalty": 0,
+      "red_flags_dropped": 0,
+      "verified_quote_rate": 1,
+      "must_have_credit_floor": 0.6667,
+      "must_have_floor_missed": false,
+      "stated_must_have_missed": false,
+      "failed_stated_must_haves": [],
+      "must_have_evaluated_weight": 26
+    },
+    "modelReportedJson": {
+      "p0Score": 52,
+      "confidence": "medium",
+      "overallScore": 52,
+      "classification": "Baseline"
+    },
+    "capReason": "score_below_threshold",
+    "mustHaveCredit": 0.904,
+    "mustHaveWeight": 26,
+    "mustHaveEvaluatedWeight": 26,
+    "gateJson": {
+      "ceiling": null,
+      "coverage": {
+        "ratio": 1,
+        "total": 1,
+        "proven": 1,
+        "unproven": 0,
+        "forced_review": false,
+        "structurally_unprovable": false
+      }
+    },
+    "edgeCaseFlags": [],
+    "secondOpinionJson": null,
+    "promptHash": "181fcc1bf3bd4813",
+    "promptTokens": 11512,
+    "reviewedById": null,
+    "reviewedAt": null,
+    "reviewNote": null,
+    "createdAt": "2026-09-29T02:16:34.091",
+    "updatedAt": "2026-09-29T02:16:34.091",
+    "resumeHash": "8f7894561f2f701955a4c12c7564a7ab69440cc6010fcd3bf9202940e005bb14"
+  },
+  "evidence": [
+    {
+      "id": "d8c67bd4-f34a-4f87-bfdb-5294cda747bd",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "HF-MIN-YEARS-7",
+      "verdict": "pass",
+      "evidenceQuote": "total time worked across every role = 7, at or above the required 7 — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:min_years",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "e3989cb6-5b84-4a0b-972e-94b8e6a359aa",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "P1-work-experience-shows-the-9283d2",
+      "verdict": "partial",
+      "evidenceQuote": "Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics. … Added Redis caching for doctor availability lookups, reducing average API response time by around 40%.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "acf3d388-c0c2-4899-8ae4-22a98b55c983",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "P2-work-experience-describes-a-88dfbc",
+      "verdict": "partial",
+      "evidenceQuote": "Built a Kafka consumer service to sync lab results from partner systems, replacing a nightly batch job.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "a4ab04b5-6b87-434a-a504-ed33031e2c9c",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "P3-work-experience-shows-a-833b65",
+      "verdict": "partial",
+      "evidenceQuote": "Built internal tools in Python and Flask; wrote SQL reports on PostgreSQL and MySQL. … Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "5984a732-0a8c-4a4f-a35e-4fbe986bb0d1",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "P4-work-experience-shows-the-c75c8f",
+      "verdict": "partial",
+      "evidenceQuote": "Review pull requests and onboard new joiners on the team's codebase and conventions.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "4c21bdba-db91-4ca5-b829-869059b0b3fd",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "R1-work-experience-shows-the-6c9b37",
+      "verdict": "pass",
+      "evidenceQuote": "total time worked across every role = 7, inside the 7–10 band — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:range",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "f0b1ca8c-30f6-4252-a043-a45ac27bb05f",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "R2-work-experience-contains-at-bc5ff4",
+      "verdict": "pass",
+      "evidenceQuote": "Own the appointment and billing microservices (Django REST Framework) used by 220+ clinics.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "f9618a6c-85d9-45a2-a9d5-b39175bbae18",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "R4-work-experience-or-projects-223652",
+      "verdict": "pass",
+      "evidenceQuote": "\"Kafka\" is described in work_experience.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "11de5a11-baf2-4e57-90a9-5d604b17f193",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "R5-work-experience-contains-at-de8072",
+      "verdict": "pass",
+      "evidenceQuote": "\"Docker\" is described in work_experience.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "cd8d91bd-5dd8-4417-8228-d9ed522341ab",
+      "candidateScoreId": "f1b7086b-db02-4eae-9c8a-ee3317c351e5",
+      "ruleId": "R6-work-experience-contains-at-290b24",
+      "verdict": "partial",
+      "evidenceQuote": "Fixed production bugs and wrote unit tests to improve coverage from 35% to 70%.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    }
+  ]
+}

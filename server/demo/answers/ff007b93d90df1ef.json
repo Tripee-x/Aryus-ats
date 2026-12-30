@@ -1,0 +1,8 @@
+{
+"ownership_arc":"They have owned the bank's in-house reconciliation platform since 2020, including design decisions, production support and annual audit sign-off. Their earlier core banking work reads as second-line support and contribution to a ledger migration.",
+"domain_proximity":"Their work is reconciliation itself: matching the core banking ledger against NPCI and correspondent bank files, plus NEFT and RTGS returns. It is inside a bank's operations division; transaction volumes are not stated.",
+"craft_signals":"They rewrote matching logic in Java, taking end-of-day breaks from around 300 a day to fewer than 20, and redesigned the PostgreSQL exception queue so netting finishes within the window. Kafka is not mentioned.",
+"experience_profile":"Hands-on across about 10.5 years at one bank in two steady roles, writing code and taking end-of-day escalations. No people management is described, and employment type is not labelled.",
+"trajectory":"They stepped up from second-line core banking support to Assistant Manager in 2019, then took ownership of the reconciliation platform in 2020, with design, hold-or-release decisions and audit evidence in their remit.",
+"hm_flag":"Ask how they fixed the idempotency problems when the clearing house resent a batch, and what part of the design was theirs; the resume says they handled these but not how."
+}

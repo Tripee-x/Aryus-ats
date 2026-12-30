@@ -1,0 +1,305 @@
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* ATS Component Styles — Premium Modern Design System                        */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+    --primary:        #6366f1;
+    --primary-dark:   #4f46e5;
+    --primary-light:  #a5b4fc;
+    --violet:         #8b5cf6;
+    --emerald:        #10b981;
+    --amber:          #f59e0b;
+    --sky:            #0ea5e9;
+    --rose:           #f43f5e;
+    --navy:           #0f172a;
+    --navy-mid:       #1e293b;
+    --navy-soft:      #334155;
+    --text-base:      #0f172a;
+    --text-muted:     #64748b;
+    --text-faint:     #94a3b8;
+    --border:         #e2e8f0;
+    --surface:        #ffffff;
+    --bg:             #f8fafc;
+    --radius-sm:      10px;
+    --radius-md:      16px;
+    --radius-lg:      24px;
+    --radius-xl:      32px;
+    --shadow-sm:      0 1px 3px rgba(15,23,42,0.06), 0 4px 12px rgba(15,23,42,0.04);
+    --shadow-md:      0 4px 16px rgba(15,23,42,0.08), 0 12px 36px rgba(15,23,42,0.06);
+    --shadow-lg:      0 8px 28px rgba(15,23,42,0.10), 0 24px 56px rgba(15,23,42,0.08);
+    --shadow-glow:    0 0 0 3px rgba(99,102,241,0.15);
+}
+
+/* ─── Pipeline Status Tag ─── */
+.pipeline-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+.pipeline-tag::before {
+    content: '';
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+    flex-shrink: 0;
+    opacity: 0.7;
+}
+.pipeline-tag.applied             { background: #eff6ff; color: #2563eb; }
+.pipeline-tag.ats_reviewed        { background: #f0fdf4; color: #16a34a; }
+.pipeline-tag.under_review        { background: #fefce8; color: #ca8a04; }
+.pipeline-tag.interview_assigned  { background: #f5f3ff; color: #7c3aed; }
+.pipeline-tag.interview_in_progress { background: #fef3c7; color: #d97706; }
+.pipeline-tag.interview_completed { background: #ecfdf5; color: #059669; }
+.pipeline-tag.shortlisted         { background: #d1fae5; color: #047857; }
+.pipeline-tag.on_hold             { background: #fef3c7; color: #92400e; }
+.pipeline-tag.rejected            { background: #fff1f2; color: #e11d48; }
+.pipeline-tag.hired               { background: #eff6ff; color: #1d4ed8; }
+.pipeline-tag.draft               { background: #f1f5f9; color: #64748b; }
+.pipeline-tag.published           { background: #d1fae5; color: #047857; }
+.pipeline-tag.closed              { background: #fff1f2; color: #e11d48; }
+
+/* ─── Stat Card ─── */
+.stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 24px 22px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.22s ease, transform 0.22s ease, border-color 0.22s ease;
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+}
+.stat-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.6) 0%, transparent 60%);
+    pointer-events: none;
+}
+.stat-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--card-accent, linear-gradient(90deg, #6366f1, #8b5cf6));
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    opacity: 0;
+    transition: opacity 0.22s ease;
+}
+.stat-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-3px);
+    border-color: rgba(99,102,241,0.2);
+}
+.stat-card:hover::after { opacity: 1; }
+
+/* ─── Filter Bar ─── */
+
+/* ─── Admin Layout — handled by Tailwind in AdminLayout + AdminSidebar ─── */
+
+/* ─── Data Table ─── */
+
+/* ─── Page Header ─── */
+
+/* ─── Cards Grid ─── */
+
+/* ─── Skill Tags ─── */
+.skill-tag {
+    display: inline-block;
+    padding: 3px 9px;
+    background: #eff6ff;
+    color: #3b82f6;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin: 2px;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+.skill-tag.missing { background: #fff1f2; color: #e11d48; }
+.skill-tag.matched { background: #f0fdf4; color: #059669; }
+
+/* ─── Buttons ─── */
+.ats-btn {
+    padding: 9px 20px;
+    border: none;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.1px;
+}
+.ats-btn-primary {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--violet) 100%);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(99,102,241,0.35);
+}
+.ats-btn-primary:hover {
+    box-shadow: 0 6px 20px rgba(99,102,241,0.45);
+    transform: translateY(-1px);
+}
+.ats-btn-secondary {
+    background: var(--surface);
+    color: var(--text-base);
+    border: 1.5px solid var(--border);
+    box-shadow: var(--shadow-sm);
+}
+.ats-btn-secondary:hover {
+    background: var(--bg);
+    border-color: rgba(99,102,241,0.3);
+}
+.ats-btn-sm { padding: 6px 14px; font-size: 0.78rem; }
+
+/* ─── Candidate Drawer ─── */
+.candidate-drawer-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(9,11,20,0.4);
+    z-index: 900;
+    animation: fadeIn 0.2s;
+    backdrop-filter: blur(4px);
+}
+.candidate-drawer {
+    position: fixed;
+    top: 0; right: 0;
+    width: 540px;
+    max-width: 92vw;
+    height: 100%;
+    background: var(--surface);
+    z-index: 901;
+    box-shadow: -16px 0 60px rgba(9,11,20,0.16);
+    animation: slideInRight 0.28s cubic-bezier(0.4,0,0.2,1);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+.candidate-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 26px;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg);
+}
+.candidate-drawer-header h2 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--text-base);
+    margin: 0;
+    letter-spacing: -0.3px;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+.candidate-drawer-close {
+    background: var(--bg);
+    border: 1.5px solid var(--border);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.15s;
+}
+.candidate-drawer-close:hover {
+    background: #fff1f2;
+    border-color: #fca5a5;
+    color: #e11d48;
+}
+.candidate-drawer-body { padding: 26px; flex: 1; }
+
+/* ─── Step Wizard ─── */
+
+/* ─── Form Styles ─── */
+
+/* ─── Job Card (Candidate Portal) ─── */
+.job-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    transition: all 0.22s ease;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+}
+.job-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary), var(--violet));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+.job-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-3px);
+    border-color: rgba(99,102,241,0.2);
+}
+.job-card:hover::before { transform: scaleX(1); }
+.jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 16px;
+}
+
+/* ─── Dashboard Charts ─── */
+
+/* ─── Animated Count-Up Number ─── */
+@keyframes countUp {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Animations ─── */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+@keyframes slideInRight {
+    from { transform: translateX(100%); opacity: 0; }
+    to   { transform: translateX(0);    opacity: 1; }
+}
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-dot {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(16,185,129,0.4); }
+    50%       { box-shadow: 0 0 0 4px rgba(16,185,129,0); }
+}
+
+/* ─── Activity Timeline ─── */
+
+/* ─── Dashboard Page-specific ─── */
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+    .jobs-grid     { grid-template-columns: 1fr; }
+    .candidate-drawer { width: 100vw; }
+}

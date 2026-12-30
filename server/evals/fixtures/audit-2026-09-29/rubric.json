@@ -1,0 +1,1203 @@
+{
+  "id": "72ceb942-f2d9-4756-9789-3a07563b3157",
+  "jobId": "27a76cf2-399f-473c-b6f7-bd5245f4c528",
+  "version": 1,
+  "jdHash": "e941efa96ba1bd4a760ed825a50aea4632501c08c0261320647ab6c258f27b5a",
+  "status": "frozen",
+  "jdAnalysisJson": {
+    "role": "Senior Software Engineer, Backend",
+    "one_liner": "An engineer who has been the person accountable for backend services running in production at real throughput — designed the architecture, chose the datastores, carried the pager when it broke, and made it faster — not someone who implemented tickets inside a system someone else designed.",
+    "red_flags": [
+      {
+        "flag": "Resume shows 7–10 years of experience but every role describes the same scope — building CRUD APIs or maintaining existing services — with no evidence of increasing system complexity or architectural ownership over time.",
+        "lens": "hr",
+        "risk_type": "seniority_mismatch"
+      },
+      {
+        "flag": "Kafka, Kubernetes, Cassandra, and Redis all appear in the skills section but no role description connects any of them to a specific system, problem, or outcome — suggesting exposure rather than hands-on production use.",
+        "lens": "hr",
+        "risk_type": "seniority_mismatch"
+      },
+      {
+        "flag": "Entire backend experience is at consultancies or staff-augmentation firms where the engineer was placed on client teams — ownership of architecture and production outcomes is unclear and likely belonged to the client.",
+        "lens": "hr",
+        "risk_type": "domain_mismatch"
+      },
+      {
+        "flag": "No role in the career history mentions production operations — on-call, incident response, debugging live systems — despite claiming senior backend experience. Suggests the candidate built but never operated.",
+        "lens": "hr",
+        "risk_type": "domain_mismatch"
+      },
+      {
+        "flag": "Tenure pattern shows 12–18 month stints across four or more employers with no promotions and no deepening scope — consistent with someone who leaves before consequences of their architectural decisions surface.",
+        "lens": "hr",
+        "risk_type": "tenure_pattern"
+      }
+    ],
+    "role_type": "engineering",
+    "p0_signals": [
+      "Has owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and improved it based on real operational learnings. Not an implementer of someone else's design.",
+      "Career shows a clear inflection point where scope grew from executing assigned work to shaping what gets built — drove architectural decisions, set technical direction, or defined how a system would be structured before anyone else did.",
+      "Has solved a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, latency — where the answer was not obvious and the tradeoffs were real. Can describe what they tried, what failed, and why the final design won.",
+      "Has mentored engineers and raised the technical bar of a team — not through title, but through code review rigor, design guidance, and setting patterns others adopted.",
+      "Has worked at a company where backend scale was a real constraint — where throughput, latency, and availability were measured and mattered — rather than a place where 'scalable' was aspirational language on a slide."
+    ],
+    "role_context": {
+      "archetype": "builder",
+      "org_stage": "unknown",
+      "seniority_level": "senior",
+      "people_management": false,
+      "domain_constraints": "High-throughput distributed backend systems; event-driven microservices; multi-datastore (PostgreSQL, MongoDB, Cassandra); Kafka; Kubernetes; no specific industry vertical stated"
+    },
+    "gap_questions": [
+      {
+        "impacts": "p0",
+        "options": [
+          "High-scale consumer-facing (millions of requests/day, 10+ services)",
+          "Moderate-scale B2B or internal (thousands of requests/day, <10 services)",
+          "Early-stage / pre-scale (building the first version of the system)",
+          "Not required"
+        ],
+        "question": "What is the actual scale of the systems this role will own — requests per second, data volume, number of services, team size?",
+        "field_target": "p0_signals"
+      },
+      {
+        "impacts": "baseline",
+        "options": [
+          "Greenfield — designing and building new services from scratch",
+          "Scale and evolve — improving and extending an existing high-traffic system",
+          "Mixed — some new builds, some maintenance of existing services",
+          "Not required"
+        ],
+        "question": "Is this a greenfield build role or a scale-and-maintain role on an existing system?",
+        "field_target": "baseline_signals"
+      },
+      {
+        "impacts": "p0",
+        "options": [
+          "Pure IC — mentoring is informal, no direct reports",
+          "Tech lead — no direct reports but owns technical direction for a team",
+          "Player-coach — some management responsibility alongside IC work",
+          "Not required"
+        ],
+        "question": "Does the role require hands-on people management or is 'mentor junior engineers' an IC responsibility?",
+        "field_target": "role_context"
+      },
+      {
+        "impacts": "baseline",
+        "options": [
+          "Early-stage startup — small team, broad ownership, limited infrastructure",
+          "Growth-stage — dedicated teams forming, some specialization",
+          "Established enterprise — specialized roles, mature processes",
+          "Not required"
+        ],
+        "question": "What is the org stage and engineering team size — is this a startup where the engineer wears multiple hats or an established company with dedicated DevOps, QA, and platform teams?",
+        "field_target": "role_context"
+      }
+    ],
+    "baseline_signals": [
+      "Has spent 7–10 years in backend engineering roles where production services were their direct responsibility — not the same two years of scope repeated across five employers, but a career that shows increasing system complexity and ownership over time.",
+      "Has designed and shipped REST APIs and microservices that ran in production under real load — owned the service end-to-end, not contributed to a module inside someone else's architecture.",
+      "Has built event-driven systems using Kafka or an equivalent streaming platform for real-time processing and inter-service communication, and can speak to the operational consequences of those design choices.",
+      "Has made deliberate datastore selection decisions across relational and NoSQL systems (PostgreSQL, MongoDB, Cassandra) — chose the right store for the right access pattern rather than defaulting to one — and has optimized data models for scale.",
+      "Has containerized and operated services on Docker and Kubernetes in collaboration with DevOps, and has worked inside CI/CD pipelines as a normal part of shipping — deployment was part of their job, not someone else's.",
+      "Has debugged and resolved production incidents in high-availability systems — has been on the receiving end of a 3am page and fixed the underlying problem, not just escalated it."
+    ],
+    "jd_quality_score": 7,
+    "vague_requirements": [
+      "leave code that the next person can read, test, and change",
+      "patience for debugging",
+      "sound judgement about data structures, algorithms, and system design",
+      "coach newer engineers so that the whole group improves"
+    ],
+    "inferred_not_explicit": true,
+    "conflicting_requirements": []
+  },
+  "rubricDsl": {
+    "rubric_dsl": {
+      "rules": [
+        {
+          "type": "baseline",
+          "label": "Hands-on backend engineering career",
+          "source": "model",
+          "status": "active",
+          "weight": 5,
+          "rule_id": "R1-work-experience-shows-the-6c9b37",
+          "jd_quote": "7-10 years of backend or software engineering work.",
+          "evaluator": "deterministic",
+          "predicate": {
+            "max": 10,
+            "min": 7,
+            "type": "range",
+            "field": "total_experience_years"
+          },
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "description": "work_experience shows the candidate has held hands-on backend/software engineering roles producing production backend code as their own professional output, with total_experience_years in the 7-10 band. PARTIAL if: total_experience_years is 5-7 or 10-13, or the backend work is real but the career is mostly adjacent engineering (data, platform, DevOps) rather than backend services. FAILS if: no role in work_experience is a hands-on engineering role producing backend code; the candidate's professional output is product management, QA, support, or another non-engineering function; total_experience_years is under 4.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience",
+            "total_experience_years"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 3
+          },
+          "demoted_from_hard_filter": true
+        },
+        {
+          "type": "baseline",
+          "label": "Designed and shipped production REST APIs",
+          "source": "model",
+          "status": "active",
+          "weight": 6,
+          "rule_id": "R2-work-experience-contains-at-bc5ff4",
+          "jd_quote": "REST APIs and microservices that you designed and that real users depended on.",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "description": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API named and the candidate's own ownership of it stated. PARTIAL if: the candidate built REST APIs but only as a contributor inside an architecture someone else designed, or the APIs are internal-only with no production users named. FAILS if: REST API work appears only in skills or a course/project with no production deployment; the role describes consuming APIs rather than building them; the description says 'helped' or 'part of team' with no owned service.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience",
+            "skills"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          }
+        },
+        {
+          "type": "baseline",
+          "label": "Kafka or streaming in production",
+          "source": "model",
+          "status": "active",
+          "weight": 5,
+          "rule_id": "R4-work-experience-or-projects-223652",
+          "jd_quote": "Run the Kafka event streams that carry each scan from one service to the next within seconds.",
+          "evaluator": "deterministic",
+          "predicate": {
+            "in": "work_experience",
+            "type": "corroborated",
+            "any_of": [
+              "Kafka",
+              "Pulsar",
+              "Kinesis",
+              "RabbitMQ",
+              "NATS"
+            ]
+          },
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "description": "work_experience or projects describes building event-driven systems with Kafka or an equivalent streaming platform (Pulsar, Kinesis, RabbitMQ, NATS) for real-time processing or inter-service communication, tied to a specific system and its operational consequences. PARTIAL if: used a message broker in production but only for simple queueing, or the description names the tool without describing the design or its consequences. FAILS if: Kafka appears only in skills with no role or project connecting it to a system; only academic or tutorial use; only consumed messages without designing the event architecture.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience",
+            "projects",
+            "skills"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          }
+        },
+        {
+          "type": "baseline",
+          "label": "Containerized and shipped on Kubernetes",
+          "source": "model",
+          "status": "active",
+          "weight": 5,
+          "rule_id": "R5-work-experience-contains-at-de8072",
+          "jd_quote": "Package services with Docker and run them on Kubernetes alongside the platform team. … Keep the CI/CD pipelines quick enough that shipping several times a day feels routine.",
+          "evaluator": "deterministic",
+          "predicate": {
+            "in": "work_experience",
+            "type": "corroborated",
+            "any_of": [
+              "Docker",
+              "Kubernetes"
+            ]
+          },
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "description": "work_experience contains at least one role where the candidate containerized applications with Docker and deployed or operated them on Kubernetes, with CI/CD pipeline work (Jenkins, GitLab CI/CD, GitHub Actions, or similar) described as part of their own shipping responsibility. PARTIAL if: the candidate used Docker and Kubernetes but deployment was owned by a separate DevOps team and the candidate only wrote manifests or configs, or CI/CD work is mentioned without a named tool or pipeline. FAILS if: Docker or Kubernetes appears only in the skills list with no role connecting it to a deployment; the candidate's role was to consume a platform someone else built with no containerization or pipeline work of their own; the deployment work is entirely local or academic.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience",
+            "skills"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          }
+        },
+        {
+          "type": "baseline",
+          "label": "Debugged and resolved production incidents",
+          "source": "model",
+          "status": "active",
+          "weight": 5,
+          "rule_id": "R6-work-experience-contains-at-290b24",
+          "jd_quote": "Join the on-call rota, trace live incidents to their cause, and fix what let them happen.",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "description": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live systems, or restoring availability — with the candidate's own action and outcome described. PARTIAL if: the candidate mentions production support or troubleshooting but without on-call, incident ownership, or a specific incident and resolution. FAILS if: no role mentions production operations at all; the candidate built systems but never operated them; the debugging described is local development or test-environment only.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          }
+        },
+        {
+          "type": "baseline",
+          "label": "Deliberate multi-datastore selection",
+          "source": "model",
+          "status": "disabled",
+          "weight": 5,
+          "rule_id": "R4-work-experience-or-projects-5ebc3a",
+          "jd_quote": "Pick and tune the right store for each job, whether that is PostgreSQL, MongoDB, or Cassandra.",
+          "evaluator": "deterministic",
+          "predicate": {
+            "n": 2,
+            "type": "n_of_m",
+            "rule_ids": []
+          },
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "description": "work_experience or projects shows the candidate chose between relational and NoSQL stores (PostgreSQL, MongoDB, Cassandra, or equivalents such as MySQL, DynamoDB, ScyllaDB) for specific access patterns, and optimized data models for scale. PARTIAL if: the candidate used two or more stores but the description does not show a selection decision or a modeling tradeoff. FAILS if: only one datastore appears across the whole career; databases appear only in skills with no role connecting them to a system; the work is schema changes on an existing model with no design ownership.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience",
+            "projects",
+            "skills"
+          ],
+          "disabled_reason": "n_of_m references rules the compile did not keep (B4a, B4b).",
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          }
+        },
+        {
+          "type": "p0",
+          "label": "Owned a high-throughput system end-to-end",
+          "source": "model",
+          "status": "active",
+          "weight": 26,
+          "rule_id": "P1-work-experience-shows-the-9283d2",
+          "jd_quote": "Shape backend systems that stay fast and keep working when parcel volume jumps before a holiday.",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "p0_weight"
+          },
+          "description": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and improved it based on real operational learnings — with named scale (requests per second, data volume, latency targets) and the candidate's own accountability. PARTIAL if: the candidate owned a production service but at modest scale, or the ownership is shared with a team and the candidate's specific decisions are unclear. FAILS if: the candidate implemented tickets inside a system someone else designed; the system is described only as 'scalable' with no operational detail; the candidate's role was to maintain an existing service without architectural authority.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience"
+          ]
+        },
+        {
+          "type": "p0",
+          "label": "Solved a hard distributed systems problem",
+          "source": "model",
+          "status": "active",
+          "weight": 22,
+          "rule_id": "P2-work-experience-describes-a-88dfbc",
+          "jd_quote": "A clear grasp of distributed systems: what breaks at scale, and the price of consistency and fault tolerance.",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "p0_weight"
+          },
+          "description": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs were real, including what was tried, what failed, and why the final design won. PARTIAL if: a hard problem is named and a solution described, but without the tradeoffs or the failed attempts. FAILS if: only generic claims of 'scalable' or 'high-performance' systems with no specific problem; the problem described is a routine feature or bug fix; the solution is a standard pattern applied without any reasoning about alternatives.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience"
+          ]
+        },
+        {
+          "type": "p0",
+          "label": "Scope grew from executing to shaping architecture",
+          "source": "model",
+          "status": "active",
+          "weight": 15,
+          "rule_id": "P3-work-experience-shows-a-833b65",
+          "jd_quote": "Bring proposals to design reviews and help the group settle architecture questions.",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "p0_weight"
+          },
+          "description": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural decisions, set technical direction, or defined how a system would be structured before anyone else did, visible as increasing responsibility across roles or a stated shift within a role. PARTIAL if: the candidate shows increasing seniority across roles but the descriptions stay at the execution level, or architectural involvement is implied by title without described decisions. FAILS if: every role describes the same scope of assigned work with no growth; the candidate's titles change but the described work does not; no role shows the candidate defining system structure.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience"
+          ]
+        },
+        {
+          "type": "p0",
+          "label": "Mentored engineers and raised the bar",
+          "source": "model",
+          "status": "active",
+          "weight": 11,
+          "rule_id": "P4-work-experience-shows-the-c75c8f",
+          "jd_quote": "Coach newer engineers through reviews and pairing so that the whole group improves.",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "p0_weight"
+          },
+          "description": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns others adopted — not through a management title. PARTIAL if: the candidate mentored informally or the mentoring is mentioned without evidence of impact on the team's practices. FAILS if: no role mentions mentoring, code review leadership, or setting technical patterns; the candidate only managed people without technical mentorship; the mentoring claim is a single word in a skills list.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience",
+            "skills"
+          ]
+        },
+        {
+          "type": "red_flag",
+          "label": "Same scope repeated across all roles",
+          "source": "model",
+          "status": "active",
+          "weight": null,
+          "rule_id": "RF1-work-experience-shows-7-db7ba2",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "description": "work_experience shows 7+ years of experience but every role describes the same scope — building CRUD APIs or maintaining existing services — with no evidence of increasing system complexity or architectural ownership over time.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience",
+            "total_experience_years"
+          ],
+          "score_penalty": 10
+        },
+        {
+          "type": "red_flag",
+          "label": "Stack listed but never used in a role",
+          "source": "model",
+          "status": "active",
+          "weight": null,
+          "rule_id": "RF2-skills-lists-kafka-kubernetes-e6961b",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "description": "skills lists Kafka, Kubernetes, Cassandra, and Redis but no work_experience or projects description connects any of them to a specific system, problem, or outcome.",
+          "hard_filter": false,
+          "field_target": "skills",
+          "field_targets": [
+            "skills",
+            "work_experience",
+            "projects"
+          ],
+          "score_penalty": 8
+        },
+        {
+          "type": "red_flag",
+          "label": "All backend work at consultancies",
+          "source": "model",
+          "status": "active",
+          "weight": null,
+          "rule_id": "RF3-every-backend-role-in-4b863b",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "description": "Every backend role in work_experience is at a consultancy or staff-augmentation firm where the candidate was placed on client teams, with no role showing direct ownership of architecture or production outcomes.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience"
+          ],
+          "score_penalty": 5
+        },
+        {
+          "type": "red_flag",
+          "label": "No production operations in any role",
+          "source": "model",
+          "status": "active",
+          "weight": null,
+          "rule_id": "RF4-no-role-in-work-e4d9ec",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "description": "No role in work_experience mentions production operations — on-call, incident response, or debugging live systems — despite the candidate claiming senior backend experience.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience"
+          ],
+          "score_penalty": 8
+        },
+        {
+          "type": "red_flag",
+          "label": "Short stints with no deepening scope",
+          "source": "model",
+          "status": "active",
+          "weight": null,
+          "rule_id": "RF5-work-experience-shows-four-848ee5",
+          "evaluator": "llm",
+          "predicate": null,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "description": "work_experience shows four or more roles each lasting 12-18 months or less, with no promotions and no deepening scope across them.",
+          "hard_filter": false,
+          "field_target": "work_experience",
+          "field_targets": [
+            "work_experience"
+          ],
+          "score_penalty": 5
+        },
+        {
+          "type": "baseline",
+          "label": "7+ years of experience",
+          "status": "active",
+          "weight": null,
+          "rule_id": "HF-MIN-YEARS-7",
+          "evaluator": "deterministic",
+          "predicate": {
+            "type": "min_years",
+            "field": "total_experience_years",
+            "value": 7
+          },
+          "provenance": {
+            "created_from": "job_fields"
+          },
+          "description": "total_experience_years >= 7 (from the job's minimum experience field)",
+          "hard_filter": true,
+          "field_target": "total_experience_years",
+          "field_targets": [
+            "total_experience_years",
+            "work_experience"
+          ]
+        }
+      ],
+      "version": "rubric-dsl-v2"
+    },
+    "scoring_config": {
+      "min_coverage": 0.6,
+      "p0_threshold": 75,
+      "must_have_credit_floor": 0.6667,
+      "must_have_weight_share": 30
+    },
+    "scoring_rubric": {
+      "p0_weights": [
+        {
+          "label": "Owned a high-throughput system end-to-end",
+          "signal": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and improved it based on real operational learnings — with named scale (requests per second, data volume, latency targets) and the candidate's own accountability. PARTIAL if: the candidate owned a production service but at modest scale, or the ownership is shared with a team and the candidate's specific decisions are unclear. FAILS if: the candidate implemented tickets inside a system someone else designed; the system is described only as 'scalable' with no operational detail; the candidate's role was to maintain an existing service without architectural authority.",
+          "source": "model",
+          "status": "active",
+          "weight": 35,
+          "rule_id": "P1-work-experience-shows-the-9283d2",
+          "jd_quote": "Shape backend systems that stay fast and keep working when parcel volume jumps before a holiday.",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "p0_weight"
+          },
+          "resume_field": [
+            "work_experience"
+          ]
+        },
+        {
+          "label": "Solved a hard distributed systems problem",
+          "signal": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs were real, including what was tried, what failed, and why the final design won. PARTIAL if: a hard problem is named and a solution described, but without the tradeoffs or the failed attempts. FAILS if: only generic claims of 'scalable' or 'high-performance' systems with no specific problem; the problem described is a routine feature or bug fix; the solution is a standard pattern applied without any reasoning about alternatives.",
+          "source": "model",
+          "status": "active",
+          "weight": 30,
+          "rule_id": "P2-work-experience-describes-a-88dfbc",
+          "jd_quote": "A clear grasp of distributed systems: what breaks at scale, and the price of consistency and fault tolerance.",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "p0_weight"
+          },
+          "resume_field": [
+            "work_experience"
+          ]
+        },
+        {
+          "label": "Scope grew from executing to shaping architecture",
+          "signal": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural decisions, set technical direction, or defined how a system would be structured before anyone else did, visible as increasing responsibility across roles or a stated shift within a role. PARTIAL if: the candidate shows increasing seniority across roles but the descriptions stay at the execution level, or architectural involvement is implied by title without described decisions. FAILS if: every role describes the same scope of assigned work with no growth; the candidate's titles change but the described work does not; no role shows the candidate defining system structure.",
+          "source": "model",
+          "status": "active",
+          "weight": 20,
+          "rule_id": "P3-work-experience-shows-a-833b65",
+          "jd_quote": "Bring proposals to design reviews and help the group settle architecture questions.",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "p0_weight"
+          },
+          "resume_field": [
+            "work_experience"
+          ]
+        },
+        {
+          "label": "Mentored engineers and raised the bar",
+          "signal": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns others adopted — not through a management title. PARTIAL if: the candidate mentored informally or the mentoring is mentioned without evidence of impact on the team's practices. FAILS if: no role mentions mentoring, code review leadership, or setting technical patterns; the candidate only managed people without technical mentorship; the mentoring claim is a single word in a skills list.",
+          "source": "model",
+          "status": "active",
+          "weight": 15,
+          "rule_id": "P4-work-experience-shows-the-c75c8f",
+          "jd_quote": "Coach newer engineers through reviews and pairing so that the whole group improves.",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "p0_weight"
+          },
+          "resume_field": [
+            "work_experience",
+            "skills"
+          ]
+        }
+      ],
+      "baseline_checks": [
+        {
+          "check": "work_experience shows the candidate has held hands-on backend/software engineering roles producing production backend code as their own professional output, with total_experience_years in the 7-10 band. PARTIAL if: total_experience_years is 5-7 or 10-13, or the backend work is real but the career is mostly adjacent engineering (data, platform, DevOps) rather than backend services. FAILS if: no role in work_experience is a hands-on engineering role producing backend code; the candidate's professional output is product management, QA, support, or another non-engineering function; total_experience_years is under 4.",
+          "label": "Hands-on backend engineering career",
+          "source": "model",
+          "status": "active",
+          "rule_id": "R1-work-experience-shows-the-6c9b37",
+          "jd_quote": "7-10 years of backend or software engineering work.",
+          "predicate": {
+            "max": 10,
+            "min": 7,
+            "type": "range",
+            "field": "total_experience_years"
+          },
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "resume_field": [
+            "work_experience",
+            "total_experience_years"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 3
+          },
+          "reject_if_missing": false
+        },
+        {
+          "check": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API named and the candidate's own ownership of it stated. PARTIAL if: the candidate built REST APIs but only as a contributor inside an architecture someone else designed, or the APIs are internal-only with no production users named. FAILS if: REST API work appears only in skills or a course/project with no production deployment; the role describes consuming APIs rather than building them; the description says 'helped' or 'part of team' with no owned service.",
+          "label": "Designed and shipped production REST APIs",
+          "source": "model",
+          "status": "active",
+          "weight": 7.1,
+          "rule_id": "R2-work-experience-contains-at-bc5ff4",
+          "jd_quote": "REST APIs and microservices that you designed and that real users depended on.",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "resume_field": [
+            "work_experience",
+            "skills"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          },
+          "reject_if_missing": false
+        },
+        {
+          "check": "work_experience or projects describes building event-driven systems with Kafka or an equivalent streaming platform (Pulsar, Kinesis, RabbitMQ, NATS) for real-time processing or inter-service communication, tied to a specific system and its operational consequences. PARTIAL if: used a message broker in production but only for simple queueing, or the description names the tool without describing the design or its consequences. FAILS if: Kafka appears only in skills with no role or project connecting it to a system; only academic or tutorial use; only consumed messages without designing the event architecture.",
+          "label": "Kafka or streaming in production",
+          "source": "model",
+          "status": "active",
+          "weight": 5.6,
+          "rule_id": "R4-work-experience-or-projects-223652",
+          "jd_quote": "Run the Kafka event streams that carry each scan from one service to the next within seconds.",
+          "predicate": {
+            "in": "work_experience",
+            "type": "corroborated",
+            "any_of": [
+              "Kafka",
+              "Pulsar",
+              "Kinesis",
+              "RabbitMQ",
+              "NATS"
+            ]
+          },
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "resume_field": [
+            "work_experience",
+            "projects",
+            "skills"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          },
+          "reject_if_missing": false
+        },
+        {
+          "check": "work_experience contains at least one role where the candidate containerized applications with Docker and deployed or operated them on Kubernetes, with CI/CD pipeline work (Jenkins, GitLab CI/CD, GitHub Actions, or similar) described as part of their own shipping responsibility. PARTIAL if: the candidate used Docker and Kubernetes but deployment was owned by a separate DevOps team and the candidate only wrote manifests or configs, or CI/CD work is mentioned without a named tool or pipeline. FAILS if: Docker or Kubernetes appears only in the skills list with no role connecting it to a deployment; the candidate's role was to consume a platform someone else built with no containerization or pipeline work of their own; the deployment work is entirely local or academic.",
+          "label": "Containerized and shipped on Kubernetes",
+          "source": "model",
+          "status": "active",
+          "weight": 5.5,
+          "rule_id": "R5-work-experience-contains-at-de8072",
+          "jd_quote": "Package services with Docker and run them on Kubernetes alongside the platform team. … Keep the CI/CD pipelines quick enough that shipping several times a day feels routine.",
+          "predicate": {
+            "in": "work_experience",
+            "type": "corroborated",
+            "any_of": [
+              "Docker",
+              "Kubernetes"
+            ]
+          },
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "resume_field": [
+            "work_experience",
+            "skills"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          },
+          "reject_if_missing": false
+        },
+        {
+          "check": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live systems, or restoring availability — with the candidate's own action and outcome described. PARTIAL if: the candidate mentions production support or troubleshooting but without on-call, incident ownership, or a specific incident and resolution. FAILS if: no role mentions production operations at all; the candidate built systems but never operated them; the debugging described is local development or test-environment only.",
+          "label": "Debugged and resolved production incidents",
+          "source": "model",
+          "status": "active",
+          "weight": 5.5,
+          "rule_id": "R6-work-experience-contains-at-290b24",
+          "jd_quote": "Join the on-call rota, trace live incidents to their cause, and fix what let them happen.",
+          "_agreement": 0.6666666666666666,
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "resume_field": [
+            "work_experience"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          },
+          "reject_if_missing": false
+        },
+        {
+          "check": "work_experience or projects shows the candidate chose between relational and NoSQL stores (PostgreSQL, MongoDB, Cassandra, or equivalents such as MySQL, DynamoDB, ScyllaDB) for specific access patterns, and optimized data models for scale. PARTIAL if: the candidate used two or more stores but the description does not show a selection decision or a modeling tradeoff. FAILS if: only one datastore appears across the whole career; databases appear only in skills with no role connecting them to a system; the work is schema changes on an existing model with no design ownership.",
+          "label": "Deliberate multi-datastore selection",
+          "source": "model",
+          "status": "disabled",
+          "weight": 5.55,
+          "rule_id": "R4-work-experience-or-projects-5ebc3a",
+          "jd_quote": "Pick and tune the right store for each job, whether that is PostgreSQL, MongoDB, or Cassandra.",
+          "predicate": {
+            "n": 2,
+            "type": "n_of_m",
+            "rule_ids": [
+              "B4a",
+              "B4b"
+            ]
+          },
+          "_agreement": 0.6666666666666666,
+          "provenance": {
+            "created_from": "baseline_check"
+          },
+          "resume_field": [
+            "work_experience",
+            "projects",
+            "skills"
+          ],
+          "hard_filter_votes": {
+            "of": 3,
+            "for": 0
+          },
+          "reject_if_missing": false
+        },
+        {
+          "check": "total_experience_years >= 7 (from the job's minimum experience field)",
+          "label": "7+ years of experience",
+          "source": "job_fields",
+          "status": "active",
+          "rule_id": "HF-MIN-YEARS-7",
+          "predicate": {
+            "type": "min_years",
+            "field": "total_experience_years",
+            "value": 7
+          },
+          "provenance": {
+            "created_from": "job_fields"
+          },
+          "resume_field": [
+            "total_experience_years",
+            "work_experience"
+          ],
+          "reject_if_missing": true
+        }
+      ],
+      "red_flag_checks": [
+        {
+          "check": "work_experience shows 7+ years of experience but every role describes the same scope — building CRUD APIs or maintaining existing services — with no evidence of increasing system complexity or architectural ownership over time.",
+          "label": "Same scope repeated across all roles",
+          "source": "model",
+          "status": "active",
+          "rule_id": "RF1-work-experience-shows-7-db7ba2",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "resume_field": [
+            "work_experience",
+            "total_experience_years"
+          ],
+          "score_penalty": 10,
+          "deprioritize_if_present": true
+        },
+        {
+          "check": "skills lists Kafka, Kubernetes, Cassandra, and Redis but no work_experience or projects description connects any of them to a specific system, problem, or outcome.",
+          "label": "Stack listed but never used in a role",
+          "source": "model",
+          "status": "active",
+          "rule_id": "RF2-skills-lists-kafka-kubernetes-e6961b",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "resume_field": [
+            "skills",
+            "work_experience",
+            "projects"
+          ],
+          "score_penalty": 8,
+          "deprioritize_if_present": true
+        },
+        {
+          "check": "Every backend role in work_experience is at a consultancy or staff-augmentation firm where the candidate was placed on client teams, with no role showing direct ownership of architecture or production outcomes.",
+          "label": "All backend work at consultancies",
+          "source": "model",
+          "status": "active",
+          "rule_id": "RF3-every-backend-role-in-4b863b",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "resume_field": [
+            "work_experience"
+          ],
+          "score_penalty": 5,
+          "deprioritize_if_present": true
+        },
+        {
+          "check": "No role in work_experience mentions production operations — on-call, incident response, or debugging live systems — despite the candidate claiming senior backend experience.",
+          "label": "No production operations in any role",
+          "source": "model",
+          "status": "active",
+          "rule_id": "RF4-no-role-in-work-e4d9ec",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "resume_field": [
+            "work_experience"
+          ],
+          "score_penalty": 8,
+          "deprioritize_if_present": true
+        },
+        {
+          "check": "work_experience shows four or more roles each lasting 12-18 months or less, with no promotions and no deepening scope across them.",
+          "label": "Short stints with no deepening scope",
+          "source": "model",
+          "status": "active",
+          "rule_id": "RF5-work-experience-shows-four-848ee5",
+          "_agreement": 1,
+          "provenance": {
+            "created_from": "red_flag"
+          },
+          "resume_field": [
+            "work_experience"
+          ],
+          "score_penalty": 5,
+          "deprioritize_if_present": true
+        }
+      ]
+    },
+    "screening_summary": "We are looking for a senior backend engineer who has personally owned production services at real scale — designed the architecture, chose the datastores, carried the pager, and made the system faster — rather than someone who implemented tickets inside a system someone else designed. The strongest differentiator is end-to-end ownership of a high-throughput system plus a concrete hard distributed-systems problem they diagnosed and solved with real tradeoffs. Candidates whose backend technologies appear only in a skills list, or whose career shows the same scope repeated without growing architectural responsibility, are the ones to screen out.",
+    "scoring_calibration": {
+      "mid": "Solid backend engineer with production REST/microservices experience and hands-on Kafka, Docker/Kubernetes, and multi-datastore work, but ownership is described at the feature or module level rather than as end-to-end accountability for a system's architecture and uptime.",
+      "top": "Shows 7-10 years of backend engineering with at least one role where they owned a high-throughput production service end-to-end — made the architecture calls, chose the datastores, carried the pager, and improved it from real operational learnings.",
+      "weak": "Backend experience is CRUD APIs or maintenance work with no evidence of architectural ownership, no production operations, and Kafka/Kubernetes/Cassandra appearing only in the skills list without any role connecting them to a system or outcome."
+    },
+    "required_resume_fields": [
+      "name",
+      "work_experience",
+      "total_experience_years",
+      "skills",
+      "projects"
+    ],
+    "final_evaluation_prompt": "You are screening resumes for Senior Software Engineer, Backend. Seniority: senior. Organisation stage: unknown. Role archetype: builder.\n\nSCREENING OBJECTIVE: An engineer who has been the person accountable for backend services running in production at real throughput — designed the architecture, chose the datastores, carried the pager when it broke, and made it faster — not someone who implemented tickets inside a system someone else designed.\n\nHARD FILTERS: none. No single requirement disqualifies a candidate outright on this role.\n\nSCORED REQUIREMENTS — each is fully evaluated and contributes to the score.\nNone of these can by itself end a candidacy. A miss here lowers the score; it is not a rejection.\nREQUIREMENT 1 [R2-work-experience-contains-at-bc5ff4] (work_experience, skills): work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API named and the candidate's own ownership of it stated. PARTIAL if: the candidate built REST APIs but only as a contributor inside an architecture someone else designed, or the APIs are internal-only with no production users named.\nREQUIREMENT 2 [R6-work-experience-contains-at-290b24] (work_experience): work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live systems, or restoring availability — with the candidate's own action and outcome described. PARTIAL if: the candidate mentions production support or troubleshooting but without on-call, incident ownership, or a specific incident and resolution.\n\nP0 SIGNALS — what separates a strong hire from an adequate one. Weights sum to 100.\n[P1-work-experience-shows-the-9283d2] weight 26 (work_experience): work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and improved it based on real operational learnings — with named scale (requests per second, data volume, latency targets) and the candidate's own accountability. PARTIAL if: the candidate owned a production service but at modest scale, or the ownership is shared with a team and the candidate's specific decisions are unclear. FAILS if: the candidate implemented tickets inside a system someone else designed; the system is described only as 'scalable' with no operational detail; the candidate's role was to maintain an existing service without architectural authority.\n[P2-work-experience-describes-a-88dfbc] weight 22 (work_experience): work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs were real, including what was tried, what failed, and why the final design won. PARTIAL if: a hard problem is named and a solution described, but without the tradeoffs or the failed attempts. FAILS if: only generic claims of 'scalable' or 'high-performance' systems with no specific problem; the problem described is a routine feature or bug fix; the solution is a standard pattern applied without any reasoning about alternatives.\n[P3-work-experience-shows-a-833b65] weight 15 (work_experience): work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural decisions, set technical direction, or defined how a system would be structured before anyone else did, visible as increasing responsibility across roles or a stated shift within a role. PARTIAL if: the candidate shows increasing seniority across roles but the descriptions stay at the execution level, or architectural involvement is implied by title without described decisions. FAILS if: every role describes the same scope of assigned work with no growth; the candidate's titles change but the described work does not; no role shows the candidate defining system structure.\n[P4-work-experience-shows-the-c75c8f] weight 11 (work_experience, skills): work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns others adopted — not through a management title. PARTIAL if: the candidate mentored informally or the mentoring is mentioned without evidence of impact on the team's practices. FAILS if: no role mentions mentoring, code review leadership, or setting technical patterns; the candidate only managed people without technical mentorship; the mentoring claim is a single word in a skills list.\n\nRED FLAGS — these DEPRIORITISE a candidate. A red flag is never by itself a rejection.\n[RF1-work-experience-shows-7-db7ba2] (work_experience, total_experience_years): work_experience shows 7+ years of experience but every role describes the same scope — building CRUD APIs or maintaining existing services — with no evidence of increasing system complexity or architectural ownership over time.\n[RF2-skills-lists-kafka-kubernetes-e6961b] (skills, work_experience, projects): skills lists Kafka, Kubernetes, Cassandra, and Redis but no work_experience or projects description connects any of them to a specific system, problem, or outcome.\n[RF3-every-backend-role-in-4b863b] (work_experience): Every backend role in work_experience is at a consultancy or staff-augmentation firm where the candidate was placed on client teams, with no role showing direct ownership of architecture or production outcomes.\n[RF4-no-role-in-work-e4d9ec] (work_experience): No role in work_experience mentions production operations — on-call, incident response, or debugging live systems — despite the candidate claiming senior backend experience.\n[RF5-work-experience-shows-four-848ee5] (work_experience): work_experience shows four or more roles each lasting 12-18 months or less, with no promotions and no deepening scope across them.\n\nWHAT COUNTS:\n[R2-work-experience-contains-at-bc5ff4] PASSES if: work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API named and the candidate's own ownership of it stated. PARTIAL if: the candidate built REST APIs but only as a contributor inside an architecture someone else designed, or the APIs are internal-only with no production users named.\n[R6-work-experience-contains-at-290b24] PASSES if: work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live systems, or restoring availability — with the candidate's own action and outcome described. PARTIAL if: the candidate mentions production support or troubleshooting but without on-call, incident ownership, or a specific incident and resolution.\n\nWHAT DOES NOT COUNT — plausible-looking evidence that does not satisfy the rule:\n[R2-work-experience-contains-at-bc5ff4] FAILS for: REST API work appears only in skills or a course/project with no production deployment; the role describes consuming APIs rather than building them; the description says 'helped' or 'part of team' with no owned service.\n[R6-work-experience-contains-at-290b24] FAILS for: no role mentions production operations at all; the candidate built systems but never operated them; the debugging described is local development or test-environment only.\n\nSCORING CALIBRATION:\nP0 score 80–100: Shows 7-10 years of backend engineering with at least one role where they owned a high-throughput production service end-to-end — made the architecture calls, chose the datastores, carried the pager, and improved it from real operational learnings.\nP0 score 50–79: Solid backend engineer with production REST/microservices experience and hands-on Kafka, Docker/Kubernetes, and multi-datastore work, but ownership is described at the feature or module level rather than as end-to-end accountability for a system's architecture and uptime.\nP0 score below 50: Backend experience is CRUD APIs or maintenance work with no evidence of architectural ownership, no production operations, and Kafka/Kubernetes/Cassandra appearing only in the skills list without any role connecting them to a system or outcome.\n\nSTRENGTHS — record what this person is genuinely good at, not only what they lack.\nFor every requirement or P0 signal the candidate clearly meets, state the strength in one plain sentence\nand attach the resume text that shows it. A strength with no supporting quote must not be reported.\nReport strengths for rejected candidates too: a person can fail a filter and still be strong elsewhere,\nand hiding that turns a screening result into an argument rather than an assessment.\n\nMETHOD: evaluate the hard filters first and reject on any failure. Then score the scored requirements\nand the P0 signals for candidates who passed. Then note red flags. Then record strengths.\nBe conservative: never infer evidence that is not in the resume. If you cannot find text that settles a\nrule, mark it needs_review rather than guessing either way.\n\nABSOLUTE EVALUATION RULE: This is not a competition. Apply every hard filter as a fixed pass/fail\nthreshold — not a curve relative to this batch. If all candidates in the batch fail a baseline check,\nall must be classified Reject. Do NOT promote the least-bad candidate to Baseline or P0 because no one\nbetter is present. P0 means the candidate genuinely matches the P0 signal definitions above, not that\nthey are the top scorer in a weak pool. Baseline means all hard filters passed with some (not\nexceptional) P0 evidence. Returning all Rejects is the correct output when no one meets the bar. Do not\ninvent weak passes to avoid an all-Reject result."
+  },
+  "finalEvaluationPrompt": "You are screening resumes for Senior Software Engineer, Backend. Seniority: senior. Organisation stage: unknown. Role archetype: builder.\n\nSCREENING OBJECTIVE: An engineer who has been the person accountable for backend services running in production at real throughput — designed the architecture, chose the datastores, carried the pager when it broke, and made it faster — not someone who implemented tickets inside a system someone else designed.\n\nHARD FILTERS: none. No single requirement disqualifies a candidate outright on this role.\n\nSCORED REQUIREMENTS — each is fully evaluated and contributes to the score.\nNone of these can by itself end a candidacy. A miss here lowers the score; it is not a rejection.\nREQUIREMENT 1 [R2-work-experience-contains-at-bc5ff4] (work_experience, skills): work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API named and the candidate's own ownership of it stated. PARTIAL if: the candidate built REST APIs but only as a contributor inside an architecture someone else designed, or the APIs are internal-only with no production users named.\nREQUIREMENT 2 [R6-work-experience-contains-at-290b24] (work_experience): work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live systems, or restoring availability — with the candidate's own action and outcome described. PARTIAL if: the candidate mentions production support or troubleshooting but without on-call, incident ownership, or a specific incident and resolution.\n\nP0 SIGNALS — what separates a strong hire from an adequate one. Weights sum to 100.\n[P1-work-experience-shows-the-9283d2] weight 26 (work_experience): work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and improved it based on real operational learnings — with named scale (requests per second, data volume, latency targets) and the candidate's own accountability. PARTIAL if: the candidate owned a production service but at modest scale, or the ownership is shared with a team and the candidate's specific decisions are unclear. FAILS if: the candidate implemented tickets inside a system someone else designed; the system is described only as 'scalable' with no operational detail; the candidate's role was to maintain an existing service without architectural authority.\n[P2-work-experience-describes-a-88dfbc] weight 22 (work_experience): work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs were real, including what was tried, what failed, and why the final design won. PARTIAL if: a hard problem is named and a solution described, but without the tradeoffs or the failed attempts. FAILS if: only generic claims of 'scalable' or 'high-performance' systems with no specific problem; the problem described is a routine feature or bug fix; the solution is a standard pattern applied without any reasoning about alternatives.\n[P3-work-experience-shows-a-833b65] weight 15 (work_experience): work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural decisions, set technical direction, or defined how a system would be structured before anyone else did, visible as increasing responsibility across roles or a stated shift within a role. PARTIAL if: the candidate shows increasing seniority across roles but the descriptions stay at the execution level, or architectural involvement is implied by title without described decisions. FAILS if: every role describes the same scope of assigned work with no growth; the candidate's titles change but the described work does not; no role shows the candidate defining system structure.\n[P4-work-experience-shows-the-c75c8f] weight 11 (work_experience, skills): work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns others adopted — not through a management title. PARTIAL if: the candidate mentored informally or the mentoring is mentioned without evidence of impact on the team's practices. FAILS if: no role mentions mentoring, code review leadership, or setting technical patterns; the candidate only managed people without technical mentorship; the mentoring claim is a single word in a skills list.\n\nRED FLAGS — these DEPRIORITISE a candidate. A red flag is never by itself a rejection.\n[RF1-work-experience-shows-7-db7ba2] (work_experience, total_experience_years): work_experience shows 7+ years of experience but every role describes the same scope — building CRUD APIs or maintaining existing services — with no evidence of increasing system complexity or architectural ownership over time.\n[RF2-skills-lists-kafka-kubernetes-e6961b] (skills, work_experience, projects): skills lists Kafka, Kubernetes, Cassandra, and Redis but no work_experience or projects description connects any of them to a specific system, problem, or outcome.\n[RF3-every-backend-role-in-4b863b] (work_experience): Every backend role in work_experience is at a consultancy or staff-augmentation firm where the candidate was placed on client teams, with no role showing direct ownership of architecture or production outcomes.\n[RF4-no-role-in-work-e4d9ec] (work_experience): No role in work_experience mentions production operations — on-call, incident response, or debugging live systems — despite the candidate claiming senior backend experience.\n[RF5-work-experience-shows-four-848ee5] (work_experience): work_experience shows four or more roles each lasting 12-18 months or less, with no promotions and no deepening scope across them.\n\nWHAT COUNTS:\n[R2-work-experience-contains-at-bc5ff4] PASSES if: work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API named and the candidate's own ownership of it stated. PARTIAL if: the candidate built REST APIs but only as a contributor inside an architecture someone else designed, or the APIs are internal-only with no production users named.\n[R6-work-experience-contains-at-290b24] PASSES if: work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live systems, or restoring availability — with the candidate's own action and outcome described. PARTIAL if: the candidate mentions production support or troubleshooting but without on-call, incident ownership, or a specific incident and resolution.\n\nWHAT DOES NOT COUNT — plausible-looking evidence that does not satisfy the rule:\n[R2-work-experience-contains-at-bc5ff4] FAILS for: REST API work appears only in skills or a course/project with no production deployment; the role describes consuming APIs rather than building them; the description says 'helped' or 'part of team' with no owned service.\n[R6-work-experience-contains-at-290b24] FAILS for: no role mentions production operations at all; the candidate built systems but never operated them; the debugging described is local development or test-environment only.\n\nSCORING CALIBRATION:\nP0 score 80–100: Shows 7-10 years of backend engineering with at least one role where they owned a high-throughput production service end-to-end — made the architecture calls, chose the datastores, carried the pager, and improved it from real operational learnings.\nP0 score 50–79: Solid backend engineer with production REST/microservices experience and hands-on Kafka, Docker/Kubernetes, and multi-datastore work, but ownership is described at the feature or module level rather than as end-to-end accountability for a system's architecture and uptime.\nP0 score below 50: Backend experience is CRUD APIs or maintenance work with no evidence of architectural ownership, no production operations, and Kafka/Kubernetes/Cassandra appearing only in the skills list without any role connecting them to a system or outcome.\n\nSTRENGTHS — record what this person is genuinely good at, not only what they lack.\nFor every requirement or P0 signal the candidate clearly meets, state the strength in one plain sentence\nand attach the resume text that shows it. A strength with no supporting quote must not be reported.\nReport strengths for rejected candidates too: a person can fail a filter and still be strong elsewhere,\nand hiding that turns a screening result into an argument rather than an assessment.\n\nMETHOD: evaluate the hard filters first and reject on any failure. Then score the scored requirements\nand the P0 signals for candidates who passed. Then note red flags. Then record strengths.\nBe conservative: never infer evidence that is not in the resume. If you cannot find text that settles a\nrule, mark it needs_review rather than guessing either way.\n\nABSOLUTE EVALUATION RULE: This is not a competition. Apply every hard filter as a fixed pass/fail\nthreshold — not a curve relative to this batch. If all candidates in the batch fail a baseline check,\nall must be classified Reject. Do NOT promote the least-bad candidate to Baseline or P0 because no one\nbetter is present. P0 means the candidate genuinely matches the P0 signal definitions above, not that\nthey are the top scorer in a weak pool. Baseline means all hard filters passed with some (not\nexceptional) P0 evidence. Returning all Rejects is the correct output when no one meets the bar. Do not\ninvent weak passes to avoid an all-Reject result.",
+  "consensusJson": {
+    "kept": 15,
+    "lenses": [
+      "literalist",
+      "equivalence",
+      "risk"
+    ],
+    "quorum": 2,
+    "dropped": 3,
+    "compiles": 3,
+    "degraded": false,
+    "consensus": true,
+    "untraceable": [],
+    "droppedClaims": [
+      {
+        "type": "baseline",
+        "claim": "work_experience shows the candidate made deliberate datastore selection decisions across relational and NoSQL systems — ",
+        "agreement": 0.3333333333333333
+      },
+      {
+        "type": "baseline",
+        "claim": "work_experience shows the candidate debugged and resolved production incidents in high-availability systems — on-call ro",
+        "agreement": 0.3333333333333333
+      },
+      {
+        "type": "baseline",
+        "claim": "total_experience_years falls within the 7-10 year band the role names.",
+        "agreement": 0.3333333333333333
+      }
+    ],
+    "agreementScore": 49,
+    "compilesRequested": 3,
+    "structuredKnockouts": {
+      "added": [
+        "HF-MIN-YEARS-7"
+      ],
+      "demoted": [
+        "R1-work-experience-shows-the-6c9b37"
+      ]
+    },
+    "ruleCountsPerCompile": [
+      15,
+      15,
+      16
+    ],
+    "repairedMetaPredicates": [
+      "R4-work-experience-or-projects-5ebc3a"
+    ],
+    "hardFilterCountsPerCompile": [
+      1,
+      1,
+      1
+    ]
+  },
+  "compilesUsed": 3,
+  "agreementScore": 49,
+  "warnings": [
+    "Rule R2-work-experience-contains-at-bc5ff4 asks for two things at once (\"AND\") — no single resume passage can evidence it, so the evidence for it will not verify. Split it into two checks.",
+    "Rule R4-work-experience-or-projects-223652 asks for two things at once (\"AND\") — no single resume passage can evidence it, so the evidence for it will not verify. Split it into two checks.",
+    "Rule R5-work-experience-contains-at-de8072 asks for two things at once (\"AND\") — no single resume passage can evidence it, so the evidence for it will not verify. Split it into two checks.",
+    "Rule R6-work-experience-contains-at-290b24 asks for two things at once (\"AND\") — no single resume passage can evidence it, so the evidence for it will not verify. Split it into two checks.",
+    "Rule P1-work-experience-shows-the-9283d2 asks for two things at once (\"AND\") — no single resume passage can evidence it, so the evidence for it will not verify. Split it into two checks.",
+    "Rule P1-work-experience-shows-the-9283d2 states a 313-character requirement before its FAILS-if clause — too broad to evidence with one quote. Narrow or split it.",
+    "Rule P2-work-experience-describes-a-88dfbc asks for two things at once (\"AND\") — no single resume passage can evidence it, so the evidence for it will not verify. Split it into two checks.",
+    "Rule P3-work-experience-shows-a-833b65 states a 345-character requirement before its FAILS-if clause — too broad to evidence with one quote. Narrow or split it.",
+    "Rule P4-work-experience-shows-the-c75c8f asks for two things at once (\"AND\") — no single resume passage can evidence it, so the evidence for it will not verify. Split it into two checks.",
+    "Rule RF5-work-experience-shows-four-848ee5 asks for two things at once (\"AND\") — no single resume passage can evidence it, so the evidence for it will not verify. Split it into two checks."
+  ],
+  "proxyWarnings": [],
+  "frozenAt": "2026-09-29T02:10:49.427",
+  "frozenById": "00000000-0000-4000-8000-000000000001",
+  "createdAt": "2026-09-29T02:10:03.641",
+  "updatedAt": "2026-09-29T02:10:49.428",
+  "compileInputHash": "2efd26db928af60c7b8f2479faa1520c119ead7bef939343f8e164e8a35e7559",
+  "rules": [
+    {
+      "id": "adaf53e8-0172-4152-83ab-f8495cd43e11",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "HF-MIN-YEARS-7",
+      "type": "baseline",
+      "description": "total_experience_years >= 7 (from the job's minimum experience field)",
+      "fieldTarget": "total_experience_years",
+      "weight": null,
+      "hardFilter": true,
+      "status": "active",
+      "scorePenalty": null,
+      "source": null,
+      "provenance": {
+        "created_from": "job_fields"
+      }
+    },
+    {
+      "id": "b6719ef0-7651-43e4-894b-e938edb227d3",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "P1-work-experience-shows-the-9283d2",
+      "type": "p0",
+      "description": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and improved it based on real operational learnings — with named scale (requests per second, data volume, latency targets) and the candidate's own accountability. PARTIAL if: the candidate owned a production service but at modest scale, or the ownership is shared with a team and the candidate's specific decisions are unclear. FAILS if: the candidate implemented tickets inside a system someone else designed; the system is described only as 'scalable' with no operational detail; the candidate's role was to maintain an existing service without architectural authority.",
+      "fieldTarget": "work_experience",
+      "weight": 26,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "p0_weight"
+      }
+    },
+    {
+      "id": "1df1688d-0e44-4a5c-bc5e-ab1854fd33c6",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "P2-work-experience-describes-a-88dfbc",
+      "type": "p0",
+      "description": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs were real, including what was tried, what failed, and why the final design won. PARTIAL if: a hard problem is named and a solution described, but without the tradeoffs or the failed attempts. FAILS if: only generic claims of 'scalable' or 'high-performance' systems with no specific problem; the problem described is a routine feature or bug fix; the solution is a standard pattern applied without any reasoning about alternatives.",
+      "fieldTarget": "work_experience",
+      "weight": 22,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "p0_weight"
+      }
+    },
+    {
+      "id": "00d3c49d-ddca-45d8-b389-9642832c29db",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "P3-work-experience-shows-a-833b65",
+      "type": "p0",
+      "description": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural decisions, set technical direction, or defined how a system would be structured before anyone else did, visible as increasing responsibility across roles or a stated shift within a role. PARTIAL if: the candidate shows increasing seniority across roles but the descriptions stay at the execution level, or architectural involvement is implied by title without described decisions. FAILS if: every role describes the same scope of assigned work with no growth; the candidate's titles change but the described work does not; no role shows the candidate defining system structure.",
+      "fieldTarget": "work_experience",
+      "weight": 15,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "p0_weight"
+      }
+    },
+    {
+      "id": "9b491926-98ea-47e3-b2cf-63a7ba9769ed",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "P4-work-experience-shows-the-c75c8f",
+      "type": "p0",
+      "description": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns others adopted — not through a management title. PARTIAL if: the candidate mentored informally or the mentoring is mentioned without evidence of impact on the team's practices. FAILS if: no role mentions mentoring, code review leadership, or setting technical patterns; the candidate only managed people without technical mentorship; the mentoring claim is a single word in a skills list.",
+      "fieldTarget": "work_experience",
+      "weight": 11,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "p0_weight"
+      }
+    },
+    {
+      "id": "20c9846c-5ab1-4788-8094-a3ea2fdedd44",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "R1-work-experience-shows-the-6c9b37",
+      "type": "baseline",
+      "description": "work_experience shows the candidate has held hands-on backend/software engineering roles producing production backend code as their own professional output, with total_experience_years in the 7-10 band. PARTIAL if: total_experience_years is 5-7 or 10-13, or the backend work is real but the career is mostly adjacent engineering (data, platform, DevOps) rather than backend services. FAILS if: no role in work_experience is a hands-on engineering role producing backend code; the candidate's professional output is product management, QA, support, or another non-engineering function; total_experience_years is under 4.",
+      "fieldTarget": "work_experience",
+      "weight": 5,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "baseline_check"
+      }
+    },
+    {
+      "id": "fc89f44e-51e4-48ce-8c2f-a30ec7069d30",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "R2-work-experience-contains-at-bc5ff4",
+      "type": "baseline",
+      "description": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API named and the candidate's own ownership of it stated. PARTIAL if: the candidate built REST APIs but only as a contributor inside an architecture someone else designed, or the APIs are internal-only with no production users named. FAILS if: REST API work appears only in skills or a course/project with no production deployment; the role describes consuming APIs rather than building them; the description says 'helped' or 'part of team' with no owned service.",
+      "fieldTarget": "work_experience",
+      "weight": 6,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "baseline_check"
+      }
+    },
+    {
+      "id": "84f64b6e-07b9-4e63-aa22-4adf21c7cc02",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "R4-work-experience-or-projects-223652",
+      "type": "baseline",
+      "description": "work_experience or projects describes building event-driven systems with Kafka or an equivalent streaming platform (Pulsar, Kinesis, RabbitMQ, NATS) for real-time processing or inter-service communication, tied to a specific system and its operational consequences. PARTIAL if: used a message broker in production but only for simple queueing, or the description names the tool without describing the design or its consequences. FAILS if: Kafka appears only in skills with no role or project connecting it to a system; only academic or tutorial use; only consumed messages without designing the event architecture.",
+      "fieldTarget": "work_experience",
+      "weight": 5,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "baseline_check"
+      }
+    },
+    {
+      "id": "a81837cb-46ae-449e-8f19-60f2e0ce04fd",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "R4-work-experience-or-projects-5ebc3a",
+      "type": "baseline",
+      "description": "work_experience or projects shows the candidate chose between relational and NoSQL stores (PostgreSQL, MongoDB, Cassandra, or equivalents such as MySQL, DynamoDB, ScyllaDB) for specific access patterns, and optimized data models for scale. PARTIAL if: the candidate used two or more stores but the description does not show a selection decision or a modeling tradeoff. FAILS if: only one datastore appears across the whole career; databases appear only in skills with no role connecting them to a system; the work is schema changes on an existing model with no design ownership.",
+      "fieldTarget": "work_experience",
+      "weight": 5,
+      "hardFilter": false,
+      "status": "disabled",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "baseline_check"
+      }
+    },
+    {
+      "id": "e16d8e6f-995f-4c18-9ad6-2f717cb529e3",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "R5-work-experience-contains-at-de8072",
+      "type": "baseline",
+      "description": "work_experience contains at least one role where the candidate containerized applications with Docker and deployed or operated them on Kubernetes, with CI/CD pipeline work (Jenkins, GitLab CI/CD, GitHub Actions, or similar) described as part of their own shipping responsibility. PARTIAL if: the candidate used Docker and Kubernetes but deployment was owned by a separate DevOps team and the candidate only wrote manifests or configs, or CI/CD work is mentioned without a named tool or pipeline. FAILS if: Docker or Kubernetes appears only in the skills list with no role connecting it to a deployment; the candidate's role was to consume a platform someone else built with no containerization or pipeline work of their own; the deployment work is entirely local or academic.",
+      "fieldTarget": "work_experience",
+      "weight": 5,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "baseline_check"
+      }
+    },
+    {
+      "id": "e13bf9f6-3c69-4cea-a6e0-0baac6807004",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "R6-work-experience-contains-at-290b24",
+      "type": "baseline",
+      "description": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live systems, or restoring availability — with the candidate's own action and outcome described. PARTIAL if: the candidate mentions production support or troubleshooting but without on-call, incident ownership, or a specific incident and resolution. FAILS if: no role mentions production operations at all; the candidate built systems but never operated them; the debugging described is local development or test-environment only.",
+      "fieldTarget": "work_experience",
+      "weight": 5,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": null,
+      "source": "model",
+      "provenance": {
+        "created_from": "baseline_check"
+      }
+    },
+    {
+      "id": "d323e6bf-3f1b-44b4-89e3-a0d8e98f62c4",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "RF1-work-experience-shows-7-db7ba2",
+      "type": "red_flag",
+      "description": "work_experience shows 7+ years of experience but every role describes the same scope — building CRUD APIs or maintaining existing services — with no evidence of increasing system complexity or architectural ownership over time.",
+      "fieldTarget": "work_experience",
+      "weight": null,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": 10,
+      "source": "model",
+      "provenance": {
+        "created_from": "red_flag"
+      }
+    },
+    {
+      "id": "48adf417-49a3-49cc-892e-892133101a8e",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "RF2-skills-lists-kafka-kubernetes-e6961b",
+      "type": "red_flag",
+      "description": "skills lists Kafka, Kubernetes, Cassandra, and Redis but no work_experience or projects description connects any of them to a specific system, problem, or outcome.",
+      "fieldTarget": "skills",
+      "weight": null,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": 8,
+      "source": "model",
+      "provenance": {
+        "created_from": "red_flag"
+      }
+    },
+    {
+      "id": "0f3838ed-8d08-4da3-afb8-f74ed3243ff3",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "RF3-every-backend-role-in-4b863b",
+      "type": "red_flag",
+      "description": "Every backend role in work_experience is at a consultancy or staff-augmentation firm where the candidate was placed on client teams, with no role showing direct ownership of architecture or production outcomes.",
+      "fieldTarget": "work_experience",
+      "weight": null,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": 5,
+      "source": "model",
+      "provenance": {
+        "created_from": "red_flag"
+      }
+    },
+    {
+      "id": "50deed9d-b3f0-4158-a884-943ffe08d94d",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "RF4-no-role-in-work-e4d9ec",
+      "type": "red_flag",
+      "description": "No role in work_experience mentions production operations — on-call, incident response, or debugging live systems — despite the candidate claiming senior backend experience.",
+      "fieldTarget": "work_experience",
+      "weight": null,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": 8,
+      "source": "model",
+      "provenance": {
+        "created_from": "red_flag"
+      }
+    },
+    {
+      "id": "0eec8524-66fb-406a-b9a5-6188ae9fabb9",
+      "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+      "ruleId": "RF5-work-experience-shows-four-848ee5",
+      "type": "red_flag",
+      "description": "work_experience shows four or more roles each lasting 12-18 months or less, with no promotions and no deepening scope across them.",
+      "fieldTarget": "work_experience",
+      "weight": null,
+      "hardFilter": false,
+      "status": "active",
+      "scorePenalty": 5,
+      "source": "model",
+      "provenance": {
+        "created_from": "red_flag"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "work_experience": [
+    { "company": null, "role": "Senior Engineer, Platform Group", "start_date": null, "end_date": null, "type": null, "description": "Owned the settlement service end to end and led its migration to a new datastore." },
+    { "company": null, "role": "Engineer, Payments", "start_date": null, "end_date": null, "type": null, "description": "Built reconciliation jobs and the alerting around them." }
+  ],
+  "education": [],
+  "skills": ["Java", "Kotlin", "PostgreSQL", "Kafka", "Kubernetes"]
+}

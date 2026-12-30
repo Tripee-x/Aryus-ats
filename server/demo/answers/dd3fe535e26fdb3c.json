@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They have owned Arclight Lending's loan disbursement and repayment ledger end to end since April 2020, including design, deployment, monitoring and its on-call rotation.",
+ "domain_proximity": "Their work sits directly in this problem space: a lending ledger, repayment reconciliation and settlement of partial payments. Company scale and transaction volume are not stated.",
+ "craft_signals": "They rebuilt repayment matching in Go, taking unresolved breaks from 3.8% to 0.6%, designed idempotent webhook retries, and redesigned the Postgres schema, cutting end-of-day batch from four hours to forty minutes.",
+ "experience_profile": "Hands-on backend engineering across two employers, with the longer stay at Arclight since April 2020. No direct reports are mentioned, and contract type is not stated.",
+ "trajectory": "They stepped up from building a collections service as a Backend Engineer to owning a full disbursement and repayment ledger as a Senior Backend Engineer.",
+ "hm_flag": "Ask why they rebuilt the repayment matching engine instead of repairing it, and how they kept the ledger correct; this role takes over a fragile platform and the resume gives no reason."
+}

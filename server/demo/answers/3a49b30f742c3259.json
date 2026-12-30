@@ -1,0 +1,138 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": [
+      "Own the settlement reconciliation service end to end, including its design, its deployment, its monitoring and",
+      "the pager for it."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": "Cut transactions needing manual resolution from 4.6% to 0.8% by rewriting the matching engine in Go to",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "Designed exactly-once handling for gateway callbacks after duplicate credits were traced to a webhook replay,",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "Presented reconciliation controls to the external auditor for three consecutive financial years.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": "Redesigned the Postgres schema for the breaks queue with partitioning by value date, bringing end-of-day",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a live datastore migrated without downtime; the resume shows a Postgres schema redesign, with no migration or cutover described."
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": [
+      "Harbour Payments — Backend Engineer",
+      "Cut transactions needing manual resolution from 4.6% to 0.8% by rewriting the matching engine in Go to"
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": [
+      "Own the settlement reconciliation service end to end, including its design, its deployment, its monitoring and",
+      "the pager for it."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": "Own the settlement reconciliation service end to end, including its design, its deployment, its monitoring and",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R5",
+     "value_from_resume": "Redesigned the Postgres schema for the breaks queue with partitioning by value date, bringing end-of-day",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": [
+      "Designed exactly-once handling for gateway callbacks after duplicate credits were traced to a webhook replay,",
+      "and owned the fix decision."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Owned the fix for duplicate credits, but the resume does not say who traced the cause to a webhook replay."
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": "Designed exactly-once handling for gateway callbacks after duplicate credits were traced to a webhook replay,",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Handled gateway callbacks exactly once, but coordination across several services or nodes of their own system is not described."
+    }
+   ],
+   "red_flags_found": [
+    {
+     "rule_id": "RF2",
+     "value_from_resume": "Go, Java, PostgreSQL, Kafka, Docker, Kubernetes",
+     "note": "Kafka is listed as a skill, but no role describes using it."
+    }
+   ],
+   "strengths": [
+    {
+     "rule_id": "P1",
+     "claim": "The candidate owns a settlement reconciliation service end to end, from design and deployment to monitoring and the pager.",
+     "value_from_resume": [
+      "Own the settlement reconciliation service end to end, including its design, its deployment, its monitoring and",
+      "the pager for it."
+     ]
+    },
+    {
+     "rule_id": "P2",
+     "claim": "They cut transactions needing manual resolution from 4.6% to 0.8% by rewriting the matching engine.",
+     "value_from_resume": "Cut transactions needing manual resolution from 4.6% to 0.8% by rewriting the matching engine in Go to"
+    },
+    {
+     "rule_id": "P3",
+     "claim": "They designed exactly-once handling for gateway callbacks after a replay caused duplicate credits.",
+     "value_from_resume": "Designed exactly-once handling for gateway callbacks after duplicate credits were traced to a webhook replay,"
+    },
+    {
+     "rule_id": "P5-2",
+     "claim": "They presented reconciliation controls to the external auditor three financial years running.",
+     "value_from_resume": "Presented reconciliation controls to the external auditor for three consecutive financial years."
+    },
+    {
+     "rule_id": "R5",
+     "claim": "They redesigned a Postgres schema with partitioning, which brought end-of-day netting inside the cut-off.",
+     "value_from_resume": [
+      "Redesigned the Postgres schema for the breaks queue with partitioning by value date, bringing end-of-day",
+      "netting inside the cut-off."
+     ]
+    }
+   ]
+  }
+ ]
+}

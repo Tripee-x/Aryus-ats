@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They have owned Nova Commerce's checkout interface end to end since March 2019, covering design system, accessibility and performance budgets, for a storefront with 3 million monthly visitors.",
+ "domain_proximity": "Their work is consumer storefront interfaces, some distance from settlement and reconciliation. Checkout is the nearest point, and the resume describes only its interface, with no ledger, banking or payment-processing work.",
+ "craft_signals": "They cut largest-contentful-paint from 4.2s to 1.1s and led an eleven-month Angular-to-React component migration. Nothing in this resume mentions backend services, databases or reconciliation.",
+ "experience_profile": "Hands-on frontend work across two employers, with the longer stay at Nova Commerce since March 2019. No direct reports are mentioned, and contract type is not stated.",
+ "trajectory": "They stepped up from building marketing sites and campaign microsites to owning a checkout interface and running incident response, staying within frontend throughout.",
+ "hm_flag": "Ask whether they have built or run any backend service or database behind the checkout; the resume lists TypeScript and Next.js but describes only interface work."
+}

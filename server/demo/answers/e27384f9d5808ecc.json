@@ -1,0 +1,135 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": "Owned the nostro reconciliation service end to end, including its Postgres schema, its on-call rotation and its quarterly audit evidence.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": "Reduced unmatched settlement entries at day end from 240 to under 30 by rewriting the matching rules in Java to handle partial and late files.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "Designed exactly-once handling for clearing-house resends after a duplicate posting incident, and wrote the postmortem.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "Owned the nostro reconciliation service end to end, including its Postgres schema, its on-call rotation and its quarterly audit evidence.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Owned the quarterly audit evidence for a bank reconciliation service; the audit or regulation it served is not named."
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": "Migrated the transaction store from MySQL to PostgreSQL across a nine-week dual-write period without downtime.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": [
+      "Built and operated the general-ledger posting service in Java, carrying the pager for month-end close.",
+      "Reduced unmatched settlement entries at day end from 240 to under 30 by rewriting the matching rules in Java to handle partial and late files."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": [
+      "Built and operated the general-ledger posting service in Java, carrying the pager for month-end close.",
+      "Owned the nostro reconciliation service end to end, including its Postgres schema, its on-call rotation and its quarterly audit evidence."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": [
+      "Owned the nostro reconciliation service end to end, including its Postgres schema, its on-call rotation and its quarterly audit evidence.",
+      "Built and operated the general-ledger posting service in Java, carrying the pager for month-end close."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R5",
+     "value_from_resume": [
+      "Owned the nostro reconciliation service end to end, including its Postgres schema, its on-call rotation and its quarterly audit evidence.",
+      "Migrated the transaction store from MySQL to PostgreSQL across a nine-week dual-write period without downtime."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": "Designed exactly-once handling for clearing-house resends after a duplicate posting incident, and wrote the postmortem.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Designed the fix for a duplicate posting incident and wrote the postmortem; the resume does not say who found the root cause."
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": [
+      "Designed exactly-once handling for clearing-house resends after a duplicate posting incident, and wrote the postmortem.",
+      "Migrated the transaction store from MySQL to PostgreSQL across a nine-week dual-write period without downtime."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Handled clearing-house resends and dual writes across two stores; no system of several coordinated services or nodes is described."
+    }
+   ],
+   "red_flags_found": [
+    {
+     "rule_id": "RF2",
+     "value_from_resume": "Java, PostgreSQL, MySQL, Kafka, Kubernetes, Terraform",
+     "note": "Kafka is listed as a skill, but no role describes using it."
+    }
+   ],
+   "strengths": [
+    {
+     "rule_id": "P1",
+     "claim": "The candidate owned a bank's nostro reconciliation service end to end, including its schema and on-call rotation.",
+     "value_from_resume": "Owned the nostro reconciliation service end to end, including its Postgres schema, its on-call rotation and its quarterly audit evidence."
+    },
+    {
+     "rule_id": "P2",
+     "claim": "They cut unmatched settlement entries at day end from 240 to under 30 by rewriting the matching rules.",
+     "value_from_resume": "Reduced unmatched settlement entries at day end from 240 to under 30 by rewriting the matching rules in Java to handle partial and late files."
+    },
+    {
+     "rule_id": "P3",
+     "claim": "They designed exactly-once handling so that clearing-house resends would not post twice.",
+     "value_from_resume": "Designed exactly-once handling for clearing-house resends after a duplicate posting incident, and wrote the postmortem."
+    },
+    {
+     "rule_id": "P7",
+     "claim": "They moved a live transaction store from MySQL to PostgreSQL without downtime over nine weeks of dual writes.",
+     "value_from_resume": "Migrated the transaction store from MySQL to PostgreSQL across a nine-week dual-write period without downtime."
+    },
+    {
+     "rule_id": "R3",
+     "claim": "They built and ran a general-ledger posting service and carried the pager for month-end close.",
+     "value_from_resume": "Built and operated the general-ledger posting service in Java, carrying the pager for month-end close."
+    }
+   ]
+  }
+ ]
+}

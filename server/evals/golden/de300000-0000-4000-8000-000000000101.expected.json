@@ -1,0 +1,52 @@
+{
+  "_comment": "Fictional demo data only: the 'Senior Backend Engineer, Payments Reconciliation' job and the resumes in server/demo/resumes, scored by the app and stored in server/demo/snapshot.json. Load it with demo:init, then run: node evals/run.js --job de300000-0000-4000-8000-000000000101 --from-db. If the demo snapshot is rebuilt on purpose, update this file from the new report.",
+  "c6756f6c": {
+    "band": "P0",
+    "minScore": 80
+  },
+  "42eee95c": {
+    "band": "P0",
+    "minScore": 80
+  },
+  "3539bf70": {
+    "band": "P0",
+    "minScore": 80
+  },
+  "9225ecd9": {
+    "band": "P0",
+    "minScore": 80
+  },
+  "b8abd617": {
+    "band": "P0",
+    "minScore": 80
+  },
+  "2161c778": {
+    "band": "P0",
+    "minScore": 80
+  },
+  "86481cc9": {
+    "band": "P0",
+    "minScore": 80
+  },
+  "0fd1b4ea": {
+    "band": "Baseline"
+  },
+  "040bac0a": {
+    "band": "Baseline"
+  },
+  "a22e7746": {
+    "band": "Baseline"
+  },
+  "aea4f340": {
+    "band": "Baseline"
+  },
+  "f4014542": {
+    "band": "Baseline"
+  },
+  "9417a738": {
+    "band": "Baseline"
+  },
+  "46d967a5": {
+    "band": "Baseline"
+  }
+}

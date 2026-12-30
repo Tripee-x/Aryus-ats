@@ -1,0 +1,8 @@
+{
+"ownership_arc":"They own the settlement reconciliation service at Harbour Payments end to end, covering design, deployment, monitoring and its pager. They joined in February 2021; when ownership began is not stated.",
+"domain_proximity":"Their work sits directly in settlement reconciliation: matching, breaks, netting and gateway callbacks at a payments employer. Company scale and transaction volumes are not stated.",
+"craft_signals":"They rewrote the matching engine in Go, cutting manual resolution from 4.6% to 0.8%, partitioned the Postgres breaks queue by value date, and designed exactly-once callback handling after a webhook replay caused duplicate credits.",
+"experience_profile":"Hands-on backend engineer with one continuous role of about 5.8 years at a single employer. No team leadership is mentioned, and the resume does not label the employment type.",
+"trajectory":"They moved from a commerce degree through a 2020 bootcamp into backend engineering. The title has stayed Backend Engineer throughout, and the resume does not date how their responsibilities grew.",
+"hm_flag":"Ask them to walk through the duplicate-credit incident: how they traced it to a webhook replay, what alternatives they weighed, and how already-affected balances were corrected, which the resume does not cover."
+}

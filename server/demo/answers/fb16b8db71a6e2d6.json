@@ -1,0 +1,39 @@
+{
+  "chat_score": 81,
+  "summary": "The candidate runs the platform that reconciles the core ledger with clearing files at Deccan Mercantile Bank, and says they have owned it since 2020. They answered all four questions with relevant examples. Their strongest answers were on a break caused by a changed file cut-off and on safe retries. The answers were short. They gave little detail on system scale, technology, or the impact of their work. Only the chat round was completed.",
+  "strengths": [
+    "Their current work matches the role. They run a ledger and clearing file reconciliation platform and cover its design, production support and yearly audit evidence.",
+    "They diagnosed a real break by plotting break times and traced it to one bank's changed file cut-off.",
+    "They fixed the cause with a value-date rule for that bank and added an alert for files that arrive outside the usual window.",
+    "They explained retry safety clearly: a unique reference, a state for each instruction, and a second reference check at posting.",
+    "They keep operations informed with a weekly review and a published list of open exceptions."
+  ],
+  "areas_for_improvement": [
+    "They did not describe the platform's architecture, technology, transaction volume or team size. Ask about these in the next round.",
+    "They did not say what happens when the state of the first payment attempt is unknown, or how two retries at the same time are handled.",
+    "They did not say how many entries the cut-off break affected, how long it took to find, or what changed after the fix.",
+    "They described a routine with operations but gave no example of a disagreement or a competing priority. They did not mention working with finance."
+  ],
+  "hr_coverage": [
+    {
+      "question": "Tell me about a production system you owned end to end. What did owning it involve?",
+      "covered": true,
+      "note": "They named the reconciliation and exception platform, owned since 2020, and listed design, production support and audit evidence. The answer had little detail on each."
+    },
+    {
+      "question": "Describe a reconciliation break you diagnosed. How did you find the root cause?",
+      "covered": true,
+      "note": "They described a changed file cut-off at a correspondent bank, found by plotting break times. They also explained the fix and the new alert."
+    },
+    {
+      "question": "How do you make a retry safe when the first attempt may already have moved money?",
+      "covered": true,
+      "note": "They use a unique reference and a state, and retry only when the state proves the first attempt did not post. They did not cover how an unknown state is resolved."
+    },
+    {
+      "question": "How do you work with finance or operations teams who depend on your system?",
+      "covered": true,
+      "note": "They hold a weekly review with operations and publish open exceptions. They did not mention finance or give a specific example."
+    }
+  ]
+}

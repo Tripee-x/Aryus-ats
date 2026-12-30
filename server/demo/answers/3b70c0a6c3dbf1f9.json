@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "This reads as contribution rather than ownership: they \"worked on\" reconciliation, were \"involved in\" Postgres work and were \"part of the team\" on incidents. No system they were personally accountable for is named.",
+ "domain_proximity": "The resume places them in payments reconciliation, settlement, ledger matching and breaks resolution since June 2019, which is this role's subject. It does not state the product, transaction volume, company type or scale.",
+ "craft_signals": "They list Postgres schema design, query optimisation and transaction isolation, but no specific service, fix or result. Idempotent retries and exactly-once semantics appear only in the summary, and Kafka and PCI-DSS only as skills.",
+ "experience_profile": "One continuous role at Techno Solutions since June 2019, about 7.5 years, written as engineering work rather than people management. Which parts they built themselves is not stated.",
+ "trajectory": "Only one title, Senior Software Engineer, is written for the whole period, so no change in level or scope can be seen from the resume.",
+ "hm_flag": "Ask for one reconciliation break they personally diagnosed: what failed, what they decided and what changed. The resume names the right activities but gives no incident, system, number or individual decision."
+}

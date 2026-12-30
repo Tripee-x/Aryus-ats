@@ -1,0 +1,103 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": "Contributed to the payments module of the merchant dashboard, working closely with the senior engineers who",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted ownership of a reconciliation or settlement service; the candidate contributed to a dashboard payments module designed by senior engineers."
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": "Assisted in debugging settlement mismatches reported by the operations team.",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a stated improvement to a money system; the resume shows only help debugging settlement mismatches, with no improvement described."
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "Was part of the team that integrated Razorpay and PayU gateways for checkout.",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a transactional design that stays correct under failure; the resume shows gateway integration with no retry, deduplication or audit mechanism."
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted work under a financial regulation or audit; the resume mentions no compliance or audit work."
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": "Involved in migrating some services from a monolith to microservices.",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a live datastore migration without downtime; the resume shows only involvement in splitting services out of a monolith."
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": [
+      "PayCircle Technologies — Backend Developer",
+      "Worked on order management APIs in Node.js for an e-commerce platform."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Held backend roles and worked on Node.js APIs, but what they personally built is only loosely described."
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": [
+      "Worked on order management APIs in Node.js for an e-commerce platform.",
+      "Assisted in debugging settlement mismatches reported by the operations team."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Worked on commerce and payments products in use, but load, uptime and their own part in running them are not described."
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": [
+      "Contributed to the payments module of the merchant dashboard",
+      "Assisted in debugging settlement mismatches reported by the operations team."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Contributed to a payments module and helped with settlement mismatches, but did not clearly build the systems that move or account for money."
+    },
+    {
+     "rule_id": "R5",
+     "value_from_resume": "Technologies used included Node.js, Express, MongoDB and MySQL.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Used MySQL on freelance projects, but no schema design, tuning, transaction or data integrity work is described."
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": "Assisted in debugging settlement mismatches reported by the operations team.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Helped debug settlement mismatches, but who found the cause and chose the fix is not stated."
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": "Involved in migrating some services from a monolith to microservices.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Was involved in a move to microservices, but their own work on how the services coordinate is not described."
+    }
+   ],
+   "red_flags_found": [
+    {
+     "rule_id": "RF2",
+     "value_from_resume": "Node.js, Express, TypeScript, PostgreSQL, MongoDB, Kafka, Redis, Docker, AWS, Kubernetes, GraphQL,",
+     "note": "Kafka and PostgreSQL are listed as skills, but no role or project describes using them."
+    }
+   ],
+   "strengths": []
+  }
+ ]
+}

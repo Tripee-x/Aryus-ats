@@ -1,0 +1,719 @@
+{
+  "slug": "vikram",
+  "sourcePdf": "03_Vikram_Mythanpur_JavaSenior.pdf",
+  "resumeTextSource": "Application.resumeText as stored by the app at upload (decrypted)",
+  "candidate": {
+    "id": "ed76d73d-3f39-4d50-8b0b-19c39eee2a61",
+    "name": "Vikram Mythanpur"
+  },
+  "application": {
+    "id": "1ac23b0d-96aa-4b80-8aa4-b69329c1ef00",
+    "jobId": "27a76cf2-399f-473c-b6f7-bd5245f4c528",
+    "resumeFileName": "03_Vikram_Mythanpur_JavaSenior.pdf",
+    "resumeHash": null,
+    "resumeText": "Vikram Mythanpur\n\nLead Software Engineer | Java, Spring Boot, Kafka, Cloud-Native Systems\n\nCoimbatore, India | vikram.mythanpur@example.test | +91 00000 00002 | linkedin.example.test/in/vikram-mythanpur\n\nPROFESSIONAL SUMMARY\n\nLead engineer with 10 years in backend development using Java and Spring Boot. Deep experience with Kafka\nstreaming, Cassandra, and Kubernetes-based microservices in telecom and banking. Uses Python for scripting and\ndata tooling. Looking to work on large-scale distributed systems.\n\nTECHNICAL SKILLS\n\nLanguages: Java 8/11/17, Kotlin, Python (scripting, automation), SQL\n\nFrameworks: Spring Boot, Spring Cloud, Hibernate/JPA, Kafka Streams, gRPC\n\nData: Apache Cassandra, PostgreSQL, Oracle, Redis, Hazelcast\n\nInfrastructure: Docker, Kubernetes, OpenShift, Jenkins, Maven, Gradle, Azure\n\nConcepts: Microservices, distributed caching, CAP theorem, event sourcing, resilience patterns (circuit breaker,\nbulkhead)\n\nWORK EXPERIENCE\n\nLead Software Engineer | Telvorin Networks\n\nCoimbatore | Sep 2020 – Present\n\n• \nLead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K\nevents/sec).\n\n• \nDesigned Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster.\n\n• \nDrove migration of 26 services to Kubernetes on OpenShift with Jenkins pipelines and blue-green deployments.\n\n• \nWrote Python scripts for log analysis and Cassandra data repair jobs.\n\nSenior Software Engineer | Quillbank Digital Services\n\nNagpur | Jun 2017 – Aug 2020\n\n• \nBuilt REST APIs in Spring Boot for core banking integrations and UPI transaction status.\n\n• \nImplemented Redis and Hazelcast caching layers; tuned Oracle and PostgreSQL queries.\n\n• \nIntroduced circuit breakers with Resilience4j, reducing cascading failures during partner outages.\n\nSoftware Engineer | Sysorin Infotech\n\nMysuru | Jul 2014 – May 2017\n\n• \nDeveloped Java EE applications and SOAP/REST services for insurance clients.\n\nEDUCATION\n\nB.Tech, Electronics and Communication Engineering — Marudham College of Engineering, Mysuru | 2010 – 2014\n\nCERTIFICATIONS\n\nOracle Certified Professional, Java SE 11 Developer",
+    "parsedResumeJson": {
+      "name": "Vikram Mythanpur",
+      "work_experience": [
+        {
+          "company": "Lead Software Engineer",
+          "role": "Telvorin Networks",
+          "type": null,
+          "description": "Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec). Designed Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster. Drove migration of 26 services to Kubernetes on OpenShift with Jenkins pipelines and blue-green deployments. Wrote Python scripts for log analysis and Cassandra data repair jobs. Senior Software Engineer | Quillbank Digital Services",
+          "location": "Coimbatore",
+          "start_date": "2020-09",
+          "end_date": "present",
+          "duration_months": 72
+        },
+        {
+          "company": "Senior Software Engineer",
+          "role": "Quillbank Digital Services",
+          "type": null,
+          "description": "Built REST APIs in Spring Boot for core banking integrations and UPI transaction status. Implemented Redis and Hazelcast caching layers; tuned Oracle and PostgreSQL queries. Introduced circuit breakers with Resilience4j, reducing cascading failures during partner outages. Software Engineer | Sysorin Infotech",
+          "location": "Nagpur",
+          "start_date": "2017-06",
+          "end_date": "2020-08",
+          "duration_months": 38
+        },
+        {
+          "company": "Software Engineer",
+          "role": "Sysorin Infotech",
+          "type": null,
+          "description": "Developed Java EE applications and SOAP/REST services for insurance clients.",
+          "location": "Mysuru",
+          "start_date": "2014-07",
+          "end_date": "2017-05",
+          "duration_months": 34
+        }
+      ],
+      "total_experience_years": 12,
+      "education": [
+        {
+          "degree": "B.Tech",
+          "institution": "Marudham College of Engineering",
+          "year": 2014,
+          "fieldOfStudy": "Electronics and Communication Engineering",
+          "start_year": 2010,
+          "end_year": 2014
+        }
+      ],
+      "skills": [
+        "Java 8/11/17",
+        "Kotlin",
+        "Python (scripting",
+        "automation)",
+        "SQL",
+        "Spring Boot",
+        "Spring Cloud",
+        "Hibernate/JPA",
+        "Kafka Streams",
+        "gRPC",
+        "Apache Cassandra",
+        "PostgreSQL",
+        "Oracle",
+        "Redis",
+        "Hazelcast",
+        "Docker",
+        "Kubernetes",
+        "OpenShift",
+        "Jenkins",
+        "Maven",
+        "Gradle",
+        "Azure",
+        "Microservices",
+        "distributed caching",
+        "CAP theorem",
+        "event sourcing",
+        "resilience patterns (circuit breaker",
+        "bulkhead)"
+      ],
+      "certifications": [
+        "Oracle Certified Professional, Java SE 11 Developer"
+      ],
+      "education_to_career_gap_months": 1
+    },
+    "ingestionIntegrityJson": {
+      "hiddenTextFindings": []
+    },
+    "totalExperience": null,
+    "relevantExperience": null,
+    "atsScore": 56,
+    "atsBreakdown": "{\"technical\":{\"score\":66,\"mappingSummary\":\"Scored 56 out of 100 against a bar of 75 for a strong match — a reasonable fit, not a standout.\",\"pros\":[\"Designed and shipped production REST APIs and microservices, including real-time subscriber usage tracking and core banking/UPI integrations. — “Built REST APIs in Spring Boot for core banking integrations and UPI transaction status.”\",\"Owns a high-throughput streaming system at named scale, with Kafka Streams rating pipelines feeding a 10-node Cassandra cluster at 18K events/sec. — “Designed Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster.”\",\"Grew from implementing Java EE services to setting the architecture and leading a nine-engineer team. — “Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec).”\",\"Scope grew from executing to shaping architecture — “Developed Java EE applications and SOAP/REST services for insurance clients. … Built REST APIs in Spring Boot for core banking integrations and UPI t…”\"],\"concerns\":[\"Partly met: Debugged and resolved production incidents. Shows live-system reliability work with a stated outcome, but no on-call rotation, incident ownership, or a specific incident and resolution.\",\"Partly met: Owned a high-throughput system end-to-end. Named scale (18K events/sec, 10-node Cassandra) and design ownership, but ownership is shared with an 8-member team and no latency, availability, or failure-absorption detail is gi…\",\"Partly met: Solved a hard distributed systems problem. A real fault-tolerance problem is named with a solution and outcome, but no tradeoffs, alternatives considered, or failed attempts are described.\"]},\"hr\":{\"score\":81,\"consistency\":\"No inconsistencies flagged in the parsed resume.\",\"educationGap\":\"No education gaps detected.\",\"careerGap\":\"No gaps detected between roles.\",\"pros\":[],\"concerns\":[],\"mustHavePct\":81,\"flags\":[],\"timeline\":{\"careerGaps\":[],\"educationGaps\":[],\"ambiguities\":[]}},\"engine\":\"advanced\",\"p0Score\":66,\"band\":\"Baseline\",\"p0Threshold\":75,\"scoreId\":\"eb61d864-583a-4ffc-82cf-f2692e5b7dca\",\"mustHaves\":[{\"label\":\"Total_experience_years >= 7 (from the job's minimum experience field)\",\"status\":\"Met\",\"quote\":\"total time worked across every role = 12, at or above the required 7 — this counts every role, not time in any particular discipline.\"}],\"keyPoints\":[\"Scored 56 out of 100 against a bar of 75 for a strong match — a reasonable fit, not a standout.\",\"Must-haves: 1 of 1 met.\",\"Experience: 12 years against 7 required — meets the bar.\",\"Skill checks: 3 of 5 evidenced. Not evidenced: Stack listed but never used in a role.\",\"Nothing flagged — no risk signal matched, the dates are consistent, and every claim above traces to a quote or a date calculation.\"],\"recruiterRead\":{\"ownershipArc\":\"Leads an 8-member team building Spring Boot microservices for real-time subscriber usage tracking at 18K events/sec, and designed the Kafka Streams rating/charging pipelines feeding a 10-node Cassandra cluster — held since Sep 2020.\",\"domainProximity\":\"Ten years in telecom and banking backend work — Kafka streaming, Cassandra, Kubernetes microservices — which sits squarely in this role's high-throughput distributed systems space; company type and scale beyond the stated event rate are not stated.\",\"craftSignals\":\"Designed Kafka Streams pipelines, ran a 26-service Kubernetes/OpenShift migration with Jenkins blue-green deploys, built REST APIs, and tuned Oracle/PostgreSQL with Redis and Hazelcast caching; no explicit latency or availability metrics stated.\",\"experienceProfile\":\"Hands-on lead engineer with steady tenures — nearly six years at Telvorin, three at Quillbank, two and a half at Sysorin — spanning telecom and banking product work rather than services-only contracting.\",\"trajectory\":\"Clear widening arc: Java EE and SOAP/REST services at Sysorin, then REST APIs and caching at Quillbank, now leading a team and owning Kafka/Cassandra architecture at Telvorin.\",\"hmFlag\":\"Probe whether the 18K events/sec and 10-node Cassandra design decisions were his or inherited — the resume states the architecture but not who chose it.\",\"redFlagNotes\":\"None — tenures are long and ownership language is active throughout.\"}}",
+    "matchedSkills": [
+      "Python",
+      "Rest APIs",
+      "Microservices",
+      "Kafka",
+      "Cassandra",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "Node.js"
+    ],
+    "missingSkills": [
+      "Django",
+      "Fastapi",
+      "CI/CD",
+      "Distributed Systems"
+    ],
+    "aiSummary": "Meets the bar — 1 of 1 must-haves evidenced — Designed and shipped production REST APIs and microservices, including real-time subscriber usage tracking and core banking/UPI i…",
+    "status": "ats_reviewed",
+    "pipelineStage": "shortlist",
+    "screeningMode": "deferred",
+    "createdAt": "2026-09-29T02:16:26.414"
+  },
+  "score": {
+    "id": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+    "applicationId": "1ac23b0d-96aa-4b80-8aa4-b69329c1ef00",
+    "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+    "screeningRunId": null,
+    "classification": "Baseline",
+    "overallScore": 56,
+    "p0Score": 66,
+    "baselinePass": true,
+    "confidence": "high",
+    "needsHumanReview": false,
+    "reasoning": "No hard filter exists in this rubric (both baseline checks are reject_if_missing: false), so baseline_pass is true and the candidate cannot be rejected. YoE = 12 years (from verifiable_fields), with three long tenures and a clear widening arc from Java EE services to Kafka/Cassandra architecture leadership. P0 evidence is solid but stops short of the top anchor: scale is named (18K events/sec, 10-node Cassandra) yet ownership is shared with an 8-member team, no latency or availability targets are stated, and no distributed-systems tradeoffs or failed attempts are described.",
+    "summaryJson": {
+      "score": 56,
+      "verdictLabel": "Meets the bar",
+      "coveragePercent": 100,
+      "reason": "Scored 56 out of 100 against a bar of 75 for a strong match — a reasonable fit, not a standout.",
+      "keyPoints": [
+        "Scored 56 out of 100 against a bar of 75 for a strong match — a reasonable fit, not a standout.",
+        "Must-haves: 1 of 1 met.",
+        "Experience: 12 years against 7 required — meets the bar.",
+        "Skill checks: 3 of 5 evidenced. Not evidenced: Stack listed but never used in a role.",
+        "Nothing flagged — no risk signal matched, the dates are consistent, and every claim above traces to a quote or a date calculation."
+      ],
+      "headline": "Vikram Mythanpur: meets the bar — 1 of 1 must-haves evidenced.",
+      "provisionalVerdict": "Meets the bar",
+      "confidenceLabel": "High confidence",
+      "oneLine": "Meets the bar — 1 of 1 must-haves evidenced — Designed and shipped production REST APIs and microservices, including real-time subscriber usage tracking and core banking/UPI i…",
+      "whyStrong": [
+        "Designed and shipped production REST APIs and microservices, including real-time subscriber usage tracking and core banking/UPI integrations. — “Built REST APIs in Spring Boot for core banking integrations and UPI transaction status.”",
+        "Owns a high-throughput streaming system at named scale, with Kafka Streams rating pipelines feeding a 10-node Cassandra cluster at 18K events/sec. — “Designed Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster.”",
+        "Grew from implementing Java EE services to setting the architecture and leading a nine-engineer team. — “Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec).”",
+        "Scope grew from executing to shaping architecture — “Developed Java EE applications and SOAP/REST services for insurance clients. … Built REST APIs in Spring Boot for core banking integrations and UPI t…”"
+      ],
+      "whyCautious": [
+        "Partly met: Debugged and resolved production incidents. Shows live-system reliability work with a stated outcome, but no on-call rotation, incident ownership, or a specific incident and resolution.",
+        "Partly met: Owned a high-throughput system end-to-end. Named scale (18K events/sec, 10-node Cassandra) and design ownership, but ownership is shared with an 8-member team and no latency, availability, or failure-absorption detail is gi…",
+        "Partly met: Solved a hard distributed systems problem. A real fault-tolerance problem is named with a solution and outcome, but no tradeoffs, alternatives considered, or failed attempts are described."
+      ],
+      "mustHaves": [
+        {
+          "label": "Total_experience_years >= 7 (from the job's minimum experience field)",
+          "status": "Met",
+          "quote": "total time worked across every role = 12, at or above the required 7 — this counts every role, not time in any particular discipline."
+        }
+      ],
+      "reviewNeeded": [],
+      "contributions": [
+        {
+          "ruleId": "P1-work-experience-shows-the-9283d2",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and impro…",
+          "kind": "Differentiator",
+          "status": "Partly met",
+          "weight": 26,
+          "pointsEarned": 13,
+          "counted": true,
+          "quote": "Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec). … Designed Kafka Streams pipelines for rating and charging; stored usage records in a…",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P2-work-experience-describes-a-88dfbc",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs wer…",
+          "kind": "Differentiator",
+          "status": "Partly met",
+          "weight": 22,
+          "pointsEarned": 11,
+          "counted": true,
+          "quote": "Introduced circuit breakers with Resilience4j, reducing cascading failures during partner outages.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P3-work-experience-shows-a-833b65",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural d…",
+          "kind": "Differentiator",
+          "status": "Met",
+          "weight": 15,
+          "pointsEarned": 15,
+          "counted": true,
+          "quote": "Developed Java EE applications and SOAP/REST services for insurance clients. … Built REST APIs in Spring Boot for core banking integrations and UPI transaction status. … Designed Kafka Streams pipeli…",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P4-work-experience-shows-the-c75c8f",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns…",
+          "kind": "Differentiator",
+          "status": "Partly met",
+          "weight": 11,
+          "pointsEarned": 5.5,
+          "counted": true,
+          "quote": "Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec).",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "R2-work-experience-contains-at-bc5ff4",
+          "verificationLevel": "multi",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API na…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 6,
+          "pointsEarned": 6,
+          "counted": true,
+          "quote": "Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec). … Built REST APIs in Spring Boot for core banking integrations and UPI transaction st…",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "R1-work-experience-shows-the-6c9b37",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience shows the candidate has held hands-on backend/software engineering roles producing production backend code as their own professional output, wi…",
+          "kind": "Essential",
+          "status": "Partly met",
+          "weight": 5,
+          "pointsEarned": 2.5,
+          "counted": true,
+          "quote": "total time worked across every role = 12, above the 7–10 band — this counts every role, not time in any particular discipline.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R4-work-experience-or-projects-223652",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience or projects describes building event-driven systems with Kafka or an equivalent streaming platform (Pulsar, Kinesis, RabbitMQ, NATS) for real-t…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "\"Kafka\" is described in work_experience.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R5-work-experience-contains-at-de8072",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience contains at least one role where the candidate containerized applications with Docker and deployed or operated them on Kubernetes, with CI/CD p…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 5,
+          "pointsEarned": 5,
+          "counted": true,
+          "quote": "\"Kubernetes\" is described in work_experience.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R6-work-experience-contains-at-290b24",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live…",
+          "kind": "Essential",
+          "status": "Partly met",
+          "weight": 5,
+          "pointsEarned": 2.5,
+          "counted": true,
+          "quote": "Introduced circuit breakers with Resilience4j, reducing cascading failures during partner outages.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        }
+      ],
+      "undecided": [],
+      "scoreBasis": {
+        "realized": 66,
+        "evaluated": 66,
+        "redFlagPenalty": 0,
+        "evaluatedWeight": 100,
+        "totalWeight": 100
+      },
+      "modelVsComputed": {
+        "computed": 56,
+        "modelClaimed": 62,
+        "difference": -6,
+        "classificationChanged": false
+      },
+      "redFlags": [],
+      "dropped": {
+        "strengths": 0,
+        "redFlags": 0,
+        "evidenceCards": 1
+      }
+    },
+    "resumeQualityJson": {
+      "score": 84,
+      "blocking": [],
+      "scoreable": true,
+      "wordCount": 285,
+      "ambiguities": [],
+      "documentTooThin": false,
+      "populatedFields": 5,
+      "textExtractable": true,
+      "missingCriticalFields": []
+    },
+    "integrityJson": [],
+    "lensDegraded": false,
+    "lensJson": {
+      "hm_flag": "Probe whether the 18K events/sec and 10-node Cassandra design decisions were his or inherited — the resume states the architecture but not who chose it.",
+      "file_name": "resume.pdf",
+      "trajectory": "Clear widening arc: Java EE and SOAP/REST services at Sysorin, then REST APIs and caching at Quillbank, now leading a team and owning Kafka/Cassandra architecture at Telvorin.",
+      "craft_signals": "Designed Kafka Streams pipelines, ran a 26-service Kubernetes/OpenShift migration with Jenkins blue-green deploys, built REST APIs, and tuned Oracle/PostgreSQL with Redis and Hazelcast caching; no explicit latency or availability metrics stated.",
+      "ownership_arc": "Leads an 8-member team building Spring Boot microservices for real-time subscriber usage tracking at 18K events/sec, and designed the Kafka Streams rating/charging pipelines feeding a 10-node Cassandra cluster — held since Sep 2020.",
+      "red_flag_notes": "None — tenures are long and ownership language is active throughout.",
+      "domain_proximity": "Ten years in telecom and banking backend work — Kafka streaming, Cassandra, Kubernetes microservices — which sits squarely in this role's high-throughput distributed systems space; company type and scale beyond the stated event rate are not stated.",
+      "experience_profile": "Hands-on lead engineer with steady tenures — nearly six years at Telvorin, three at Quillbank, two and a half at Sysorin — spanning telecom and banking product work rather than services-only contracting."
+    },
+    "modelInfo": {
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "latency_ms": 7189
+    },
+    "evidenceCoverage": 1,
+    "verifiedQuoteRate": 1,
+    "coverageLimited": false,
+    "scoreMetricsJson": {
+      "coverage": 1,
+      "per_rule": [
+        {
+          "earned": 2.5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R1-work-experience-shows-the-6c9b37",
+          "verdict": "partial",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 6,
+          "weight": 6,
+          "counted": true,
+          "rule_id": "R2-work-experience-contains-at-bc5ff4",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R4-work-experience-or-projects-223652",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R5-work-experience-contains-at-de8072",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 2.5,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R6-work-experience-contains-at-290b24",
+          "verdict": "partial",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 13,
+          "weight": 26,
+          "counted": true,
+          "rule_id": "P1-work-experience-shows-the-9283d2",
+          "verdict": "partial",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 11,
+          "weight": 22,
+          "counted": true,
+          "rule_id": "P2-work-experience-describes-a-88dfbc",
+          "verdict": "partial",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 15,
+          "weight": 15,
+          "counted": true,
+          "rule_id": "P3-work-experience-shows-a-833b65",
+          "verdict": "pass",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 5.5,
+          "weight": 11,
+          "counted": true,
+          "rule_id": "P4-work-experience-shows-the-c75c8f",
+          "verdict": "partial",
+          "rule_type": "p0"
+        }
+      ],
+      "red_flags": [],
+      "cap_reason": "score_below_threshold",
+      "thresholds": {
+        "graded": true,
+        "min_coverage": 0.6,
+        "p0_threshold": 75,
+        "must_have_credit_floor": 0.6667
+      },
+      "total_weight": 100,
+      "quotes_checked": 11,
+      "realized_score": 66,
+      "evaluated_score": 66,
+      "quotes_verified": 11,
+      "coverage_limited": false,
+      "evaluated_weight": 100,
+      "must_have_credit": 0.808,
+      "must_have_weight": 26,
+      "red_flag_penalty": 0,
+      "red_flags_dropped": 0,
+      "verified_quote_rate": 1,
+      "must_have_credit_floor": 0.6667,
+      "must_have_floor_missed": false,
+      "stated_must_have_missed": false,
+      "failed_stated_must_haves": [],
+      "must_have_evaluated_weight": 26
+    },
+    "modelReportedJson": {
+      "p0Score": 62,
+      "confidence": "high",
+      "overallScore": 62,
+      "classification": "Baseline"
+    },
+    "capReason": "score_below_threshold",
+    "mustHaveCredit": 0.808,
+    "mustHaveWeight": 26,
+    "mustHaveEvaluatedWeight": 26,
+    "gateJson": {
+      "ceiling": null,
+      "coverage": {
+        "ratio": 1,
+        "total": 1,
+        "proven": 1,
+        "unproven": 0,
+        "forced_review": false,
+        "structurally_unprovable": false
+      }
+    },
+    "edgeCaseFlags": [],
+    "secondOpinionJson": {
+      "ran": true,
+      "mode": "conditional",
+      "agreed": true,
+      "reason": "computed P0 score 66 sits within 12 points of the 75 threshold",
+      "samples": 3,
+      "outvoted": [],
+      "softened": [],
+      "disagreements": [],
+      "rules_compared": 15,
+      "rules_outvoted": 0,
+      "rules_softened": 0,
+      "samples_failed": 0,
+      "classifications": [
+        "Baseline",
+        "Baseline",
+        "Baseline"
+      ],
+      "rules_disagreed": 0,
+      "first_classification": "Baseline",
+      "second_classification": "Baseline"
+    },
+    "promptHash": "ec0681c0204a89e4",
+    "promptTokens": 11421,
+    "reviewedById": null,
+    "reviewedAt": null,
+    "reviewNote": null,
+    "createdAt": "2026-09-29T02:16:43.219",
+    "updatedAt": "2026-09-29T02:16:43.219",
+    "resumeHash": "51076c6effbe1a48f9c361b6ab54261db35bcab667b3e918fe2b5a64c5326517"
+  },
+  "evidence": [
+    {
+      "id": "4ec485ea-7ee3-4a1d-bff0-787da8a53314",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "HF-MIN-YEARS-7",
+      "verdict": "pass",
+      "evidenceQuote": "total time worked across every role = 12, at or above the required 7 — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:min_years",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "70b84149-eb7a-4ed5-b490-0c8533ec3c88",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "P1-work-experience-shows-the-9283d2",
+      "verdict": "partial",
+      "evidenceQuote": "Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec). … Designed Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "bfe4e4e3-9f72-4ef3-bc9a-c74ac06d7375",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "P2-work-experience-describes-a-88dfbc",
+      "verdict": "partial",
+      "evidenceQuote": "Introduced circuit breakers with Resilience4j, reducing cascading failures during partner outages.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "bba81d33-cb4e-4ade-9054-67ffab8c8cac",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "P3-work-experience-shows-a-833b65",
+      "verdict": "pass",
+      "evidenceQuote": "Developed Java EE applications and SOAP/REST services for insurance clients. … Built REST APIs in Spring Boot for core banking integrations and UPI transaction status. … Designed Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "3d55286e-6656-4951-b1da-4d160e2abcd2",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "P4-work-experience-shows-the-c75c8f",
+      "verdict": "partial",
+      "evidenceQuote": "Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec).",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "186099fa-f0e0-4fb4-94a4-a1f288de7d2b",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "R1-work-experience-shows-the-6c9b37",
+      "verdict": "partial",
+      "evidenceQuote": "total time worked across every role = 12, above the 7–10 band — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:range",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "2838a643-18b3-4df6-9a03-34cd021c9d43",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "R2-work-experience-contains-at-bc5ff4",
+      "verdict": "pass",
+      "evidenceQuote": "Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec). … Built REST APIs in Spring Boot for core banking integrations and UPI transaction status.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "d25e0d94-14f9-468d-88cb-79c813662bcd",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "R4-work-experience-or-projects-223652",
+      "verdict": "pass",
+      "evidenceQuote": "\"Kafka\" is described in work_experience.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "417bd7ee-d2ee-4169-8522-e16566895da3",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "R5-work-experience-contains-at-de8072",
+      "verdict": "pass",
+      "evidenceQuote": "\"Kubernetes\" is described in work_experience.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "5721f6ed-6761-48a3-a4e9-3ec9f3d9c9cd",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "R6-work-experience-contains-at-290b24",
+      "verdict": "partial",
+      "evidenceQuote": "Introduced circuit breakers with Resilience4j, reducing cascading failures during partner outages.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "dd804da6-40d6-4e89-a78c-1ba309646767",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "RF1-work-experience-shows-7-db7ba2",
+      "verdict": "fail",
+      "evidenceQuote": "Developed Java EE applications and SOAP/REST services for insurance clients. … Designed Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows 7+ years of experience but every role describes the same scope — building CRUD APIs or...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "a1fdc8ce-72c1-4c7b-8656-c6ff0c9210b0",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "RF2-skills-lists-kafka-kubernetes-e6961b",
+      "verdict": "fail",
+      "evidenceQuote": "Designed Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster. … Drove migration of 26 services to Kubernetes on OpenShift with Jenkins pipelines and blue-green deployments. … Implemented Redis and Hazelcast caching layers; tuned Oracle and PostgreSQL queries.",
+      "quoteVerified": true,
+      "sourceField": "skills",
+      "reasonCode": "skills lists Kafka, Kubernetes, Cassandra, and Redis but no work_experience or projects description connects any of...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "4baba8db-7a58-4c06-bf3d-e7cc66ec259d",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "RF3-every-backend-role-in-4b863b",
+      "verdict": "fail",
+      "evidenceQuote": "Lead an 8-member team building Spring Boot microservices for real-time subscriber usage tracking (18K events/sec).",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "Every backend role in work_experience is at a consultancy or staff-augmentation firm where the candidate was placed...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "ea70a9e4-c3b3-45bd-b742-90ce0e6688a3",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "RF4-no-role-in-work-e4d9ec",
+      "verdict": "fail",
+      "evidenceQuote": "Introduced circuit breakers with Resilience4j, reducing cascading failures during partner outages.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "No role in work_experience mentions production operations — on-call, incident response, or debugging live systems —...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "c365fab6-7828-4a9b-a845-d0b632325062",
+      "candidateScoreId": "eb61d864-583a-4ffc-82cf-f2692e5b7dca",
+      "ruleId": "RF5-work-experience-shows-four-848ee5",
+      "verdict": "fail",
+      "evidenceQuote": "Lead Software Engineer | Telvorin Networks … Senior Software Engineer | Quillbank Digital Services … Software Engineer | Sysorin Infotech",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows four or more roles each lasting 12-18 months or less, with no promotions and no deepening...",
+      "confidence": "medium",
+      "verificationLevel": "multi",
+      "evaluator": "model",
+      "reviewReasons": null
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "slug": "ananya",
+  "sourcePdf": "04_Ananya_Fictowala_MidLevel.pdf",
+  "resumeTextSource": "Application.resumeText as stored by the app at upload (decrypted)",
+  "candidate": {
+    "id": "87265a61-0fe6-4742-aedd-d5c05cbd6933",
+    "name": "Ananya Fictowala"
+  },
+  "application": {
+    "id": "72d1bd00-0984-4dff-95db-7af25e7ad211",
+    "jobId": "27a76cf2-399f-473c-b6f7-bd5245f4c528",
+    "resumeFileName": "04_Ananya_Fictowala_MidLevel.pdf",
+    "resumeHash": null,
+    "resumeText": "Ananya Fictowala\n\nBackend Developer | Node.js, MongoDB, AWS\n\nChandigarh, India | ananya.fictowala@example.test | +91 00000 00004 | github.example.test/ananya-fictowala\n\nPROFESSIONAL SUMMARY\n\nBackend developer with 4 years of experience building APIs with Node.js and Express, mainly for startup products.\nHands-on with MongoDB, Redis, Docker and AWS. Currently learning Python (FastAPI) and system design to move\ninto larger-scale backend roles.\n\nTECHNICAL SKILLS\n\nLanguages: JavaScript, TypeScript, Python (learning)\n\nBackend: Node.js, Express.js, NestJS, FastAPI (personal project), REST, GraphQL\n\nDatabases: MongoDB, PostgreSQL (basic), Redis\n\nTools: Docker, AWS (Lambda, EC2, S3), GitHub Actions, Postman, Jest\n\nWORK EXPERIENCE\n\nSoftware Engineer – Backend | Snackorin (food delivery startup)\n\nChandigarh | Nov 2022 – Present\n\n• \nBuilt Node.js/NestJS APIs for order tracking and restaurant onboarding.\n\n• \nAdded Redis caching for menu APIs and BullMQ queues for notifications.\n\n• \nDockerized services and set up GitHub Actions for tests and deploys to AWS EC2.\n\nJunior Backend Developer | Pixelorin Studio (agency)\n\nUdaipur | Jul 2021 – Oct 2022\n\n• \nDeveloped Express.js APIs and MongoDB schemas for client web apps.\n\n• \nWrote AWS Lambda functions for image processing.\n\nPROJECTS\n\nShared Bills API — FastAPI + PostgreSQL side project with JWT auth, deployed on Render.\n\nMessage Board — Socket.io real-time chat with MongoDB and Redis pub/sub.\n\nEDUCATION\n\nB.Tech, Computer Science — Tarangini State University | 2017 – 2021 | 7.7/10",
+    "parsedResumeJson": {
+      "name": "Ananya Fictowala",
+      "work_experience": [
+        {
+          "company": "Backend | Snackorin (food delivery startup)",
+          "role": "Software Engineer",
+          "type": null,
+          "description": "Built Node.js/NestJS APIs for order tracking and restaurant onboarding. Added Redis caching for menu APIs and BullMQ queues for notifications. Dockerized services and set up GitHub Actions for tests and deploys to AWS EC2. Junior Backend Developer | Pixelorin Studio (agency)",
+          "location": "Chandigarh",
+          "start_date": "2022-11",
+          "end_date": "present",
+          "duration_months": 46
+        },
+        {
+          "company": "Junior Backend Developer",
+          "role": "Pixelorin Studio (agency)",
+          "type": null,
+          "description": "Developed Express.js APIs and MongoDB schemas for client web apps. Wrote AWS Lambda functions for image processing.",
+          "location": "Udaipur",
+          "start_date": "2021-07",
+          "end_date": "2022-10",
+          "duration_months": 15
+        }
+      ],
+      "total_experience_years": 4,
+      "education": [
+        {
+          "degree": "B.Tech",
+          "institution": "Tarangini State University",
+          "year": 2021,
+          "fieldOfStudy": "Computer Science",
+          "grade": "7.7/10",
+          "start_year": 2017,
+          "end_year": 2021
+        }
+      ],
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "Python (learning)",
+        "Node.js",
+        "Express.js",
+        "NestJS",
+        "FastAPI (personal project)",
+        "REST",
+        "GraphQL",
+        "MongoDB",
+        "PostgreSQL (basic)",
+        "Redis",
+        "Docker",
+        "AWS (Lambda",
+        "EC2",
+        "S3)",
+        "GitHub Actions",
+        "Postman",
+        "Jest"
+      ],
+      "projects": [
+        {
+          "name": "Shared Bills API",
+          "description": "FastAPI + PostgreSQL side project with JWT auth, deployed on Render.",
+          "technologies": [
+            "FastAPI",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "name": "Message Board",
+          "description": "Socket.io real-time chat with MongoDB and Redis pub/sub.",
+          "technologies": [
+            "WebSockets",
+            "MongoDB",
+            "Redis"
+          ]
+        }
+      ],
+      "education_to_career_gap_months": 1
+    },
+    "ingestionIntegrityJson": {
+      "hiddenTextFindings": []
+    },
+    "totalExperience": null,
+    "relevantExperience": null,
+    "atsScore": 0,
+    "atsBreakdown": "{\"technical\":{\"score\":0,\"mappingSummary\":\"Held back by one essential requirement: total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 4, below the required 7 — this counts every role, n…\",\"pros\":[\"Built and shipped production REST APIs for a food delivery product, including order tracking and restaurant onboarding services. — “Built Node.js/NestJS APIs for order tracking and restaurant onboarding.”\",\"Hands-on with caching and background job infrastructure, adding Redis caching and BullMQ queues to live services. — “Added Redis caching for menu APIs and BullMQ queues for notifications.”\",\"Owns the delivery pipeline for his services, containerizing them and wiring CI/CD through GitHub Actions to AWS EC2. — “Dockerized services and set up GitHub Actions for tests and deploys to AWS EC2.”\"],\"concerns\":[\"total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 4, below the required 7 — this counts every role, n…\",\"Missing: Debugged and resolved production incidents. No role mentions on-call, incident response, or debugging live systems; only build and deploy work is described.\",\"Missing: Owned a high-throughput system end-to-end. Owns API features at a startup but no named scale, no architectural authority, and no end-to-end system accountability.\"]},\"hr\":{\"score\":23,\"consistency\":\"No inconsistencies flagged in the parsed resume.\",\"educationGap\":\"No education gaps detected.\",\"careerGap\":\"No gaps detected between roles.\",\"pros\":[],\"concerns\":[\"Four years of backend roles with no on-call, incident response, or live-system debugging anywhere.\"],\"mustHavePct\":23,\"flags\":[\"Four years of backend roles with no on-call, incident response, or live-system debugging anywhere.\"],\"timeline\":{\"careerGaps\":[],\"educationGaps\":[],\"ambiguities\":[]}},\"engine\":\"advanced\",\"p0Score\":0,\"band\":\"Reject\",\"p0Threshold\":75,\"scoreId\":\"3005261a-0f93-466a-8531-4600114b1845\",\"mustHaves\":[{\"label\":\"Total_experience_years >= 7 (from the job's minimum experience field)\",\"status\":\"Not met\",\"quote\":\"total time worked across every role = 4, below the required 7 — this counts every role, not time in any particular discipline.\"}],\"keyPoints\":[\"Held back by one essential requirement: total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 4, below the required 7 — this counts every role, n…\",\"Must-haves: 0 of 1 met. The one not met is Total_experience_years >= 7 (from the job's minimum experience field).\",\"Experience: 4 years against 7 required — short by 3, below the stated bar but not disqualifying on its own.\",\"Skill checks: 1 of 5 evidenced. Not evidenced: Kafka or streaming in production; Containerized and shipped on Kubernetes; Mentored engineers and raised the bar.\",\"Worth knowing: Four years of backend roles with no on-call, incident response, or live-system debugging anywhere.\"],\"recruiterRead\":{\"ownershipArc\":\"Four years total, all as an individual contributor building APIs at a food delivery startup and a small agency; nothing in the resume shows him owning a service end-to-end or being accountable for a system's architecture or uptime.\",\"domainProximity\":\"Node.js/Express/NestJS APIs with MongoDB, Redis, Docker and AWS at a food delivery startup — adjacent to the role's stack but the resume never states throughput, scale, or that the systems ran under real load.\",\"craftSignals\":\"Built order-tracking and restaurant-onboarding APIs, added Redis caching for menu APIs and BullMQ queues for notifications, Dockerized services and set up GitHub Actions deploys to EC2. No Kafka or streaming platform, no Cassandra, no Kubernetes, and PostgreSQL is listed only as basic.\",\"experienceProfile\":\"Hands-on product-company and agency backend work, roughly one year at the agency and about three years at Snackorin; steady tenure, no management, no stated scale or team context.\",\"trajectory\":\"Scope has stayed roughly flat — junior backend developer to software engineer, same API-and-CRUD surface — and he states he is currently learning Python and system design to move into larger-scale roles, which reads as pre-transition rather than already there.\",\"hmFlag\":\"The role's floor is 7–10 years and this resume shows 4; nothing here evidences Kafka, Kubernetes, Cassandra, or a high-throughput production system he owned, so he is below the seniority and depth bar.\",\"redFlagNotes\":\"Self-described as 'currently learning' system design and FastAPI, and PostgreSQL listed as basic — the resume itself signals the gaps rather than hiding them; no short-tenure or passive-language pattern.\"}}",
+    "matchedSkills": [
+      "Python",
+      "Fastapi",
+      "Redis",
+      "Docker",
+      "Node.js"
+    ],
+    "missingSkills": [
+      "Django",
+      "Rest APIs",
+      "Microservices",
+      "Kafka",
+      "Cassandra",
+      "Kubernetes",
+      "CI/CD",
+      "Distributed Systems"
+    ],
+    "aiSummary": "Below the bar — 0 of 1 must-haves evidenced — Built and shipped production REST APIs for a food delivery product, including order tracking and restaurant onboarding services.",
+    "status": "ats_reviewed",
+    "pipelineStage": "shortlist",
+    "screeningMode": "deferred",
+    "createdAt": "2026-09-29T02:16:26.414"
+  },
+  "score": {
+    "id": "3005261a-0f93-466a-8531-4600114b1845",
+    "applicationId": "72d1bd00-0984-4dff-95db-7af25e7ad211",
+    "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+    "screeningRunId": null,
+    "classification": "Reject",
+    "overallScore": 0,
+    "p0Score": 0,
+    "baselinePass": false,
+    "confidence": "low",
+    "needsHumanReview": false,
+    "reasoning": "Server hard-filter gate: candidate explicitly failed a hard baseline filter. No hard filter exists in this rubric (both baseline checks are reject_if_missing: false), so baseline_pass is true and the candidate is scored on P0 evidence alone. He passes the production REST API check but fails every P0 signal: no named scale or architectural authority, no distributed systems problem with tradeoffs, no scope inflection, and no mentoring. YoE = 4 years (from verifiable_fields), well below the 7-10 year anchor for the top P0 band, and the resume itself states he is still learning system design.",
+    "summaryJson": {
+      "score": 0,
+      "verdictLabel": "Below the bar",
+      "coveragePercent": 100,
+      "reason": "Held back by one essential requirement: total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 4, below the required 7 — this counts every role, n…",
+      "keyPoints": [
+        "Held back by one essential requirement: total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 4, below the required 7 — this counts every role, n…",
+        "Must-haves: 0 of 1 met. The one not met is Total_experience_years >= 7 (from the job's minimum experience field).",
+        "Experience: 4 years against 7 required — short by 3, below the stated bar but not disqualifying on its own.",
+        "Skill checks: 1 of 5 evidenced. Not evidenced: Kafka or streaming in production; Containerized and shipped on Kubernetes; Mentored engineers and raised the bar.",
+        "Worth knowing: Four years of backend roles with no on-call, incident response, or live-system debugging anywhere."
+      ],
+      "headline": "Ananya Fictowala: below the bar — 0 of 1 must-haves evidenced.",
+      "provisionalVerdict": "Below the bar",
+      "confidenceLabel": "Low confidence",
+      "oneLine": "Below the bar — 0 of 1 must-haves evidenced — Built and shipped production REST APIs for a food delivery product, including order tracking and restaurant onboarding services.",
+      "whyStrong": [
+        "Built and shipped production REST APIs for a food delivery product, including order tracking and restaurant onboarding services. — “Built Node.js/NestJS APIs for order tracking and restaurant onboarding.”",
+        "Hands-on with caching and background job infrastructure, adding Redis caching and BullMQ queues to live services. — “Added Redis caching for menu APIs and BullMQ queues for notifications.”",
+        "Owns the delivery pipeline for his services, containerizing them and wiring CI/CD through GitHub Actions to AWS EC2. — “Dockerized services and set up GitHub Actions for tests and deploys to AWS EC2.”"
+      ],
+      "whyCautious": [
+        "total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 4, below the required 7 — this counts every role, n…",
+        "Missing: Debugged and resolved production incidents. No role mentions on-call, incident response, or debugging live systems; only build and deploy work is described.",
+        "Missing: Owned a high-throughput system end-to-end. Owns API features at a startup but no named scale, no architectural authority, and no end-to-end system accountability."
+      ],
+      "mustHaves": [
+        {
+          "label": "Total_experience_years >= 7 (from the job's minimum experience field)",
+          "status": "Not met",
+          "quote": "total time worked across every role = 4, below the required 7 — this counts every role, not time in any particular discipline."
+        }
+      ],
+      "reviewNeeded": [
+        "Automatically rejected: a computed requirement failed (for example years of experience), full coverage, no edge-case flags, and a wide rather than narrow miss — this did not need a human to confirm i…"
+      ],
+      "contributions": [
+        {
+          "ruleId": "P1-work-experience-shows-the-9283d2",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and impro…",
+          "kind": "Differentiator",
+          "status": "Not met",
+          "weight": 26,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Added Redis caching for menu APIs and BullMQ queues for notifications.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P2-work-experience-describes-a-88dfbc",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs wer…",
+          "kind": "Differentiator",
+          "status": "Not met",
+          "weight": 22,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Added Redis caching for menu APIs and BullMQ queues for notifications.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P3-work-experience-shows-a-833b65",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural d…",
+          "kind": "Differentiator",
+          "status": "Not met",
+          "weight": 15,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Currently learning Python (FastAPI) and system design to move into larger-scale backend roles.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P4-work-experience-shows-the-c75c8f",
+          "verificationLevel": null,
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns…",
+          "kind": "Differentiator",
+          "status": "Not met",
+          "weight": 11,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "",
+          "verification": "Not checked",
+          "computed": false
+        },
+        {
+          "ruleId": "R2-work-experience-contains-at-bc5ff4",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API na…",
+          "kind": "Essential",
+          "status": "Met",
+          "weight": 6,
+          "pointsEarned": 6,
+          "counted": true,
+          "quote": "Built Node.js/NestJS APIs for order tracking and restaurant onboarding.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "R1-work-experience-shows-the-6c9b37",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience shows the candidate has held hands-on backend/software engineering roles producing production backend code as their own professional output, wi…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 5,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "total time worked across every role = 4, below the 7–10 band — this counts every role, not time in any particular discipline.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R4-work-experience-or-projects-223652",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience or projects describes building event-driven systems with Kafka or an equivalent streaming platform (Pulsar, Kinesis, RabbitMQ, NATS) for real-t…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 5,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "No work_experience entry describes Kafka / Pulsar / Kinesis / RabbitMQ / NATS.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R5-work-experience-contains-at-de8072",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience contains at least one role where the candidate containerized applications with Docker and deployed or operated them on Kubernetes, with CI/CD p…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 5,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Docker / Kubernetes appears only in the skills list; no work_experience entry describes doing it.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R6-work-experience-contains-at-290b24",
+          "verificationLevel": null,
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 5,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "",
+          "verification": "Not checked",
+          "computed": false
+        }
+      ],
+      "undecided": [],
+      "scoreBasis": {
+        "realized": 6,
+        "evaluated": 6,
+        "redFlagPenalty": 8,
+        "evaluatedWeight": 100,
+        "totalWeight": 100
+      },
+      "modelVsComputed": {
+        "computed": 0,
+        "modelClaimed": 18,
+        "difference": -18,
+        "classificationChanged": false
+      },
+      "redFlags": [
+        {
+          "note": "Four years of backend roles with no on-call, incident response, or live-system debugging anywhere.",
+          "quote": "Built Node.js/NestJS APIs for order tracking and restaurant onboarding.",
+          "verification": "Quoted from the resume"
+        }
+      ],
+      "dropped": {
+        "strengths": 0,
+        "redFlags": 0,
+        "evidenceCards": 1
+      }
+    },
+    "resumeQualityJson": {
+      "score": 80,
+      "blocking": [],
+      "scoreable": true,
+      "wordCount": 218,
+      "ambiguities": [],
+      "documentTooThin": false,
+      "populatedFields": 5,
+      "textExtractable": true,
+      "missingCriticalFields": []
+    },
+    "integrityJson": [],
+    "lensDegraded": false,
+    "lensJson": {
+      "hm_flag": "The role's floor is 7–10 years and this resume shows 4; nothing here evidences Kafka, Kubernetes, Cassandra, or a high-throughput production system he owned, so he is below the seniority and depth bar.",
+      "file_name": "resume.pdf",
+      "trajectory": "Scope has stayed roughly flat — junior backend developer to software engineer, same API-and-CRUD surface — and he states he is currently learning Python and system design to move into larger-scale roles, which reads as pre-transition rather than already there.",
+      "craft_signals": "Built order-tracking and restaurant-onboarding APIs, added Redis caching for menu APIs and BullMQ queues for notifications, Dockerized services and set up GitHub Actions deploys to EC2. No Kafka or streaming platform, no Cassandra, no Kubernetes, and PostgreSQL is listed only as basic.",
+      "ownership_arc": "Four years total, all as an individual contributor building APIs at a food delivery startup and a small agency; nothing in the resume shows him owning a service end-to-end or being accountable for a system's architecture or uptime.",
+      "red_flag_notes": "Self-described as 'currently learning' system design and FastAPI, and PostgreSQL listed as basic — the resume itself signals the gaps rather than hiding them; no short-tenure or passive-language pattern.",
+      "domain_proximity": "Node.js/Express/NestJS APIs with MongoDB, Redis, Docker and AWS at a food delivery startup — adjacent to the role's stack but the resume never states throughput, scale, or that the systems ran under real load.",
+      "experience_profile": "Hands-on product-company and agency backend work, roughly one year at the agency and about three years at Snackorin; steady tenure, no management, no stated scale or team context."
+    },
+    "modelInfo": {
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "latency_ms": 5005
+    },
+    "evidenceCoverage": 1,
+    "verifiedQuoteRate": 1,
+    "coverageLimited": false,
+    "scoreMetricsJson": {
+      "coverage": 1,
+      "per_rule": [
+        {
+          "earned": 0,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R1-work-experience-shows-the-6c9b37",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 6,
+          "weight": 6,
+          "counted": true,
+          "rule_id": "R2-work-experience-contains-at-bc5ff4",
+          "verdict": "pass",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R4-work-experience-or-projects-223652",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R5-work-experience-contains-at-de8072",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R6-work-experience-contains-at-290b24",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 26,
+          "counted": true,
+          "rule_id": "P1-work-experience-shows-the-9283d2",
+          "verdict": "fail",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 0,
+          "weight": 22,
+          "counted": true,
+          "rule_id": "P2-work-experience-describes-a-88dfbc",
+          "verdict": "fail",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 0,
+          "weight": 15,
+          "counted": true,
+          "rule_id": "P3-work-experience-shows-a-833b65",
+          "verdict": "fail",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 0,
+          "weight": 11,
+          "counted": true,
+          "rule_id": "P4-work-experience-shows-the-c75c8f",
+          "verdict": "fail",
+          "rule_type": "p0"
+        }
+      ],
+      "red_flags": [
+        {
+          "note": "Four years of backend roles with no on-call, incident response, or live-system debugging anywhere.",
+          "rule_id": "RF4-no-role-in-work-e4d9ec",
+          "score_penalty": 8,
+          "verification_level": "exact"
+        }
+      ],
+      "cap_reason": "hard_requirement_failed",
+      "thresholds": {
+        "graded": true,
+        "min_coverage": 0.6,
+        "p0_threshold": 75,
+        "must_have_credit_floor": 0.6667
+      },
+      "total_weight": 100,
+      "quotes_checked": 4,
+      "realized_score": 6,
+      "evaluated_score": 6,
+      "quotes_verified": 4,
+      "coverage_limited": false,
+      "evaluated_weight": 100,
+      "must_have_credit": 0.231,
+      "must_have_weight": 26,
+      "red_flag_penalty": 8,
+      "red_flags_dropped": 0,
+      "verified_quote_rate": 1,
+      "must_have_credit_floor": 0.6667,
+      "must_have_floor_missed": true,
+      "stated_must_have_missed": false,
+      "failed_stated_must_haves": [],
+      "must_have_evaluated_weight": 26
+    },
+    "modelReportedJson": {
+      "p0Score": 18,
+      "confidence": "high",
+      "overallScore": 18,
+      "classification": "Reject"
+    },
+    "capReason": "hard_requirement_failed",
+    "mustHaveCredit": 0.231,
+    "mustHaveWeight": 26,
+    "mustHaveEvaluatedWeight": 26,
+    "gateJson": {
+      "ceiling": "Reject",
+      "coverage": {
+        "ratio": 1,
+        "total": 1,
+        "proven": 1,
+        "unproven": 0,
+        "forced_review": false,
+        "structurally_unprovable": false
+      }
+    },
+    "edgeCaseFlags": [],
+    "secondOpinionJson": {
+      "ran": true,
+      "mode": "conditional",
+      "agreed": true,
+      "reason": "first pass was low confidence",
+      "samples": 3,
+      "outvoted": [],
+      "softened": [],
+      "disagreements": [],
+      "rules_compared": 10,
+      "rules_outvoted": 0,
+      "rules_softened": 0,
+      "samples_failed": 0,
+      "classifications": [
+        "Reject",
+        "Reject",
+        "Reject"
+      ],
+      "rules_disagreed": 0,
+      "first_classification": "Reject",
+      "second_classification": "Reject"
+    },
+    "promptHash": "6c9a719eb4ffc88f",
+    "promptTokens": 11135,
+    "reviewedById": null,
+    "reviewedAt": null,
+    "reviewNote": null,
+    "createdAt": "2026-09-29T02:16:38.898",
+    "updatedAt": "2026-09-29T02:16:38.898",
+    "resumeHash": "713db712c5653bde2f6ca85ca00b2b9d037d2a657c3bc3896f040e45bf09932c"
+  },
+  "evidence": [
+    {
+      "id": "d10d6cfc-dcfd-43e3-a759-ccaea9caa06f",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "HF-MIN-YEARS-7",
+      "verdict": "fail",
+      "evidenceQuote": "total time worked across every role = 4, below the required 7 — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:min_years",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "a2e8169e-2240-43ab-8222-cc994f84531e",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "P1-work-experience-shows-the-9283d2",
+      "verdict": "fail",
+      "evidenceQuote": "Added Redis caching for menu APIs and BullMQ queues for notifications.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "f50823c7-ffc7-41db-b5fe-8f785f21372f",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "P2-work-experience-describes-a-88dfbc",
+      "verdict": "fail",
+      "evidenceQuote": "Added Redis caching for menu APIs and BullMQ queues for notifications.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "67105412-2306-4999-be54-63c6679bb38c",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "P3-work-experience-shows-a-833b65",
+      "verdict": "fail",
+      "evidenceQuote": "Currently learning Python (FastAPI) and system design to move into larger-scale backend roles.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "91203390-9fdc-470a-bfd8-b5aa965de56f",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "P4-work-experience-shows-the-c75c8f",
+      "verdict": "fail",
+      "evidenceQuote": null,
+      "quoteVerified": null,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review...",
+      "confidence": "low",
+      "verificationLevel": null,
+      "evaluator": "model",
+      "reviewReasons": [
+        "unquoted_fail"
+      ]
+    },
+    {
+      "id": "0fb79a1f-2e5c-4317-91eb-4f22558a2e79",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "R1-work-experience-shows-the-6c9b37",
+      "verdict": "fail",
+      "evidenceQuote": "total time worked across every role = 4, below the 7–10 band — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:range",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "7d9573e6-42d9-4f66-95da-30ac922caf53",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "R2-work-experience-contains-at-bc5ff4",
+      "verdict": "pass",
+      "evidenceQuote": "Built Node.js/NestJS APIs for order tracking and restaurant onboarding.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "d37c757c-2d98-4bf5-ab94-4e12478f317b",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "R4-work-experience-or-projects-223652",
+      "verdict": "fail",
+      "evidenceQuote": "No work_experience entry describes Kafka / Pulsar / Kinesis / RabbitMQ / NATS.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "f36b6e96-8788-4452-ace5-86be249e33e4",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "R5-work-experience-contains-at-de8072",
+      "verdict": "fail",
+      "evidenceQuote": "Docker / Kubernetes appears only in the skills list; no work_experience entry describes doing it.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "892f8e7f-de95-4f7b-8de2-86345ac7de94",
+      "candidateScoreId": "3005261a-0f93-466a-8531-4600114b1845",
+      "ruleId": "R6-work-experience-contains-at-290b24",
+      "verdict": "fail",
+      "evidenceQuote": null,
+      "quoteVerified": null,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call...",
+      "confidence": "low",
+      "verificationLevel": null,
+      "evaluator": "model",
+      "reviewReasons": [
+        "unquoted_fail"
+      ]
+    }
+  ]
+}

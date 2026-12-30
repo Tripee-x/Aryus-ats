@@ -1,0 +1,19 @@
+# Database
+*.db
+*.sqlite
+prisma/*.db
+prisma/*.db-journal
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploads (keep directory but not files)
+uploads/*
+!uploads/.gitkeep
+
+# Environment
+.env
+
+# Dependencies
+node_modules

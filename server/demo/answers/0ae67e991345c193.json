@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They contributed to the payments module of PayCircle's merchant dashboard alongside the senior engineers who designed it. It reads as contribution throughout; no system is named as theirs.",
+ "domain_proximity": "They have worked near payments since March 2022, on gateway integration for checkout and help with settlement mismatches. Nothing mentions building or running a ledger or reconciliation service, and company scale is not stated.",
+ "craft_signals": "They helped integrate Razorpay and PayU, assisted in debugging settlement mismatches, and worked on Node.js order management APIs. PostgreSQL, TypeScript and Kafka appear only in the skills list, and no production incident is described.",
+ "experience_profile": "They are hands-on, with about 18 months at Shopfront Retail before joining PayCircle in March 2022, where they remain. They also list undated freelance backend projects for small businesses.",
+ "trajectory": "They moved from order management APIs in e-commerce to a payments module, with the title going from Software Developer to Backend Developer. No growth in responsibility is described within either job.",
+ "hm_flag": "Ask them to walk through one settlement mismatch they helped debug: who found the cause, who decided the fix, and what they did themselves. The resume says only that they assisted."
+}

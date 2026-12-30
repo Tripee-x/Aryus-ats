@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "This reads as contribution: they built onboarding endpoints to a tech lead's design, wrote settlement report queries and fixed reconciliation batch job defects. No system is described as theirs.",
+ "domain_proximity": "Their work touches settlement and reconciliation directly, through report queries and defect fixes in the reconciliation batch job, alongside merchant onboarding endpoints. Company type and transaction scale are not stated.",
+ "craft_signals": "They built Spring Boot endpoints in Java, added PostgreSQL indexes after a slow-query review, and added retry handling for failed gateway callbacks. Nothing mentions on-call, incidents, idempotency or measured results.",
+ "experience_profile": "Hands-on throughout, with about 2.4 years in total at one employer, including six months as an engineering intern before the backend developer role.",
+ "trajectory": "They stepped up from intern to backend developer at the same company, moving from unit tests and internal tooling to payment endpoints, settlement queries and reconciliation fixes.",
+ "hm_flag": "Ask them to walk through one reconciliation defect: who found the cause, who chose the fix, and how retries avoided double-processing. The resume says they fixed defects but not who diagnosed them."
+}

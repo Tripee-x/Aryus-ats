@@ -1,0 +1,28 @@
+{
+  "name": "resume-parsing-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone folder-based resume parsing and semantic role classification worker",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node cli.js watch",
+    "scan": "node cli.js scan",
+    "status": "node cli.js status",
+    "export": "node cli.js export",
+    "retry-failed": "node cli.js retry-failed",
+    "db:setup": "node scripts/prisma.js db push --skip-generate",
+    "db:validate": "node scripts/prisma.js validate",
+    "db:generate": "node scripts/prisma.js generate",
+    "test": "node --test *.test.js"
+  },
+  "dependencies": {
+    "@prisma/client": "5.17.0",
+    "dotenv": "17.2.3",
+    "openai": "6.15.0",
+    "pdfjs-dist": "5.4.449",
+    "prisma": "5.17.0",
+    "word-extractor": "1.0.4"
+  }
+}

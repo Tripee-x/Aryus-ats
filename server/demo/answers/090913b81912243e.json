@@ -1,0 +1,96 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": "Owned the checkout interface end to end, including design system, accessibility and performance budgets, for",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted ownership of a reconciliation or settlement service; the candidate owned a checkout interface, with no money-matching work described."
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": "Cut largest-contentful-paint from 4.2s to 1.1s by code-splitting the bundle and moving image processing to a",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a measured improvement to a money system; the stated improvement is storefront page-load speed."
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a transactional system designed to stay correct under failure; the resume describes only frontend interface work."
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted work done to meet a financial regulation or audit; the resume mentions none."
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": "Led the migration of the component library from Angular to React over eleven months with no interruption to",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a live datastore migration; the candidate migrated a frontend component library instead."
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": [
+      "Nova Commerce — Senior Frontend Engineer",
+      "Bluepeak Digital — Frontend Developer"
+     ],
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a hands-on backend engineering role; both roles held are frontend, with no server-side code described."
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": [
+      "Carried the pager for the storefront and ran incident response for two P1 outages caused by third-party script",
+      "a storefront serving 3 million monthly visitors."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Carried the pager for a live, high-traffic storefront, but no backend service of their own is described."
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": "Owned the checkout interface end to end, including design system, accessibility and performance budgets, for",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted direct work on systems that move or account for money; the resume shows only a storefront's checkout interface."
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": "Carried the pager for the storefront and ran incident response for two P1 outages caused by third-party script",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Ran incident response for two major outages, but who found the cause and chose the fix is not stated."
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": "",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted work on software coordinated across several services or nodes; the resume describes only frontend interfaces and websites."
+    }
+   ],
+   "red_flags_found": [
+    {
+     "rule_id": "RF3",
+     "value_from_resume": [
+      "Nova Commerce — Senior Frontend Engineer",
+      "Bluepeak Digital — Frontend Developer"
+     ],
+     "note": "Both roles described are frontend work, with no backend engineering role."
+    }
+   ],
+   "strengths": []
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+Senior Backend Engineer, Node.js
+Nimbus Retail Labs · Pune (hybrid, 2 days in office) · Full-time
+
+ABOUT THE ROLE
+Nimbus Retail Labs builds the storefront and order software that independent
+online shops run on. This team looks after what happens once a shopper presses
+"buy": orders, payments status, stock, notifications and returns. You would design
+and run those services, most of them in Node.js and NestJS, a few in Go.
+
+WHAT YOU WILL DO
+- Design, build and run backend services in Node.js and NestJS.
+- Keep data correct and fast across PostgreSQL, MongoDB and Redis.
+- Own event-driven flows on Kafka: ordering, retries, duplicate handling and recovery when a consumer falls behind.
+- Lead technical design for your area and write down the trade-offs.
+- Take an unclear problem from first conversation to production.
+- Improve our CI/CD pipelines, monitoring and AWS infrastructure.
+- Find and fix production problems, and stop them coming back.
+- Review code and mentor junior engineers.
+- Help on the React front end when a feature needs it.
+
+WHAT WE ARE LOOKING FOR
+- 3 or more years building production backend services in Node.js.
+- Solid TypeScript or modern JavaScript.
+- Experience with NestJS, our main framework, or a similar Node.js framework.
+- Strong PostgreSQL.
+- Working experience with MongoDB and Redis.
+- Hands-on work with Kafka or a similar messaging system in production.
+- Technical design decisions you made yourself, and the reasons for them.
+- Experience reviewing code and helping other engineers improve.
+
+NICE TO HAVE
+- Go, or a real wish to learn it on the job.
+- React or Svelte.
+- AWS, infrastructure as code, and observability tooling.

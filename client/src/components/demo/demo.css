@@ -1,0 +1,50 @@
+.demo-bar { position: fixed; inset: 0 0 auto; z-index: 45; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 5px 22px; padding: 6px 12px; background: #fff7d6; border-bottom: 1px solid #ecd98a; color: #4d3f0c; font-size: 12.5px; line-height: 1.35; }
+.demo-bar p { margin: 0; }
+.demo-bar button { border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.demo-bar-notice { display: flex; align-items: center; gap: 9px; }
+.demo-bar-notice > svg { flex: none; }
+.demo-bar-notice button { flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 6px; }
+.demo-bar-roles { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px; }
+.demo-bar-roles span { margin-right: 4px; }
+.demo-bar-roles button { min-height: 28px; padding: 0 9px; border-radius: 6px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.demo-bar button:hover { background: rgba(77, 63, 12, .12); }
+.demo-bar-roles button[aria-pressed="true"] { background: #4d3f0c; color: #fff; text-decoration: none; cursor: default; }
+
+/* Everything pinned to the top of the window starts below the banner. */
+.has-demo-bar .app-shell > header,
+.has-demo-bar .mk-nav-wrap { top: var(--demo-bar); }
+.has-demo-bar .app-content { padding-top: calc(64px + var(--demo-bar)); }
+.has-demo-bar .app-shell .fixed.top-16:not(.staff-sidebar) { top: calc(64px + var(--demo-bar)); }
+.has-demo-bar .marketing-site > main { padding-top: var(--demo-bar); }
+.has-demo-bar .mk-mobile-menu { max-height: calc(100vh - 68px - var(--demo-bar)); overflow-y: auto; }
+.has-demo-bar .mk-job-filters.is-sticky { top: calc(90px + var(--demo-bar)); }
+@media (min-width: 768px) {
+  .has-demo-bar .app-shell .staff-sidebar { top: calc(64px + var(--demo-bar)); }
+}
+@media (max-width: 767px) {
+  .has-demo-bar .staff-portal { padding-top: var(--demo-bar); }
+  /* Sticky here, and already inside the padding above. */
+  .has-demo-bar .staff-portal > header { top: 0; }
+  .has-demo-bar .staff-portal > .app-content { padding-top: 0; }
+}
+
+.demo-page { min-height: calc(100vh - 76px); max-width: 1080px; margin: 0 auto; padding: 150px 24px 90px; color: #0d2352; }
+.demo-page h1 { margin: 12px 0 10px; font-size: clamp(32px, 5vw, 52px); line-height: 1.05; letter-spacing: -.04em; }
+.demo-page > p { margin: 0 0 32px; font-size: 15px; color: #52645b; }
+
+.demo-signin p { margin: 0 0 16px; font-size: 13.5px; line-height: 1.5; }
+.demo-signin .demo-signin-hint { font-weight: 700; }
+.demo-signin .demo-signin-error { padding: 11px 14px; border: 1px solid #f3c1c1; border-radius: 9px; background: #fdf0f0; color: #9b1c1c; }
+.demo-signin .demo-signin-own { margin: 24px 0 0; color: #52645b; }
+.demo-signin-own a { color: #3f6d35; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.demo-roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.demo-roles button { display: flex; flex-direction: column; gap: 8px; padding: 22px; border: 1px solid #cfe3c8; border-radius: 14px; background: #f1f8ee; color: #0d2352; font: inherit; text-align: left; cursor: pointer; }
+.demo-roles button:hover { border-color: #3f6d35; }
+.demo-roles button:focus-visible { outline: 3px solid #3f6d35; outline-offset: 2px; }
+.demo-roles button:disabled { opacity: .6; cursor: progress; }
+.demo-roles b { font-size: 19px; }
+.demo-roles span { flex: 1; font-size: 13.5px; line-height: 1.5; color: #45574e; }
+.demo-roles em { display: inline-flex; align-items: center; gap: 7px; margin-top: 8px; font-size: 13.5px; font-style: normal; font-weight: 700; color: #3f6d35; }
+@media (max-width: 700px) { .demo-page { padding: 112px 20px 60px; } .demo-roles button { padding: 17px; } }
+/* One row on a phone; the group keeps its name for screen readers. */
+@media (max-width: 500px) { .demo-bar-roles span { display: none; } .demo-bar-roles button { padding: 0 8px; font-size: 12px; } }

@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They have owned Continental Payments' settlement and reconciliation platform end to end since May 2016, including its on-call rotation, for a processor moving 900 crore a month.",
+ "domain_proximity": "Their work sits directly in this problem space: settlement, reconciliation and a ledger at a payment processor, and before that a core banking posting engine.",
+ "craft_signals": "They designed an exactly-once posting model that took unmatched entries from 2.4% to 0.3%, and led a seven-month, zero-downtime ledger migration from Oracle to PostgreSQL.",
+ "experience_profile": "Two long tenures over about 17 years, both with design, build or on-call work. No direct reports are mentioned, and contract type is not stated.",
+ "trajectory": "They moved from building and operating a posting engine as a Staff Engineer to owning a whole settlement and reconciliation platform as Principal Engineer.",
+ "hm_flag": "Ask them to walk through one reconciliation break they diagnosed and the fix they chose; the resume mentions on-call and pager duty but describes no specific incident."
+}

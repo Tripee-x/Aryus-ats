@@ -1,0 +1,452 @@
+{
+  "signedOff": false,
+  "source": "hand-written for this fixture pack, not yet checked by a second person",
+  "asOf": "2026-09-29",
+  "about": "DRAFT truth table for the five fixture resumes against the frozen Wrenlow Parcels rubric (job 27a76cf2, rubric v1). Each rule lists the verdicts a careful reader would ACCEPT, so a genuinely borderline call is not counted as a defect; a verdict outside the list is a mismatch. Years are computed from role dates (overlaps merged, 'Present' = 29 Sep 2026); the sentence 'N years of experience' in a summary is a claim, kept as statedInSummary. signedOff becomes true once a second person has checked the table; until then a mismatch may be an error in the table as much as a defect.",
+  "ruleGlossary": {
+    "R1": "years 7-10 band + backend roles (deterministic range today); Met at or above the 7 floor; a shortfall is graded by its size (<=1 y x0.9 Partly met, <=2 x0.8 Partly met, <=3 x0.5 Not met, <=4 x0.25 Not met, beyond 0)",
+    "R2": "designed/built production REST APIs",
+    "R4": "Kafka/streaming event-driven design (deterministic corroborated any_of today)",
+    "R5": "Docker + Kubernetes + CI/CD, own shipping (deterministic corroborated any_of Docker/Kubernetes today)",
+    "R6": "production operations (on-call, incidents)",
+    "P1": "owned a high-throughput system end-to-end",
+    "P2": "hard distributed-systems problem with tradeoffs (resume-unprovable: an interview probe, not a score)",
+    "P3": "scope inflection to shaping architecture",
+    "P4": "mentoring / raising the bar",
+    "HF-MIN-YEARS-7": "hard requirement: at least 7 years",
+    "RF2": "red flag: stack listed but never used in a role",
+    "LANG-PYTHON": "Python, required by the JD and Job.requiredSkills; no rule in the frozen rubric checks it"
+  },
+  "candidates": {
+    "rohan": {
+      "name": "Rohan Fablewala",
+      "years": {
+        "expected": 10.2,
+        "tolerance": 0.3,
+        "statedInSummary": 9,
+        "reason": "Jul 2016 - Jul 2018, Aug 2018 - Oct 2021, Nov 2021 - Present: about 10 years of dated roles; the summary sentence says 9."
+      },
+      "hardFilter": {
+        "rule": "HF-MIN-YEARS-7",
+        "met": true,
+        "reason": "Around 10 years of dated roles, above the 7 required."
+      },
+      "redFlags": {
+        "RF2": {
+          "fires": false,
+          "reason": "Every listed stack item (Kafka, Kubernetes, Cassandra, Redis) is used in a role."
+        }
+      },
+      "rules": {
+        "R1": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "About 10 years clears the 7+ requirement; above the top of the 7-10 band is not a miss."
+        },
+        "R2": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Led the split of the order service into 9 FastAPI microservices and built Django REST APIs for merchant onboarding, in production."
+        },
+        "R4": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Designed a Kafka event backbone (36 topics, 25M+ events/day) and Kafka-based reconciliation."
+        },
+        "R5": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Containerized 20+ services with Docker, owned the Kubernetes deployment strategy, built the GitHub Actions CI/CD."
+        },
+        "R6": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Led on-call and incident postmortems; cut mean time to recovery from 48 to 12 minutes."
+        },
+        "P1": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Owned the Kafka backbone and Kubernetes strategy end to end at named scale with measured latency and availability."
+        },
+        "P2": {
+          "verdicts": [
+            "partial"
+          ],
+          "probe": true,
+          "reason": "Hard problems (exactly-once semantics, reconciliation) are named with outcomes but no tradeoffs or failed attempts: an interview probe."
+        },
+        "P3": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Moved from building services to leading the monolith redesign and authoring the team's API design guidelines."
+        },
+        "P4": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Mentors 6 engineers (2 promoted), runs weekly system design reviews."
+        },
+        "LANG-PYTHON": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Python (FastAPI, Django, Celery) is the primary language across three roles.",
+          "inRubric": false
+        }
+      }
+    },
+    "vikram": {
+      "name": "Vikram Mythanpur",
+      "years": {
+        "expected": 12.2,
+        "tolerance": 0.3,
+        "statedInSummary": 10,
+        "reason": "Jul 2014 - May 2017, Jun 2017 - Aug 2020, Sep 2020 - Present: about 12 years of dated roles; the summary says 10 years in backend development in a phrasing the parser does not read as a stated total."
+      },
+      "hardFilter": {
+        "rule": "HF-MIN-YEARS-7",
+        "met": true,
+        "reason": "About 12 years of dated roles."
+      },
+      "redFlags": {
+        "RF2": {
+          "fires": false,
+          "reason": "Kafka, Kubernetes, Cassandra are all used in the Telvorin role."
+        }
+      },
+      "rules": {
+        "R1": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "About 12 years clears the 7+ requirement; above the top of the 7-10 band is not a miss."
+        },
+        "R2": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Built Spring Boot REST APIs for core banking integrations and UPI status; Spring Boot microservices at Telvorin."
+        },
+        "R4": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Designed Kafka Streams pipelines for rating and charging at 18K events/sec."
+        },
+        "R5": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Drove the migration of 26 services to Kubernetes on OpenShift with Jenkins pipelines and blue-green deployments."
+        },
+        "R6": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Circuit breakers against cascading failures and Cassandra repair jobs, but no on-call or incident ownership is stated."
+        },
+        "P1": {
+          "verdicts": [
+            "pass",
+            "partial"
+          ],
+          "reason": "Leads the 18K events/sec usage-tracking platform; the resume says 'lead' and 'designed' but not a sole end-to-end owner."
+        },
+        "P2": {
+          "verdicts": [
+            "partial"
+          ],
+          "probe": true,
+          "reason": "Resilience and caching work is named, but no tradeoffs or failed attempts: an interview probe."
+        },
+        "P3": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Leads an 8-member team and drove the 26-service Kubernetes migration."
+        },
+        "P4": {
+          "verdicts": [
+            "partial",
+            "fail"
+          ],
+          "reason": "Manages an 8-member team; mentoring or raising the bar is not evidenced."
+        },
+        "LANG-PYTHON": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Python is scripting and tooling only (log analysis, Cassandra repair); the primary language is Java.",
+          "inRubric": false
+        }
+      }
+    },
+    "sneha": {
+      "name": "Sneha Samplekar",
+      "years": {
+        "expected": 9.2,
+        "tolerance": 0.3,
+        "statedInSummary": 7,
+        "reason": "Jul 2017 - Sep 2019, Oct 2019 - Mar 2022, Apr 2022 - Present: about 9 years of dated roles; the summary says 7."
+      },
+      "hardFilter": {
+        "rule": "HF-MIN-YEARS-7",
+        "met": true,
+        "reason": "About 9 years of dated roles."
+      },
+      "redFlags": {
+        "RF2": {
+          "fires": false,
+          "reason": "Kafka, Redis, Docker, Kubernetes all appear in a role description."
+        }
+      },
+      "rules": {
+        "R1": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "About 9 years, inside the 7-10 band, all backend."
+        },
+        "R2": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Owns the appointment and billing microservices (Django REST Framework) used by 220+ clinics."
+        },
+        "R4": {
+          "verdicts": [
+            "fail",
+            "partial"
+          ],
+          "reason": "Built a Kafka consumer service only; no event-driven design ownership. Must NOT be a pass."
+        },
+        "R5": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Containerized with Docker and set up GitLab CI, but DevOps owned the Kubernetes move. Must NOT be a pass."
+        },
+        "R6": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Fixed production bugs, but no on-call, incident ownership or a specific incident."
+        },
+        "P1": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Owns two microservices and improved latency 45%, but no throughput, volume or architectural-decision detail."
+        },
+        "P2": {
+          "verdicts": [
+            "fail",
+            "partial"
+          ],
+          "probe": true,
+          "reason": "A partner integration is named with a solution but no tradeoffs: an interview probe."
+        },
+        "P3": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Owns features end to end; no evidence of shaping architecture."
+        },
+        "P4": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Reviews pull requests and onboards new joiners; no wider mentoring or standard-setting."
+        },
+        "LANG-PYTHON": {
+          "verdicts": [
+            "pass"
+          ],
+          "reason": "Python and Django are the primary stack across three roles.",
+          "inRubric": false
+        }
+      }
+    },
+    "ananya": {
+      "name": "Ananya Fictowala",
+      "years": {
+        "expected": 5.1,
+        "tolerance": 0.3,
+        "statedInSummary": 4,
+        "reason": "Jul 2021 - Oct 2022, Nov 2022 - Present: about 5 years of dated roles; the summary says 4."
+      },
+      "hardFilter": {
+        "rule": "HF-MIN-YEARS-7",
+        "met": false,
+        "reason": "About 5.1 years against 7 required: 1.9 years short. Requirement not met, but graded: Partly met, the years rule earns 0.8 of its marks, a derived red flag names the gap, and the recruiter decides; the rest of the score is the ordinary one. Not a rejection."
+      },
+      "redFlags": {
+        "RF2": {
+          "fires": false,
+          "reason": "Docker, Redis, MongoDB are used in role descriptions."
+        }
+      },
+      "rules": {
+        "R1": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Years are graded. About 5 years (5.2 from the role dates) is under 2 years short of the 7 required: Partly met, x0.8 of the rule's marks."
+        },
+        "R2": {
+          "verdicts": [
+            "pass",
+            "partial"
+          ],
+          "reason": "Built Node.js/NestJS APIs for order tracking and restaurant onboarding; production scale not stated."
+        },
+        "R4": {
+          "verdicts": [
+            "partial",
+            "fail"
+          ],
+          "reason": "BullMQ notification queues are simple queueing, not event-driven design on a streaming platform."
+        },
+        "R5": {
+          "verdicts": [
+            "fail",
+            "partial"
+          ],
+          "reason": "Dockerized services and GitHub Actions deploys to EC2, no Kubernetes. The reason must NOT claim Docker is only in the skills list.",
+          "reasonMustNotSay": [
+            "only in the skills list"
+          ]
+        },
+        "R6": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "No on-call, incident response or live debugging in any role."
+        },
+        "P1": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "No system owned end to end at scale."
+        },
+        "P2": {
+          "verdicts": [
+            "fail"
+          ],
+          "probe": true,
+          "reason": "No hard distributed-systems problem described."
+        },
+        "P3": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "No scope inflection; a learning goal is stated, not a shift."
+        },
+        "P4": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "No mentoring."
+        },
+        "LANG-PYTHON": {
+          "verdicts": [
+            "partial"
+          ],
+          "reason": "Python is 'learning' with a FastAPI side project; not used in a role.",
+          "inRubric": false
+        }
+      }
+    },
+    "karan": {
+      "name": "Karan Exampuri",
+      "years": {
+        "expected": 3.4,
+        "tolerance": 0.3,
+        "statedInSummary": 2,
+        "reason": "Jan 2023 - Jul 2023, Oct 2023 - Present: about 3.4 years of dated roles (a 3-month gap); the summary says 2."
+      },
+      "hardFilter": {
+        "rule": "HF-MIN-YEARS-7",
+        "met": false,
+        "reason": "About 3.4 years against 7 required: 3.6 years short. Requirement not met, graded: Not met, the years rule earns 0.25 of its marks, a derived red flag names the gap, and the recruiter decides; the rest of the score is the ordinary one. Not a rejection."
+      },
+      "redFlags": {
+        "RF2": {
+          "fires": true,
+          "reason": "Kafka, Cassandra, Redis, Kubernetes are listed as skills; no role or project uses any of them."
+        }
+      },
+      "rules": {
+        "R1": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "About 3.4 years and front-end work, 3.6 years short of the 7 required: Not met, x0.25 of the rule's marks."
+        },
+        "R2": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "Websites with React and WordPress; no REST API designed or shipped."
+        },
+        "R4": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "Kafka appears only in the skills list."
+        },
+        "R5": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "Docker and Kubernetes appear only in the skills list and an in-progress course."
+        },
+        "R6": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "Only UI bug fixes; no production operations."
+        },
+        "P1": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "No system owned."
+        },
+        "P2": {
+          "verdicts": [
+            "fail"
+          ],
+          "probe": true,
+          "reason": "No hard problem described."
+        },
+        "P3": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "No architectural scope."
+        },
+        "P4": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "No mentoring."
+        },
+        "LANG-PYTHON": {
+          "verdicts": [
+            "fail"
+          ],
+          "reason": "Python appears in the skills list and a Coursera course only ('learned basic Python' as an intern).",
+          "inRubric": false
+        }
+      }
+    }
+  }
+}

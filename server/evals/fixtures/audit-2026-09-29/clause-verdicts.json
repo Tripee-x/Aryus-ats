@@ -1,0 +1,21 @@
+{
+  "about": "STUBBED clause grades for the keyword rules the pipeline now sends to the scorer. NOT recorded model output: the audit run never saw these rules (they were decided by a keyword predicate), so there is nothing to record. Each entry is what a careful reader would grade the rule's own PASS/PARTIAL/FAILS text for that resume, hand-written with a verbatim resume quote. It proves the pipeline READS BACK and APPLIES a clause verdict; it says nothing about how well a model grades (that needs a live run). A rule whose keyword gate does not pass (Karan R4/R5, Ananya R4) is never shown to the model and has no entry here.",
+  "candidates": {
+    "rohan": {
+      "R4": { "verdict": "pass", "quote": "Designed Kafka event backbone (36 topics, 2 clusters) handling 25M+ events/day with exactly-once semantics for" },
+      "R5": { "verdict": "pass", "quote": "Containerized 20+ services with Docker and led migration from EC2 VMs to Kubernetes (EKS)." }
+    },
+    "vikram": {
+      "R4": { "verdict": "pass", "quote": "Designed Kafka Streams pipelines for rating and charging; stored usage records in a 10-node Cassandra cluster." },
+      "R5": { "verdict": "pass", "quote": "Drove migration of 26 services to Kubernetes on OpenShift with Jenkins pipelines and blue-green deployments." }
+    },
+    "sneha": {
+      "R4": { "verdict": "partial", "quote": "Built a Kafka consumer service to sync lab results from partner systems, replacing a nightly batch job." },
+      "R5": { "verdict": "partial", "quote": "Containerized services with Docker and worked with DevOps to move them to Kubernetes." }
+    },
+    "ananya": {
+      "R5": { "verdict": "partial", "quote": "Dockerized services and set up GitHub Actions for tests and deploys to AWS EC2." }
+    },
+    "karan": {}
+  }
+}

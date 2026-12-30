@@ -1,0 +1,63 @@
+Senior Backend Engineer — Payments Reconciliation
+Kaveri Payments · Bengaluru (hybrid, 3 days in office) · Full-time · 4–8 years
+
+ABOUT THE ROLE
+We move roughly ₹400 crore a month on behalf of 60+ merchant clients, and every
+rupee of it has to reconcile. You would own the reconciliation platform: the
+service that matches our internal ledger against settlement files from payment
+gateways and partner banks, surfaces the breaks, and drives them to zero before
+the finance team closes the day.
+
+This is not a greenfield build. The service exists, it works, and it is fragile
+in ways that the person who owns it will come to know intimately. We are hiring
+someone to take it over, stabilise it, and decide where it goes next.
+
+WHAT YOU WILL DO
+- Own the reconciliation service end to end: design, deployment, monitoring,
+  incident response, and the roadmap.
+- Carry the pager for it. Breaks surface at 2am on settlement days and someone
+  has to care.
+- Work directly with the finance and operations teams who consume the output.
+  They are your users, not a downstream department.
+- Improve match rates and cut manual intervention. Today roughly 4% of
+  transactions need a human to resolve; we want that under 1%.
+- Design for correctness under failure: idempotent retries, exactly-once
+  semantics where it matters, and an audit trail that survives scrutiny.
+
+WHAT WE ARE LOOKING FOR
+- 4+ years building and operating production backend services. Not prototypes,
+  not internal tools that nobody depended on — systems with real users, real
+  load, and real consequences when they broke.
+- Direct experience in a money-movement domain: payments, banking, lending,
+  brokerage, accounting, or similar. You should already know why reconciliation
+  is hard and why "close enough" is not a valid answer.
+- Strong relational database skills, specifically Postgres or MySQL at
+  production scale — schema design, query optimisation, transaction isolation,
+  and debugging data integrity problems under load.
+- Evidence that you have owned something. We are looking for the person who
+  handled the incident, diagnosed the root cause, and decided the fix — not
+  someone who closed tickets against a system somebody else was responsible for.
+- Comfortable in a typed or enterprise backend language: Go, Java, Kotlin,
+  C#, or Node.js with TypeScript.
+
+NICE TO HAVE
+- Event streaming experience — Kafka, Pulsar, or similar — in a transactional
+  context rather than analytics.
+- Exposure to regulatory or audit regimes: PCI-DSS, RBI guidelines, SOX, or
+  external financial audit.
+- Experience migrating a datastore without downtime.
+
+WHAT WE ARE NOT LOOKING FOR
+- Pure frontend or mobile backgrounds, however senior.
+- Data science or ML engineering. This is a systems correctness role.
+- Candidates who have only consumed a payments API. Integrating Stripe or
+  Razorpay into a product is not the same as owning settlement.
+
+TEAM AND REPORTING
+You would report to the VP of Engineering and work alongside two other backend
+engineers, a data engineer, and the finance operations lead. You would be the
+sole owner of reconciliation, but not the only person who can help you.
+
+COMPENSATION
+₹35–55 LPA depending on experience, plus equity. We are transparent about bands
+internally and will tell you where in the range you land and why.

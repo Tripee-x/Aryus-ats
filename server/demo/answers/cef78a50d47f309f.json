@@ -1,0 +1,106 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": "Worked on payments reconciliation, settlement, ledger matching and breaks resolution.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Worked on reconciliation, settlement and ledger matching, but no service or component is named as theirs from design to production."
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": "Worked on payments reconciliation, settlement, ledger matching and breaks resolution.",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a stated improvement to a money system; the resume lists reconciliation work with no improvement or result."
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "Involved in Postgres schema design, query optimisation, transaction isolation and data integrity.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Was involved in transaction isolation and data integrity, but no failure-handling design or personal contribution is described in the role."
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "Java, Go, Kotlin, PostgreSQL, MySQL, Kafka, Pulsar, PCI-DSS, RBI, SOX",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted work done to meet a financial regulation or audit; the resume only lists PCI-DSS, RBI and SOX as skills."
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": "",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a live datastore migration without downtime; the resume describes no datastore migration."
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": [
+      "Responsible for backend services with real users, real load and real consequences.",
+      "Worked on payments reconciliation, settlement, ledger matching and breaks resolution."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Responsible for backend services, but the code they personally wrote is not described."
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": [
+      "Responsible for backend services with real users, real load and real consequences.",
+      "Part of the team handling incident response, root cause analysis and on-call."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "States responsibility for services with real users and load, but names no service or volume, and on-call was a team duty."
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": "Worked on payments reconciliation, settlement, ledger matching and breaks resolution.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R5",
+     "value_from_resume": "Involved in Postgres schema design, query optimisation, transaction isolation and data integrity.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Was involved in Postgres schema, query and transaction work, but no specific change or decision of their own is described."
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": "Part of the team handling incident response, root cause analysis and on-call.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Was part of a team handling incidents and root cause analysis, but no incident they personally diagnosed or fixed is described."
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": "Responsible for backend services with real users, real load and real consequences.",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted work on coordinated multi-service or multi-node systems; the resume mentions backend services without describing how any work together."
+    }
+   ],
+   "red_flags_found": [
+    {
+     "rule_id": "RF2",
+     "value_from_resume": "Java, Go, Kotlin, PostgreSQL, MySQL, Kafka, Pulsar, PCI-DSS, RBI, SOX",
+     "note": "Kafka, Pulsar and MySQL are listed as skills, but no role describes using them."
+    }
+   ],
+   "strengths": [
+    {
+     "rule_id": "R4",
+     "claim": "They have worked directly on payments reconciliation, settlement and ledger matching.",
+     "value_from_resume": "Worked on payments reconciliation, settlement, ledger matching and breaks resolution."
+    }
+   ]
+  }
+ ]
+}

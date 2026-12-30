@@ -1,0 +1,140 @@
+{
+  "results": [
+    {
+      "candidate_name": "[[NAME]]",
+      "field_matches": [
+        {
+          "rule_id": "R2",
+          "value_from_resume": [
+            "Built the wallet ledger posting service in Java and handled duplicate-credit incidents through to root cause.",
+            "Rebuilt the reconciliation matching job in Go, cutting manual intervention from 5% to 1.2%."
+          ],
+          "matched_clause": "pass",
+          "match": "pass",
+          "note": ""
+        },
+        {
+          "rule_id": "R3",
+          "value_from_resume": [
+            "Owned the merchant settlement service end to end, carrying the pager and running incident response for two",
+            "Own the settlement file ingestion service, including its Postgres schema and its on-call rotation."
+          ],
+          "matched_clause": "pass",
+          "match": "pass",
+          "note": ""
+        },
+        {
+          "rule_id": "R4",
+          "value_from_resume": [
+            "Owned the merchant settlement service end to end, carrying the pager and running incident response for two",
+            "Built the wallet ledger posting service in Java and handled duplicate-credit incidents through to root cause.",
+            "Rebuilt the reconciliation matching job in Go, cutting manual intervention from 5% to 1.2%."
+          ],
+          "matched_clause": "pass",
+          "match": "pass",
+          "note": ""
+        },
+        {
+          "rule_id": "R5",
+          "value_from_resume": "Own the settlement file ingestion service, including its Postgres schema and its on-call rotation.",
+          "matched_clause": "partial",
+          "match": "partial",
+          "note": "Owns the Postgres schema of a live settlement service; no specific design, query tuning, transaction or data integrity work is described."
+        },
+        {
+          "rule_id": "R6",
+          "value_from_resume": "Built the wallet ledger posting service in Java and handled duplicate-credit incidents through to root cause.",
+          "matched_clause": "partial",
+          "match": "partial",
+          "note": "Took duplicate-credit incidents through to root cause; the resume does not say what the fix was or who decided it."
+        },
+        {
+          "rule_id": "R8",
+          "value_from_resume": "Own the settlement file ingestion service, including its Postgres schema and its on-call rotation.",
+          "matched_clause": "fails",
+          "match": "fail",
+          "note": "Wanted work on software coordinated across several services or nodes; the resume describes individual services and no cross-service coordination."
+        },
+        {
+          "rule_id": "P1",
+          "value_from_resume": "Owned the merchant settlement service end to end, carrying the pager and running incident response for two",
+          "matched_clause": "pass",
+          "match": "pass",
+          "note": ""
+        },
+        {
+          "rule_id": "P2",
+          "value_from_resume": "Rebuilt the reconciliation matching job in Go, cutting manual intervention from 5% to 1.2%.",
+          "matched_clause": "pass",
+          "match": "pass",
+          "note": ""
+        },
+        {
+          "rule_id": "P3",
+          "value_from_resume": "Built the wallet ledger posting service in Java and handled duplicate-credit incidents through to root cause.",
+          "matched_clause": "partial",
+          "match": "partial",
+          "note": "Took duplicate-credit incidents on a ledger service to root cause; no idempotency, exactly-once or audit trail design is described."
+        },
+        {
+          "rule_id": "P5-2",
+          "value_from_resume": "",
+          "matched_clause": "fails",
+          "match": "fail",
+          "note": "Wanted work done to meet a financial regulation or audit; the resume mentions no compliance or audit work."
+        },
+        {
+          "rule_id": "P7",
+          "value_from_resume": "",
+          "matched_clause": "fails",
+          "match": "fail",
+          "note": "Wanted a live datastore migrated without downtime; the resume describes no datastore migration."
+        }
+      ],
+      "red_flags_found": [
+        {
+          "rule_id": "RF2",
+          "value_from_resume": "Go, Java, PostgreSQL, Kafka, Redis",
+          "note": "Kafka and Redis are listed as skills, but no role describes using either."
+        }
+      ],
+      "strengths": [
+        {
+          "rule_id": "R3",
+          "claim": "Has carried the pager for a live settlement service and now owns the on-call rotation for another.",
+          "value_from_resume": [
+            "Owned the merchant settlement service end to end, carrying the pager and running incident response for two",
+            "Own the settlement file ingestion service, including its Postgres schema and its on-call rotation."
+          ]
+        },
+        {
+          "rule_id": "R4",
+          "claim": "Has worked directly on settlement, wallet ledger and reconciliation systems across several roles.",
+          "value_from_resume": [
+            "Owned the merchant settlement service end to end, carrying the pager and running incident response for two",
+            "Built the wallet ledger posting service in Java and handled duplicate-credit incidents through to root cause.",
+            "Rebuilt the reconciliation matching job in Go, cutting manual intervention from 5% to 1.2%."
+          ]
+        },
+        {
+          "rule_id": "P1",
+          "claim": "Owned a merchant settlement service end to end, including being on call for it.",
+          "value_from_resume": "Owned the merchant settlement service end to end, carrying the pager and running incident response for two"
+        },
+        {
+          "rule_id": "P2",
+          "claim": "Cut manual intervention in reconciliation matching from 5% to 1.2% by rebuilding the job.",
+          "value_from_resume": "Rebuilt the reconciliation matching job in Go, cutting manual intervention from 5% to 1.2%."
+        },
+        {
+          "rule_id": "R2",
+          "claim": "Writes production backend services hands-on, in both Java and Go.",
+          "value_from_resume": [
+            "Built the wallet ledger posting service in Java and handled duplicate-credit incidents through to root cause.",
+            "Rebuilt the reconciliation matching job in Go, cutting manual intervention from 5% to 1.2%."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+Senior Software Engineer, Parcel Platform
+About The Role
+
+Wrenlow Parcels runs the tracking and routing software that regional couriers use every day. This role joins the backend group that keeps parcel events flowing from depot scanners to customers. You will own a set of services from the first sketch to the night they misbehave, and you will have a say in how the next ones are built.
+
+Key Responsibilities
+
+Build the REST services that depots and couriers call, in Python (Django/FastAPI) or Node.js.
+Shape backend systems that stay fast and keep working when parcel volume jumps before a holiday.
+Run the Kafka event streams that carry each scan from one service to the next within seconds.
+Pick and tune the right store for each job, whether that is PostgreSQL, MongoDB, or Cassandra.
+Use Redis where a repeated lookup slows a courier down.
+Package services with Docker and run them on Kubernetes alongside the platform team.
+Keep the CI/CD pipelines quick enough that shipping several times a day feels routine.
+Leave code that the next person can read, test, and change without asking you first.
+Bring proposals to design reviews and help the group settle architecture questions.
+Join the on-call rota, trace live incidents to their cause, and fix what let them happen.
+Coach newer engineers through reviews and pairing so that the whole group improves.
+Plan work with product, testing, and depot operations, and see it through to release.
+
+Required Skills And Experience
+
+7-10 years of backend or software engineering work.
+Python as your main language, with production Django or FastAPI behind you; Node.js is a plus.
+REST APIs and microservices that you designed and that real users depended on.
+Production use of Kafka or another event streaming platform.
+Comfort with relational and NoSQL stores: PostgreSQL, MongoDB, and Cassandra.
+Day-to-day use of Docker and Kubernetes.
+CI/CD experience with a tool such as Jenkins, GitLab CI, or GitHub Actions.
+A clear grasp of distributed systems: what breaks at scale, and the price of consistency and fault tolerance.
+Sound judgement about data structures, algorithms, and system design.
+Patience for debugging: you find the cause before you change the code.

@@ -1,0 +1,67 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "resumes:cloud:sync": "node scripts/syncResumeCloud.js",
+    "resumes:cloud:watch": "node scripts/syncResumeCloud.js --watch",
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "prisma:generate": "prisma generate",
+    "db:deploy": "node scripts/deployDatabase.js",
+    "test": "NODE_ENV=test NODE_OPTIONS='--require ./utils/blockNetwork.js' node --test",
+    "lint": "eslint .",
+    "eval": "node evals/run.js",
+    "sweep": "node evals/sweep.js",
+    "retention:sweep": "node scripts/retentionSweep.js",
+    "seed:roles": "node prisma/seedRoles.js",
+    "seed:job-options": "node prisma/seedJobOptions.js",
+    "seed": "node prisma/seed.js",
+    "seed:admin": "node prisma/seedAdmin.js",
+    "demo:init": "node scripts/demoInit.js",
+    "demo:snapshot": "node scripts/buildDemoSnapshot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@prisma/client": "5.17.0",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.1",
+    "cloudinary": "^2.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "exceljs": "^4.4.0",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.2",
+    "google-auth-library": "^10.6.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mammoth": "^1.12.2",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^10.0.11",
+    "openai": "^6.15.0",
+    "pdfjs-dist": "^5.4.449",
+    "pdfkit": "^0.20.2",
+    "prisma": "5.17.0",
+    "socket.io": "^4.8.3",
+    "twilio": "^6.1.0",
+    "ws": "^8.23.4"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "^11.1.1"
+    }
+  },
+  "prisma": {
+    "seed": "node prisma/seedAdmin.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^16.5.0",
+    "socket.io-client": "^4.8.3"
+  }
+}

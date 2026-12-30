@@ -1,0 +1,118 @@
+.jd-pool-page .talent-directory {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.jd-pool-page .talent-table-scroll {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.jd-pool-page .talent-table {
+    min-width: 960px;
+    width: 100%;
+    table-layout: fixed;
+}
+
+.jd-pool-page .tp-col-actions {
+    width: 32%;
+    min-width: 290px;
+}
+
+.jd-pool-page .tp-actions-cell {
+    width: 32%;
+    min-width: 290px;
+    padding-right: 12px;
+    overflow: visible;
+}
+
+/* Skills Analysis Styles (Matching Candidate page) */
+.tp-skills-analysis-section {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 16px 0;
+}
+
+.tp-analysis-block {
+    margin-top: 8px;
+}
+
+.tp-analysis-subtitle {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.35px;
+    margin-bottom: 6px;
+}
+
+.tp-analysis-subtitle.text-emerald {
+    color: #059669;
+}
+
+.tp-analysis-subtitle.text-rose {
+    color: #dc2626;
+}
+
+.tp-tags-matched,
+.tp-tags-missing {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tp-tag-matched {
+    display: inline-flex;
+    align-items: center;
+    padding: 3.5px 9px;
+    font-size: 11.5px;
+    font-weight: 600;
+    border-radius: 6px;
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+}
+
+/* Matched through project work: stronger evidence than a listed skill. */
+.tp-tag-handson {
+    background: #d1fae5;
+    border-color: #34d399;
+}
+
+.tp-tag-handson b {
+    margin-left: 5px;
+    font-weight: 700;
+    color: #065f46;
+}
+
+.tp-tag-missing {
+    display: inline-flex;
+    align-items: center;
+    padding: 3.5px 9px;
+    font-size: 11.5px;
+    font-weight: 600;
+    border-radius: 6px;
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.tp-none-label {
+    font-size: 11.5px;
+    color: #94a3b8;
+    font-style: italic;
+}
+
+@media (max-width: 700px) {
+    .jd-pool-page > aside {
+        display: none;
+    }
+    .jd-pool-page .talent-pool-main {
+        margin-left: 0;
+        padding: 18px 12px;
+    }
+    .jd-pool-page .talent-directory-heading {
+        flex-wrap: wrap;
+    }
+}

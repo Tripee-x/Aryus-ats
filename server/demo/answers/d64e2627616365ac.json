@@ -1,0 +1,40 @@
+{
+  "chat_score": 85,
+  "summary": "The candidate is a senior backend engineer at Zenith Payments in Bengaluru and owns the settlement reconciliation service there. They answered all four questions directly, with examples close to this role. Their strongest answers were on diagnosing a month-end reconciliation break and on making payout retries safe. The answers were short. They gave no figures for scale or results, and did not describe how they handle incidents or unclear bank responses. Only the chat round was completed. There was no video round.",
+  "strengths": [
+    "They own a reconciliation service end to end. They designed the matching engine, run deployments, are on the on-call rotation and set the roadmap with finance.",
+    "They found a root cause from the data. They compared the raw gateway file with the parsed output and saw that partial settlements arrived as two lines with one reference.",
+    "They fixed the matcher by grouping by reference before matching, and backfilled three months.",
+    "They understand safe retries. The idempotency key is written in the same transaction as the ledger entry, and they query status first when a partner bank does not support keys.",
+    "They work closely with finance. They sit with the team during every monthly close and use its list of costly breaks to decide what to fix first."
+  ],
+  "areas_for_improvement": [
+    "They gave no figures, such as transaction volume, match rate or time saved. The scale and impact of their work are unclear.",
+    "They did not say how they tested the matching change or confirmed that the month-end failures stopped.",
+    "They did not explain what happens when a bank status query is delayed, fails or gives an unclear answer.",
+    "They mentioned on-call work but did not describe an incident, monitoring or alerting.",
+    "They did not say how they handle disagreement with finance or competing priorities."
+  ],
+  "hr_coverage": [
+    {
+      "question": "Tell me about a production system you owned end to end. What did owning it involve?",
+      "covered": true,
+      "note": "They named the reconciliation service at Zenith and listed design, deployments, on-call and roadmap. They gave no detail on scale or incidents."
+    },
+    {
+      "question": "Describe a reconciliation break you diagnosed. How did you find the root cause?",
+      "covered": true,
+      "note": "They explained the symptom, how they compared the files, the cause, the fix and the backfill. They did not state the measured result."
+    },
+    {
+      "question": "How do you make a retry safe when the first attempt may already have moved money?",
+      "covered": true,
+      "note": "They described idempotency keys written with the ledger entry, and a status query before resending for banks without key support. They did not cover unclear status results."
+    },
+    {
+      "question": "How do you work with finance or operations teams who depend on your system?",
+      "covered": true,
+      "note": "They sit with finance during each monthly close and fix first the breaks that cost the team the most time. They did not give a specific example."
+    }
+  ]
+}

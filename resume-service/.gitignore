@@ -1,0 +1,7 @@
+node_modules/
+.env
+inbox/*
+!inbox/.gitkeep
+exports/*
+!exports/.gitkeep
+*.log

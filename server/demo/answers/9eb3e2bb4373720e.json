@@ -1,0 +1,149 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": [
+      "Responsible for the in-house reconciliation platform that matches the core banking ledger against clearing files",
+      "from NPCI and correspondent banks. I have owned this system since 2020, including its design decisions, its",
+      "production support and its annual audit sign-off."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": [
+      "Rewrote the matching logic in Java to handle partial and late settlement files.",
+      "breaks at end-of-day fell from around 300 a day to fewer than 20."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "Handled NEFT and RTGS return processing, including the idempotency problems that arise when the clearing",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Handled idempotency problems when clearing batches were resent, but the mechanism and their design of it are not described."
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "Prepared and presented the reconciliation control evidence for the RBI inspection in 2022 and for the statutory",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": [
+      "Took part in the migration of the general ledger from Oracle to PostgreSQL, working on the data validation and",
+      "parallel-run checks."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Worked on validation and parallel-run checks for a ledger migration, but whether it stayed live without downtime is not stated."
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": "Rewrote the matching logic in Java to handle partial and late settlement files.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": [
+      "On the escalation roster for end-of-day processing. When netting does not complete before cut-off, I am the",
+      "person who is called, and I decide whether to hold or release."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": [
+      "Responsible for the in-house reconciliation platform that matches the core banking ledger against clearing files",
+      "Rewrote the matching logic in Java to handle partial and late settlement files."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R5",
+     "value_from_resume": [
+      "Redesigned the schema in PostgreSQL for the exception queue, adding partitioning by value date and",
+      "appropriate indexing. End-of-day netting, which previously overran the cut-off, now completes within the window."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": [
+      "On the escalation roster for end-of-day processing. When netting does not complete before cut-off, I am the",
+      "person who is called, and I decide whether to hold or release.",
+      "appropriate indexing. End-of-day netting, which previously overran the cut-off, now completes within the window."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Takes end-of-day escalations and fixed a netting overrun, but no incident is described where they diagnosed the root cause."
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": [
+      "Responsible for the in-house reconciliation platform that matches the core banking ledger against clearing files",
+      "Handled NEFT and RTGS return processing, including the idempotency problems that arise when the clearing"
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Runs a platform that exchanges files with outside clearing systems, but how the parts are kept coordinated is not described."
+    }
+   ],
+   "red_flags_found": [],
+   "strengths": [
+    {
+     "rule_id": "P1",
+     "claim": "They have owned a bank's reconciliation platform since 2020, covering design decisions, production support and audit sign-off.",
+     "value_from_resume": "from NPCI and correspondent banks. I have owned this system since 2020, including its design decisions, its"
+    },
+    {
+     "rule_id": "P2",
+     "claim": "They rewrote the matching logic and brought unresolved end-of-day breaks down from around 300 a day to fewer than 20.",
+     "value_from_resume": [
+      "Rewrote the matching logic in Java to handle partial and late settlement files.",
+      "breaks at end-of-day fell from around 300 a day to fewer than 20."
+     ]
+    },
+    {
+     "rule_id": "P5-2",
+     "claim": "They prepared and presented reconciliation control evidence for a Reserve Bank inspection and for yearly statutory audits.",
+     "value_from_resume": "Prepared and presented the reconciliation control evidence for the RBI inspection in 2022 and for the statutory"
+    },
+    {
+     "rule_id": "R5",
+     "claim": "They redesigned a production PostgreSQL schema with partitioning and indexing, so end-of-day netting now finishes on time.",
+     "value_from_resume": [
+      "Redesigned the schema in PostgreSQL for the exception queue, adding partitioning by value date and",
+      "appropriate indexing. End-of-day netting, which previously overran the cut-off, now completes within the window."
+     ]
+    },
+    {
+     "rule_id": "R3",
+     "claim": "They are the person called when end-of-day processing runs late, and they decide whether to hold or release.",
+     "value_from_resume": [
+      "On the escalation roster for end-of-day processing. When netting does not complete before cut-off, I am the",
+      "person who is called, and I decide whether to hold or release."
+     ]
+    }
+   ]
+  }
+ ]
+}

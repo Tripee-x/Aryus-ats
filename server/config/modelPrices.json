@@ -1,0 +1,13 @@
+{
+  "asOf": "2026-09-25",
+  "aliases": { "deepseek:deepseek-v4-flash": "deepseek:deepseek-flash" },
+  "peakUtc": { "days": [1, 2, 3, 4, 5], "windows": [["01:00", "04:00"], ["06:00", "10:00"]] },
+  "models": {
+    "deepseek:deepseek-flash": { "offpeak": { "input": 0.15, "cachedInput": 0.003, "output": 0.60 }, "peak": { "input": 0.30, "cachedInput": 0.006, "output": 1.20 } },
+    "deepseek:deepseek-v4-pro": { "offpeak": { "input": 0.66, "cachedInput": 0.022, "output": 1.98 }, "peak": { "input": 1.32, "cachedInput": 0.044, "output": 3.96 } },
+    "groq:openai/gpt-oss-120b": { "offpeak": { "input": 0.15, "cachedInput": 0.15, "output": 0.60 }, "peak": { "input": 0.15, "cachedInput": 0.15, "output": 0.60 } },
+    "kimi:kimi-k2.7-code-highspeed": { "offpeak": { "input": 1.90, "cachedInput": 0.38, "output": 8.00 }, "peak": { "input": 1.90, "cachedInput": 0.38, "output": 8.00 } },
+    "kimi:kimi-k2.7-code": { "offpeak": { "input": 0.95, "cachedInput": 0.19, "output": 4.00 }, "peak": { "input": 0.95, "cachedInput": 0.19, "output": 4.00 } },
+    "groq:whisper-large-v3": { "perHourUsd": 0.111 }
+  }
+}

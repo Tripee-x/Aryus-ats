@@ -1,0 +1,76 @@
+.warning-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(10, 16, 82, 0.4);
+    backdrop-filter: blur(8px);
+    z-index: 50;
+    animation: fadeIn 0.3s ease;
+}
+
+.warning-overlay-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem 3rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(226, 70, 45, 0.2);
+    transform: translateY(0);
+    animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    max-width: 90%;
+    width: 400px;
+}
+
+.warning-icon {
+    width: 64px;
+    height: 64px;
+    background: rgba(226, 70, 45, 0.1);
+    color: #e2462d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+}
+
+.warning-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.warning-title {
+    color: #991b1b;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.warning-message {
+    color: #4b5563;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

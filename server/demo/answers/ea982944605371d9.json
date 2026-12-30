@@ -1,0 +1,126 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": "Owned the loan disbursement and repayment ledger end to end, including design, deployment, monitoring and the on-call rotation for it.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": "Rebuilt the repayment matching engine in Go so that partial and late instalments reconcile against the ledger; unresolved breaks fell from 3.8% to 0.6%.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "Designed idempotent retry semantics for bank callback webhooks after duplicate repayments were traced to a resend.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "Prepared the reconciliation control evidence for the RBI inspection in 2023 and the statutory audit each year since.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": "Redesigned the Postgres schema for the repayment ledger with partitioning by due date, cutting end-of-day batch time from four hours to forty minutes.",
+     "matched_clause": "fails",
+     "match": "fail",
+     "note": "Wanted a live datastore migration without downtime; the resume shows a Postgres schema redesign, with no migration or cutover described."
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": [
+      "Rebuilt the repayment matching engine in Go so that partial and late instalments reconcile against the ledger; unresolved breaks fell from 3.8% to 0.6%.",
+      "Built the collections service in Java against a MySQL store, handling retry and settlement of partial payments."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": "Owned the loan disbursement and repayment ledger end to end, including design, deployment, monitoring and the on-call rotation for it.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": [
+      "Owned the loan disbursement and repayment ledger end to end, including design, deployment, monitoring and the on-call rotation for it.",
+      "Built the collections service in Java against a MySQL store, handling retry and settlement of partial payments."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R5",
+     "value_from_resume": "Redesigned the Postgres schema for the repayment ledger with partitioning by due date, cutting end-of-day batch time from four hours to forty minutes.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": "Designed idempotent retry semantics for bank callback webhooks after duplicate repayments were traced to a resend.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Designed the fix for duplicate repayments; the resume does not say who traced the cause."
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": "Designed idempotent retry semantics for bank callback webhooks after duplicate repayments were traced to a resend.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Made bank callback retries safe against resends; no system of several coordinated services or nodes is described."
+    }
+   ],
+   "red_flags_found": [
+    {
+     "rule_id": "RF2",
+     "value_from_resume": "Go, Java, PostgreSQL, MySQL, Kafka, Docker",
+     "note": "Kafka is listed as a skill, but no role describes using it."
+    }
+   ],
+   "strengths": [
+    {
+     "rule_id": "P1",
+     "claim": "The candidate owned a loan disbursement and repayment ledger end to end, from design to on-call.",
+     "value_from_resume": "Owned the loan disbursement and repayment ledger end to end, including design, deployment, monitoring and the on-call rotation for it."
+    },
+    {
+     "rule_id": "P2",
+     "claim": "They rebuilt the repayment matching engine, and unresolved breaks fell from 3.8% to 0.6%.",
+     "value_from_resume": "Rebuilt the repayment matching engine in Go so that partial and late instalments reconcile against the ledger; unresolved breaks fell from 3.8% to 0.6%."
+    },
+    {
+     "rule_id": "P3",
+     "claim": "They designed safe retries for bank callbacks after a resend had caused duplicate repayments.",
+     "value_from_resume": "Designed idempotent retry semantics for bank callback webhooks after duplicate repayments were traced to a resend."
+    },
+    {
+     "rule_id": "P5-2",
+     "claim": "They prepared reconciliation control evidence for an RBI inspection and for yearly statutory audits.",
+     "value_from_resume": "Prepared the reconciliation control evidence for the RBI inspection in 2023 and the statutory audit each year since."
+    },
+    {
+     "rule_id": "R5",
+     "claim": "They redesigned a Postgres ledger schema with partitioning, cutting the end-of-day batch from four hours to forty minutes.",
+     "value_from_resume": "Redesigned the Postgres schema for the repayment ledger with partitioning by due date, cutting end-of-day batch time from four hours to forty minutes."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+
+// Independent folder ingestion service; does not create candidate login accounts.
+model SemanticResumeRole {
+  id             String   @id @default(uuid())
+  name           String
+  normalizedName String   @unique
+  description    String
+  source         String
+  evidenceTerms  String
+  embedding      String
+  embeddingModel String
+  contentHash    String
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  candidates     ParsedResumeCandidate[]
+}
+
+model ParsedResumeCandidate {
+  id             String   @id @default(uuid())
+  email          String?  @unique
+  candidateName  String?
+  phoneNumber    String?
+  workSummary    String
+  roleId         String
+  role           SemanticResumeRole @relation(fields: [roleId], references: [id])
+  roleSource     String
+  roleConfidence Float
+  metadata       String
+  location       String?
+  employer       String?
+  resumeHash     String   @unique
+  fileName       String
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  jobs           ResumeIngestionJob[]
+}
+
+model ResumeIngestionJob {
+  id            String   @id @default(uuid())
+  resumeHash    String   @unique
+  fileName      String
+  status        String   @default("PENDING")
+  attempts      Int      @default(0)
+  leaseToken    String?
+  leaseUntil    DateTime?
+  nextAttemptAt DateTime @default(now())
+  errorCode     String?
+  candidateId   String?
+  candidate     ParsedResumeCandidate? @relation(fields: [candidateId], references: [id])
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  @@index([status, nextAttemptAt])
+}
+
+model ParsedToNaukriMapping {
+  email             String
+  phone             String
+  parsedCandidateId String?
+  naukriCandidateId String?
+  candidateName     String?
+  matchMethod       String   @default("EMAIL_OR_PHONE")
+  matchedAt         DateTime @default(now())
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@id([email, phone])
+  @@map("parsed_to_naukri_candidate_mapping")
+}
+
+

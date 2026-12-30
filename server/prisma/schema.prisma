@@ -1,0 +1,1248 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ═══════════════════════════════════════
+// COMPANY & SPOC MANAGEMENT
+// ═══════════════════════════════════════
+
+model Company {
+  id                      String   @id @default(uuid())
+  name                    String
+  industry                String?
+  website                 String?
+  logoUrl                 String?
+  address                 String?
+  portalAccessCode        String?  @unique
+  status                  String   @default("active") // active, inactive
+  nextGroupCounter        Int      @default(1)
+  rejectionCooldownMonths Int      @default(6) // Cooling-off / prohibition period after rejection (in months)
+  createdAt               DateTime @default(now())
+  updatedAt               DateTime @updatedAt
+
+  spocs        Staff[]
+  companySpocs CompanySpoc[]
+  groups       CompanyGroup[]
+  jobs         Job[]
+  documents    CompanyDocument[]
+  workOrders   WorkOrder[]
+}
+
+// ═══════════════════════════════════════
+// SCREENING: rubrics, screening runs, candidate scores with their evidence, the decision log, review assignments and AI usage
+// ═══════════════════════════════════════
+
+enum RubricStatus {
+  draft
+  frozen
+  superseded
+}
+
+enum ScreeningRunStatus {
+  queued
+  running
+  paused
+  completed
+  failed
+  cancelled
+}
+
+model RubricVersion {
+  id      String       @id @default(uuid())
+  jobId   String
+  job     Job          @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  version Int
+  jdHash  String
+  // sha256 of everything the compile was built from (JD, gap answers, recruiter
+  // priorities, experience facts). A compile request with the same inputs reuses
+  // this row instead of calling the model again. Null for rows written before it,
+  // and for synthesized versions.
+  compileInputHash String?
+  status  RubricStatus @default(draft)
+
+  jdAnalysisJson         Json?
+  rubricDsl              Json?
+  finalEvaluationPrompt  String? @db.Text
+
+  consensusJson  Json?
+  compilesUsed   Int?
+  agreementScore Int?
+
+  warnings      Json?
+  proxyWarnings Json?
+  frozenAt      DateTime?
+  frozenById    String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  rules           RubricRule[]
+  candidateScores CandidateScore[]
+  screeningRuns   ScreeningRun[]
+
+  @@unique([jobId, version])
+  @@index([jobId])
+  @@index([status])
+}
+
+model RubricRule {
+  id              String        @id @default(uuid())
+  rubricVersionId String
+  rubricVersion   RubricVersion @relation(fields: [rubricVersionId], references: [id], onDelete: Cascade)
+
+  ruleId      String
+  type        String
+  description String  @db.Text
+  fieldTarget String?
+  weight      Int?
+  hardFilter  Boolean @default(false)
+  status      String  @default("active")
+  // Red-flag rules only: points a verified flag costs (0..MAX_RED_FLAG_PENALTY,
+  // rubricCompiler.js). Editable on the review screen like weight; copied into
+  // rubricDsl by rubricOverlay so the scorer sees what the recruiter set.
+  scorePenalty Int?
+  source      String?
+  provenance  Json?
+
+  @@unique([rubricVersionId, ruleId])
+  @@index([rubricVersionId])
+}
+
+model ScreeningRun {
+  id              String             @id @default(uuid())
+  jobId           String
+  job             Job                @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  rubricVersionId String?
+  rubricVersion   RubricVersion?     @relation(fields: [rubricVersionId], references: [id])
+
+  status          ScreeningRunStatus @default(queued)
+  total           Int                @default(0)
+  completed       Int                @default(0)
+  failed          Int                @default(0)
+  cancelRequested Boolean            @default(false)
+  pauseRequested  Boolean            @default(false)
+
+  errors      Json?
+  startedById String?
+  startedAt   DateTime?
+  finishedAt  DateTime?
+  createdAt   DateTime  @default(now())
+
+  scores CandidateScore[]
+
+  @@index([jobId])
+  @@index([status])
+}
+
+model CandidateScore {
+  id              String        @id @default(uuid())
+  applicationId   String
+  application     Application   @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  rubricVersionId String
+  rubricVersion   RubricVersion @relation(fields: [rubricVersionId], references: [id])
+  screeningRunId  String?
+  screeningRun    ScreeningRun? @relation(fields: [screeningRunId], references: [id])
+
+  classification   String
+  overallScore     Int?
+  p0Score          Int?
+  baselinePass     Boolean @default(false)
+  confidence       String?
+  needsHumanReview Boolean @default(false)
+
+  reasoning   String? @db.Text
+  summaryJson Json?
+
+  resumeQualityJson Json?
+  integrityJson     Json?
+  lensDegraded      Boolean @default(false)
+  // The recruiter-voice reading (ownership_arc, domain_proximity, craft_signals,
+  // experience_profile, trajectory, hm_flag, red_flag_notes — see
+  // prompts/resumeLens.js) that feeds CANDIDATE_SCORE. Stored because it is the most
+  // readable output of the pipeline and recruiters see it on the candidate page.
+  // See screeningPipeline.js's candidateScore() return.
+  lensJson          Json?
+  modelInfo         Json?
+
+  evidenceCoverage  Float?
+  verifiedQuoteRate Float?
+  coverageLimited   Boolean @default(false)
+  scoreMetricsJson  Json?
+  modelReportedJson Json?
+
+  capReason String?
+
+  mustHaveCredit          Float?
+  mustHaveWeight          Float?
+  mustHaveEvaluatedWeight Float?
+
+  gateJson Json?
+
+  edgeCaseFlags Json?
+
+  secondOpinionJson Json?
+
+  promptHash   String?
+  promptTokens Int?
+  // sha256 of the resumeText this score was computed from. A re-score with the
+  // same hash against the same frozen rubric returns this row instead of calling
+  // a model (services/screening/scoreReuse.js). Null on rows written before it.
+  resumeHash   String?
+
+  reviewedById String?
+  reviewedAt   DateTime?
+  reviewNote   String?  @db.Text
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  evidence EvidenceItem[]
+
+  @@index([applicationId])
+  @@index([rubricVersionId])
+  @@index([classification])
+  @@index([needsHumanReview])
+  @@index([evidenceCoverage])
+}
+
+model EvidenceItem {
+  id               String         @id @default(uuid())
+  candidateScoreId String
+  candidateScore   CandidateScore @relation(fields: [candidateScoreId], references: [id], onDelete: Cascade)
+
+  ruleId  String?
+  verdict String
+
+  evidenceQuote String? @db.Text
+
+  quoteVerified Boolean?
+
+  sourceField String?
+  reasonCode  String?
+  confidence  String?
+
+  verificationLevel String?
+  evaluator         String?
+
+  reviewReasons Json?
+
+  @@index([candidateScoreId])
+  @@index([ruleId])
+}
+
+model ScreeningDecisionLog {
+  id            String   @id @default(uuid())
+  applicationId String?
+  jobId         String?
+  actorId       String?
+  action        String
+  detailJson    Json?
+  createdAt     DateTime @default(now())
+
+  @@index([applicationId])
+  @@index([createdAt])
+}
+
+model ReviewAssignment {
+  id            String      @id @default(uuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  reviewerId    String
+  reviewer      Staff       @relation("ScreeningReviewAssignments", fields: [reviewerId], references: [id])
+  assignedById  String?
+
+  stage          String
+  feedback       String?   @db.Text
+  recommendation String?
+  submittedAt    DateTime?
+  createdAt      DateTime  @default(now())
+
+  @@unique([applicationId, reviewerId, stage])
+  @@index([reviewerId, submittedAt])
+  @@index([applicationId])
+}
+
+model AiUsageLog {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+
+  feature  String
+  provider String
+  model    String
+
+  durationMs Int @default(0)
+
+  promptTokens     Int @default(0)
+  cachedTokens     Int @default(0)
+  freshInputTokens Int @default(0)
+  completionTokens Int @default(0)
+  reasoningTokens  Int @default(0)
+  totalTokens      Int @default(0)
+
+  estimatedCostUsd Float   @default(0)
+  estimatedCostInr Float   @default(0)
+  usdInrRate       Float   @default(0)
+  cacheSavingsUsd  Float   @default(0)
+  // What a person reads is in rupees. Nullable so the backfill (scripts/backfillInr.js) can tell a
+  // row nobody converted yet (null) from one that saved nothing (0).
+  cacheSavingsInr  Float?
+  unpriced         Boolean @default(false)
+
+  jobId           String?
+  applicationId   String?
+  rubricVersionId String?
+  actorId         String?
+  stage           String?
+  // Groups the calls of one rubric compile or synthesis. rubricVersionId is
+  // back-filled from it once the version row exists; a failed compile keeps
+  // only this.
+  correlationId   String?
+
+  outcome String @default("ok")
+  attempt Int    @default(1)
+
+  @@index([createdAt])
+  @@index([feature])
+  @@index([provider, model])
+  @@index([jobId])
+  @@index([applicationId])
+  @@index([outcome])
+  @@index([correlationId])
+}
+
+model CompanyGroup {
+  id        String   @id @default(uuid())
+  companyId String
+  company   Company  @relation(fields: [companyId], references: [id])
+  groupName String   @unique
+  groupId   String   @unique // e.g. grp_acme_00001
+  counter   Int
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  spocs CompanySpoc[]
+  jobs  Job[]
+}
+
+model CompanySpoc {
+  id                 String        @id @default(uuid())
+  companyId          String
+  company            Company       @relation(fields: [companyId], references: [id])
+  groupId            String?
+  group              CompanyGroup? @relation(fields: [groupId], references: [id])
+  name               String
+  email              String
+  role               String        @default("spoc")
+  roles              String        @default("[\"spoc\"]") // JSON array for multi-role support
+  phone              String?
+  alternatePhone     String?
+  designation        String?
+  password           String?
+  mustChangePassword Boolean       @default(true)
+  isDeactivated      Boolean       @default(false)
+  deactivatedAt      DateTime?
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+
+  jobs Job[]
+}
+
+model ArchivedCompanySpoc {
+  id                 String    @id @default(uuid())
+  originalId         String
+  companyId          String
+  groupId            String?
+  name               String
+  email              String
+  role               String    @default("spoc")
+  roles              String    @default("[\"spoc\"]")
+  phone              String?
+  alternatePhone     String?
+  designation        String?
+  password           String?
+  mustChangePassword Boolean   @default(true)
+  deactivatedAt      DateTime?
+  archivedAt         DateTime  @default(now())
+  createdAt          DateTime
+  updatedAt          DateTime
+}
+
+model CompanyDocument {
+  id           String    @id @default(uuid())
+  companyId    String
+  company      Company   @relation(fields: [companyId], references: [id])
+  type         String // msa, compliance, insurance
+  name         String
+  url          String
+  version      Int       @default(1)
+  status       String    @default("active") // active, expired, superseded
+  expiryDate   DateTime?
+  uploadedById String
+  uploadedAt   DateTime  @default(now())
+}
+
+// ═══════════════════════════════════════
+// STAFF MEMBERS
+// ═══════════════════════════════════════
+
+model Staff {
+  id                 String    @id @default(uuid())
+  email              String    @unique
+  password           String
+  name               String?
+  role               String    @default("recruiter") // "super_admin", "hr_admin", "bdm", "recruitment_manager", "hiring_manager", "recruiter", "employee", "spoc"
+  mustChangePassword Boolean   @default(false)
+  vendorId           String?
+  vendorIds          String    @default("[]") // JSON array — supports multi-vendor for BDM
+  companyName        String?
+  companyId          String?
+  company            Company?  @relation(fields: [companyId], references: [id])
+  companyIds         String    @default("[]") // JSON array — supports multi-company allocation
+  recruiterRole      String?
+  phone              String?
+  location           String?
+  isDeactivated      Boolean   @default(false)
+  deactivatedAt      DateTime?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+
+  assignedInterviews InterviewAssignment[]
+  jobsCreated        Job[]
+  notes              Note[]
+  clientSubmissions  ClientSubmission[]    @relation("SubmittedClientSubmissions")
+  managedSubmissions ClientSubmission[]    @relation("ManagedClientSubmissions")
+  screeningReviews   ReviewAssignment[]    @relation("ScreeningReviewAssignments")
+  screeningActivity  ActivityLog[]
+  bulkUploadBatches  BulkUploadBatch[]
+}
+
+model ArchivedStaff {
+  id            String    @id @default(uuid())
+  originalId    String
+  email         String
+  name          String?
+  role          String    @default("recruiter")
+  companyId     String?
+  companyName   String?
+  companyIds    String    @default("[]")
+  phone         String?
+  location      String?
+  deactivatedAt DateTime?
+  archivedAt    DateTime  @default(now())
+  createdAt     DateTime
+  updatedAt     DateTime
+}
+
+// ═══════════════════════════════════════
+// CITY MASTER
+// ═══════════════════════════════════════
+
+model City {
+  id        String   @id @default(uuid())
+  name      String   @unique
+  state     String?
+  country   String?  @default("India")
+  aliases   String   @default("[]") // JSON array of name variations and aliases
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  candidates Candidate[]
+}
+
+// ═══════════════════════════════════════
+// COMPANY MASTER (EMPLOYER DIRECTORY)
+// ═══════════════════════════════════════
+
+model CompanyMaster {
+  id        String   @id @default(uuid())
+  name      String   @unique
+  aliases   String   @default("[]") // JSON array of name variations and aliases
+  industry  String?
+  website   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  candidates Candidate[]
+}
+
+// ═══════════════════════════════════════
+// CANDIDATES (APPLICANTS)
+// ═══════════════════════════════════════
+
+model Candidate {
+  id              String         @id @default(uuid())
+  email           String         @unique
+  password        String
+  name            String?
+  phone           String?
+  pan             String?
+  location        String?
+  cityId          String?
+  city            City?          @relation(fields: [cityId], references: [id])
+  employer        String?
+  companyMasterId String?
+  companyMaster   CompanyMaster? @relation(fields: [companyMasterId], references: [id])
+  linkedIn        String?
+  github          String?
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+  resumeText     String?
+  resumeFileName String?
+  resumeUrl      String?
+  resumeHash     String?
+  photoUrl       String?
+
+  skills          String?
+
+  interviews    Interview[]
+  applications  Application[]
+  aiCredentials CandidateAICredential[]
+  experiences   CandidateExperience[]
+  educations    CandidateEducation[]
+  projects      CandidateProject[]
+}
+
+model CandidateExperience {
+  id          String    @id @default(uuid())
+  candidateId String
+  candidate   Candidate @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+  company     String
+  role        String
+  duration    String?
+  location    String?
+  description String?
+  isCurrent   Boolean   @default(false)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([candidateId])
+}
+
+model CandidateEducation {
+  id           String    @id @default(uuid())
+  candidateId  String
+  candidate    Candidate @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+  institution  String
+  degree       String
+  fieldOfStudy String?
+  year         String?
+  grade        String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([candidateId])
+}
+
+model CandidateProject {
+  id           String    @id @default(uuid())
+  candidateId  String
+  candidate    Candidate @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+  name         String
+  technologies String    @default("[]")
+  description  String?
+  link         String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([candidateId])
+}
+
+// ═══════════════════════════════════════
+// INTERVIEW
+// ═══════════════════════════════════════
+
+model Interview {
+  id                  String     @id @default(uuid())
+  candidateId         String?
+  candidate           Candidate? @relation(fields: [candidateId], references: [id])
+  jobRole             String
+  resumeText          String
+  techStack           String?
+  experienceYears     Int?
+  sampleQuestions     String?
+  chatTranscript      String     @default("[]")
+  videoPath           String?
+  videoTopic          String?
+  videoTranscript     String?
+  videoRounds         String     @default("[]")
+  mcqResults          String     @default("[]")
+  cheatWarnings       Int        @default(0)
+  aiReport            String?
+  questionCount       Int        @default(10)
+  videoQuestionCount  Int        @default(5)
+  proctoringSnapshots Json?
+  createdAt           DateTime   @default(now())
+
+  assignment InterviewAssignment?
+}
+
+model InterviewAssignment {
+  id                 String     @id @default(uuid())
+  recruiterId        String
+  recruiter          Staff      @relation(fields: [recruiterId], references: [id])
+  candidateEmail     String
+  jobRole            String
+  techStack          String?
+  experienceYears    Int?
+  sampleQuestions    String?
+  status             String     @default("PENDING") // PENDING, COMPLETED, EXPIRED
+  interviewId        String?    @unique
+  interview          Interview? @relation(fields: [interviewId], references: [id])
+  createdAt          DateTime   @default(now())
+  scheduledAt        DateTime?
+  durationMinutes    Int?
+  questionCount      Int        @default(10)
+  videoQuestionCount Int        @default(5)
+  mcqQuestions       String     @default("[]")
+  accessKey          String     @unique
+  settings           String     @default("{}")
+  applicationId      String?    @unique
+}
+
+// ═══════════════════════════════════════
+// JOB
+// ═══════════════════════════════════════
+
+model Job {
+  id                     String        @id @default(uuid())
+  title                  String
+  department             String?
+  location               String?
+  jobType                String        @default("full_time") // full_time, part_time, contract, internship, freelance
+  workMode               String        @default("onsite") // onsite, remote, hybrid
+  status                 String        @default("draft") // draft, published, closed
+  pipelineConfig         String        @default("{\"stages\":[\"ats_review\",\"shortlist\",\"chat_round\",\"chat_review\",\"video_round\",\"video_review\",\"real_interview\",\"management_round\",\"document_check\",\"closing\"]}")
+  description            String
+  jdFileUrl              String?
+  requiredSkills         String        @default("[]")
+  preferredSkills        String        @default("[]")
+  minExperience          Int?
+  maxExperience          Int?
+  salaryMin              Int?
+  salaryMax              Int?
+  joiningDate            String?
+  industryType           String?
+  numberOfOpenings       Int?
+  educationQualification String?
+  parsedJD               String?
+  screeningQuestions     String        @default("[]")
+  interviewQuestions     String        @default("[]")
+  questionTaskAssigneeId String?
+  mcqQuestions           String        @default("[]")
+  interviewSettings      String        @default("{}")
+  createdById            String?
+  createdBy              Staff?        @relation(fields: [createdById], references: [id])
+  companyId              String?
+  company                Company?      @relation(fields: [companyId], references: [id])
+  groupId                String?
+  group                  CompanyGroup? @relation(fields: [groupId], references: [id])
+  vendorId               String?
+  vendor                 Vendor?       @relation(fields: [vendorId], references: [id])
+  spocId                 String?
+  spoc                   CompanySpoc?  @relation(fields: [spocId], references: [id])
+  createdAt              DateTime      @default(now())
+  updatedAt              DateTime      @updatedAt
+  // When the job was published. `status` says only that it is published; the public board and
+  // jobService.setStatus() need the time. See db/repositories/jobFieldAdapter.js.
+  publishedAt            DateTime?
+  // "legacy" | "advanced". A record of how the job was created: nothing branches on it, and every
+  // application is scored by the rubric-based pipeline (services/screeningBridge.js).
+  screeningEngine        String        @default("advanced")
+
+  applications      Application[]
+  rubricVersions    RubricVersion[]
+  screeningRuns     ScreeningRun[]
+  bulkUploadBatches BulkUploadBatch[]
+}
+
+model JobOption {
+  id              String   @id @default(uuid())
+  type            String
+  label           String
+  normalizedLabel String
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@unique([type, normalizedLabel])
+}
+
+// ═══════════════════════════════════════
+// APPLICATION & ATS
+// ═══════════════════════════════════════
+
+model Application {
+  id                  String    @id @default(uuid())
+  jobId               String
+  job                 Job       @relation(fields: [jobId], references: [id])
+  candidateId         String
+  candidate           Candidate @relation(fields: [candidateId], references: [id])
+  status              String    @default("applied")
+  pipelineStage       String    @default("applied")
+  reviewerAssignments String    @default("[]")
+  meetingLink         String?
+  documentUrls        String    @default("[]")
+
+  totalExperience    Float?
+  relevantExperience Float?
+  currentCompany     String?
+  currentCTC         String?
+  expectedCTC        String?
+  noticePeriod       String?
+  workAuthorization  String?
+  currentLocation    String?
+  preferredLocation  String?
+  pan                String?
+  bbId               String?
+  pocName            String?
+  skill              String?
+  isVolumeImport     Boolean @default(false)
+  importBatchId      String?
+  experienceDetails  String  @default("[]")
+  educationDetails   String  @default("[]")
+  projectDetails     String  @default("[]")
+
+  resumeUrl      String?
+  resumeFileName String?
+  resumeText     String?
+  resumeHash     String?
+  photoUrl       String?
+
+  // ── Screening subsystem ─────────────────────────────────────────────────────
+  // Structured resume data from the ingestion pipeline, which the flat `parsedResume` string has
+  // no room for. See db/repositories/applicationRepository.js's adapter.
+  parsedResumeJson     Json?
+  // Set at submission when another application on the SAME job, under a
+  // different candidate account, shares this one's resume hash, phone or email
+  // (services/ingestion/dedup.js). Advisory: the application is still created;
+  // the applicants list shows it as a possible duplicate of that one.
+  duplicateOfId        String?
+  // Recruiter-SUPPLIED cohort for adverse-impact monitoring (four-fifths rule,
+  // services/compliance/adverseImpact.js). Free text the recruiter chose — e.g.
+  // a sourcing channel or a self-reported group — never inferred from the
+  // resume. Null means excluded from the analysis.
+  cohort               String?
+  recruiterEnteredJson Json?
+  candidateEnteredJson Json?
+  ingestionRefusalJson Json?
+  // Hidden-text findings from scanHiddenText, computed once at upload time while the file's
+  // styledRuns still exist (they are never stored, see extract.js). Recorded rather than acted on:
+  // most findings are ordinary template artefacts, so refusing a file for them would turn away
+  // honest applicants. screeningRunner.scoreApplication adds them to scanIntegrity's findings,
+  // which is what sends an application to human review (see integrityGate.js).
+  ingestionIntegrityJson Json?
+
+  questionnaireAnswers String  @default("[]")
+  submissionSource     String  @default("candidate_self") // candidate_self, staff_submission
+  // How a staff submission's screening answers get collected: not_required (job
+  // has no questions), manual, ai_call, or deferred ("score now, collect answers
+  // later" — bulk uploads and the single-upload option). Null on rows created
+  // before this column existed; those keep waiting for answers.
+  screeningMode        String?
+  submittedById        String?
+  submittedByName      String?
+  submittedByRole      String?
+
+  atsScore      Float?
+  atsBreakdown  String?
+  matchedSkills String  @default("[]")
+  missingSkills String  @default("[]")
+  aiSummary     String?
+  parsedResume  String?
+  // Why the last scoring job for this row failed, in recruiter language
+  // (utils/recruiterMessage.js). Set by services/jobs/index.js onSettled,
+  // cleared by processATSScore on success.
+  atsFailureReason String?
+
+  // Follow-up & Post-Joining
+  followUpNotes    String    @default("[]")
+  nextFollowUpDate DateTime?
+
+  // Offer & Financial
+  billRate             String?
+  billRateStatus       String? // pending, accepted, negotiating, rejected
+  purchaseOrderNo      String?
+  dateOfJoining        DateTime?
+  offerStatus          String? // not_sent, sent, accepted, declined
+  selectionEmailSentAt DateTime?
+
+  interviewAssignmentId String?
+  interviewResults      String?
+
+  // Company Multi-Round Interview & Selection
+  companyRounds          String  @default("[]")
+  companySelectionStatus String? @default("pending")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  vendorId  String?
+  vendor    Vendor?  @relation(fields: [vendorId], references: [id])
+
+  notes            Note[]
+  activities       ActivityLog[]
+  workOrder        WorkOrder?
+  clientFeedback   ClientFeedback?
+  clientSubmission ClientSubmission?
+  voiceScreenings  VoiceScreeningSession[]
+  chatReads        ApplicationChatRead[]
+  scores           CandidateScore[]
+  reviewAssignments ReviewAssignment[]
+}
+
+model VoiceScreeningSession {
+  id               String      @id @default(uuid())
+  applicationId    String
+  application      Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  approvedById     String?
+  approvedByName   String?
+  approvedByRole   String?
+  phone            String
+  status           String      @default("APPROVED") // APPROVED, QUEUED, INITIATED, RINGING, IN_PROGRESS, DECLINED, NOT_AVAILABLE, COMPLETED, NO_ANSWER, BUSY, FAILED, CANCELED
+  twilioCallSid    String?     @unique
+  twilioSessionSid String?
+  questions        String      @default("[]")
+  answers          String      @default("[]")
+  transcript       String      @default("[]")
+  processedData    String?
+  summary          String?
+  score            Float?
+  failureReason    String?
+  startedAt        DateTime?
+  completedAt      DateTime?
+  createdAt        DateTime    @default(now())
+  updatedAt        DateTime    @updatedAt
+
+  @@index([applicationId, createdAt])
+  @@index([status])
+}
+
+model Note {
+  id            String      @id @default(uuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id])
+  authorId      String?
+  author        Staff?      @relation(fields: [authorId], references: [id])
+  authorName    String?
+  authorRole    String?
+  authorType    String?     @default("staff")
+  companyName   String?
+  content       String
+  createdAt     DateTime    @default(now())
+}
+
+model ApplicationChatRead {
+  id            String      @id @default(uuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  userId        String
+  lastReadAt    DateTime    @default(now())
+
+  @@unique([applicationId, userId])
+  @@index([userId])
+}
+
+model ActivityLog {
+  id            String      @id @default(uuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id])
+  // Who did it. Nullable: rows without a known actor are valid.
+  // See db/repositories/applicationRepository.js's adapter.
+  actorId       String?
+  actor         Staff?      @relation(fields: [actorId], references: [id])
+  action        String
+  details       String?
+  createdAt     DateTime    @default(now())
+}
+
+model Notification {
+  id        String   @id @default(uuid())
+  userId    String
+  type      String // email, in_app
+  subject   String
+  body      String
+  status    String   @default("pending") // pending, sent, failed, read
+  metadata  String?
+  createdAt DateTime @default(now())
+
+  @@index([userId, status])
+}
+
+// ═══════════════════════════════════════
+// MOCK INTERVIEW (candidate self-practice)
+// ═══════════════════════════════════════
+
+model MockInterview {
+  id          String @id @default(uuid())
+  candidateId String
+
+  jobId        String?
+  customJdText String?
+  jobTitle     String
+  techStack    String  @default("[]")
+
+  rounds     String @default("[]") // ["mcq","chat","video"]
+  mcqCount   Int    @default(10)
+  chatCount  Int    @default(5)
+  videoCount Int    @default(3)
+
+  mcqQuestions  String @default("[]")
+  chatQuestions String @default("[]")
+
+  amount        Int     @default(50)
+  paymentStatus String  @default("pending") // pending, paid, free_trial
+  paymentRef    String?
+
+  interviewId String?
+
+  status      String  @default("pending_payment") // pending_payment, active, completed
+  isFreeTrial Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// ═══════════════════════════════════════
+// CANDIDATE AI CREDENTIALS & CONSENT
+// ═══════════════════════════════════════
+
+model CandidateAICredential {
+  id              String    @id @default(uuid())
+  candidateId     String
+  candidate       Candidate @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+  provider        String    // GOOGLE_GEMINI, OPENAI, GROQ, ANTHROPIC
+  encryptedApiKey String
+  consent         Boolean   @default(true)
+  consentTime     DateTime  @default(now())
+  termsVersion    String    @default("v1.0")
+  privacyVersion  String    @default("v1.0")
+  isActive        Boolean   @default(true)
+  ipAddress       String?
+  userAgent       String?
+  lastValidatedAt DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@index([candidateId, isActive])
+}
+
+// ═══════════════════════════════════════
+// LEGAL & COMPLIANCE CONFIGURATION
+// ═══════════════════════════════════════
+
+model LegalSetting {
+  id             String   @id @default(uuid())
+  key            String   @unique @default("LEGAL_VERSIONS")
+  termsVersion   String   @default("v1.0")
+  privacyVersion String   @default("v1.0")
+  termsContent   String?
+  privacyContent String?
+  updatedByEmail String?
+  updatedAt      DateTime @updatedAt
+  createdAt      DateTime @default(now())
+}
+
+// ═══════════════════════════════════════
+// AI USAGE TRACKING
+// ═══════════════════════════════════════
+
+model AILog {
+  id               String   @id @default(uuid())
+  feature          String // interview_chat | mcq_gen | video_analysis | jd_parse | report_gen | video_question | topics_gen | transcription
+  model            String
+  provider         String? // null on older rows, which carry it inside the metadata JSON
+  promptTokens     Int      @default(0)
+  completionTokens Int      @default(0)
+  totalTokens      Int      @default(0)
+  cachedTokens     Int      @default(0) // prompt tokens served from the provider's cache — DeepSeek bills these ~50x cheaper
+  estimatedCostUsd Float    @default(0)
+  estimatedCostInr Float    @default(0)
+  durationMs       Int?
+  metadata         String? // JSON: jobId, interviewId, candidateId, etc.
+  createdAt        DateTime @default(now())
+}
+
+model AIConfig {
+  id        String   @id @default(uuid())
+  key       String   @unique // e.g. "primary_model"
+  value     String
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+}
+
+// ═══════════════════════════════════════
+// VENDOR (staffing vendor)
+// ═══════════════════════════════════════
+
+model Vendor {
+  id          String        @id @default(uuid())
+  name        String
+  contactName String?
+  email       String        @unique
+  phone       String?
+  website     String?
+  notes       String?
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  Job         Job[]
+  Application Application[]
+}
+
+// ═══════════════════════════════════════
+// VIDEO ROOM
+// ═══════════════════════════════════════
+
+model VideoRoom {
+  id            String    @id @default(uuid())
+  roomCode      String    @unique
+  title         String?
+  createdById   String
+  applicationId String?
+  candidateName String?
+  guestToken    String    @unique
+  status        String    @default("waiting") // waiting, active, ended
+  scheduledAt   DateTime?
+  endedAt       DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+// ═══════════════════════════════════════
+// POST-SELECTION
+// ═══════════════════════════════════════
+
+model WorkOrder {
+  id            String      @id @default(uuid())
+  applicationId String      @unique
+  application   Application @relation(fields: [applicationId], references: [id])
+  companyId     String
+  company       Company     @relation(fields: [companyId], references: [id])
+  jobId         String
+  candidateId   String
+  rateCard      String      @default("{}") // JSON: {role, currency, rate, type, startDate, endDate}
+  agreementUrl  String?
+  status        String      @default("draft") // draft, sent, signed, active
+  notes         String?
+  createdById   String
+  signedAt      DateTime?
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+}
+
+model ClientFeedback {
+  id                 String      @id @default(uuid())
+  applicationId      String      @unique
+  application        Application @relation(fields: [applicationId], references: [id])
+  conductedBy        String?
+  scheduledAt        DateTime?
+  conductedAt        DateTime?
+  techRatings        String      @default("{}") // JSON: {technology: 1-10}
+  attitudeScore      Int?
+  communicationScore Int?
+  overallRating      Int?
+  decision           String? // selected, rejected
+  rejectionReason    String?
+  additionalNotes    String?
+  createdAt          DateTime    @default(now())
+  updatedAt          DateTime    @updatedAt
+}
+
+// ═══════════════════════════════════════
+// CLIENT SUBMISSION TRACKER
+// ═══════════════════════════════════════
+
+model ClientSubmission {
+  id               String      @id @default(uuid())
+  applicationId    String      @unique
+  application      Application @relation(fields: [applicationId], references: [id])
+  dateSentToClient DateTime    @default(now())
+
+  // Interview tracking — multiple rounds stored as JSON array
+  // Each round: { id, label, date, status, notes }
+  interviewRounds String    @default("[]")
+  // Derived from latest round for easy filtering
+  interviewStatus String? // pending_schedule, scheduled, attended, selected, rejected, on_hold, dropped
+  interviewDate   DateTime?
+
+  // Final outcome
+  finalStatus String? // pending, selected, rejected, on_hold, dropped, joined
+  joiningDate DateTime?
+  offeredCTC  String?
+  dailyRate   String?
+
+  // Tracking
+  remarks      String?
+  followUpDate DateTime?
+
+  // Who submitted to client
+  submittedById String?
+  submittedBy   Staff?  @relation("SubmittedClientSubmissions", fields: [submittedById], references: [id])
+
+  // Who manages this candidate in the tracker (recruiter / manager accountable)
+  managedById String?
+  managedBy   Staff?  @relation("ManagedClientSubmissions", fields: [managedById], references: [id])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// ═══════════════════════════════════════
+// RAG VECTOR STORE
+// ═══════════════════════════════════════
+
+model VectorChunk {
+  id          String   @id @default(uuid())
+  interviewId String
+  text        String
+  embedding   String // JSON.stringify(float[])
+  chunkIndex  Int
+  createdAt   DateTime @default(now())
+
+  @@index([interviewId])
+}
+
+// ═══════════════════════════════════════
+// ROLES & MODULE PERMISSIONS (RBAC)
+// ═══════════════════════════════════════
+
+model Role {
+  id          String           @id @default(uuid())
+  key         String           @unique
+  name        String
+  description String?
+  isSystem    Boolean          @default(false)
+  createdAt   DateTime         @default(now())
+  updatedAt   DateTime         @updatedAt
+  permissions RolePermission[]
+}
+
+model RolePermission {
+  id          String   @id @default(uuid())
+  roleId      String
+  role        Role     @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  moduleKey   String
+  accessLevel String   @default("none") // "none", "view", "edit"
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([roleId, moduleKey])
+}
+
+// One row per erasure of a candidate's data — the record that a deletion
+// happened, who asked, and what was cleared. Deliberately NOT encrypted and
+// carries no candidate content: it must remain readable after the content it
+// describes is gone. See services/compliance/retention.js.
+model ErasureLog {
+  id            String   @id @default(uuid())
+  candidateId   String
+  reason        String   // retention_expired | candidate_request | admin
+  mode          String   // content | identity
+  requestedBy   String?  // actor id, "self", or "retention_sweep"
+  fieldsCleared Json
+  filesDeleted  Json
+  createdAt     DateTime @default(now())
+
+  @@index([candidateId])
+  @@index([createdAt])
+}
+
+// ═══════════════════════════════════════
+// BULK RESUME UPLOAD
+// ═══════════════════════════════════════
+
+// A staff member's one-shot upload of N resumes against a single job.
+//
+// Persisted rather than held in memory because a 50-resume batch takes minutes
+// of live model time: HR refreshes the page, and a redeploy mid-batch must not
+// lose which resumes already became applications. There is no durable queue in
+// this project by design, so the batch row IS the progress record.
+model BulkUploadBatch {
+  id           String            @id @default(uuid())
+  jobId        String
+  job          Job               @relation(fields: [jobId], references: [id])
+  uploadedById String
+  uploadedBy   Staff             @relation(fields: [uploadedById], references: [id])
+  // reviewing -> committing -> done
+  status       String            @default("reviewing")
+  totalCount   Int               @default(0)
+  // deferred (score now, answers later) or ai_call; copied onto every
+  // application this batch commits.
+  screeningMode String           @default("deferred")
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+  items        BulkUploadItem[]
+
+  @@index([jobId])
+  @@index([uploadedById])
+}
+
+// One resume inside a batch. `status` is the whole point: a batch reports
+// per-file outcomes because a duplicate application and an unparseable PDF are
+// ordinary results at this scale, not batch-level errors.
+model BulkUploadItem {
+  id             String          @id @default(uuid())
+  batchId        String
+  batch          BulkUploadBatch @relation(fields: [batchId], references: [id], onDelete: Cascade)
+  fileName       String
+  candidateName  String?
+  candidateEmail String?
+  phone          String?
+  // Extracted once at parse time and kept, because the commit arrives as a
+  // SEPARATE request: the multer buffers are long gone by then, and asking the
+  // browser to re-upload fifty files to confirm a table is absurd.
+  resumeText     String?
+  // sha256 of the uploaded file, taken at parse time for the same reason: the
+  // advisory duplicate check at commit (Application.duplicateOfId) compares it with
+  // every other applicant's resumeHash, and the bytes are gone by then.
+  resumeHash     String?
+  // The stored file (storage.put at parse time), so a committed application
+  // has a viewable resume and a report, not only extracted text.
+  resumeUrl      String?
+  // parsed -> committing -> scoring -> scored
+  // or skipped_duplicate, or failed, or waiting_for_screening (ai_call batches)
+  status         String          @default("parsed")
+  applicationId  String?
+  atsScore       Int?
+  failureReason  String?
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+  // Same hidden-text findings as Application.ingestionIntegrityJson, computed at
+  // parse time (the buffer is gone by commit — see resumeText's own comment
+  // above) and copied onto the Application row createApplicationFromResume
+  // creates at commit time.
+  ingestionIntegrityJson Json?
+
+  @@index([batchId])
+}
+
+// ═══════════════════════════════════════
+// DURABLE BACKGROUND SCORING
+// ═══════════════════════════════════════
+
+// One durable table for every piece of background model work: a single-candidate
+// score, a bulk-upload row, a freeze-triggered re-score, or a rubric compile.
+// The queue survives a restart in the middle of a job and limits how many jobs run at once.
+// Claims are leased (`leaseUntil`): a worker that dies loses its lease and another tick picks
+// the row up again.
+model ScoringJob {
+  id            String    @id @default(uuid())
+  kind          String    @default("score")
+  applicationId String?
+  jobId         String?
+  bulkItemId    String?
+  payload       Json?
+  status        String    @default("queued")
+  attempts      Int       @default(0)
+  maxAttempts   Int       @default(3)
+  leaseUntil    DateTime?
+  lastError     String?
+  result        Json?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  @@index([status, leaseUntil])
+  @@index([applicationId])
+  @@index([bulkItemId])
+}

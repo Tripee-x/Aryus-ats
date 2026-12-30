@@ -1,0 +1,146 @@
+{
+ "results": [
+  {
+   "candidate_name": "[[NAME]]",
+   "field_matches": [
+    {
+     "rule_id": "P1",
+     "value_from_resume": "Owned the settlement reconciliation service end to end, including design, deployment, on-call rotation and roadmap, for a platform processing 40M transactions a month.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P2",
+     "value_from_resume": "Cut unmatched transactions requiring manual intervention from 4.1% to 0.7% by rewriting the matching engine to handle partial settlements and late gateway files.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P3",
+     "value_from_resume": "Designed idempotent retry semantics for gateway callbacks after duplicate credits were traced to a webhook replay.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P5",
+     "value_from_resume": "Introduced Kafka to stream invoice lifecycle events to the accounting system, replacing a nightly batch that regularly ran past the finance close.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "P5-2",
+     "value_from_resume": "Completed PCI-DSS awareness training as part of the payments team.",
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Completed PCI-DSS awareness training with the payments team; no work of their own to meet a regulation or audit is described."
+    },
+    {
+     "rule_id": "P7",
+     "value_from_resume": "Migrated the ledger datastore from MySQL to PostgreSQL with zero downtime over a six week dual-write period, then removed the old path.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R2",
+     "value_from_resume": [
+      "Built and maintained the billing service in Go, handling subscription invoicing and dunning for 12,000 business customers.",
+      "Cut unmatched transactions requiring manual intervention from 4.1% to 0.7% by rewriting the matching engine to handle partial settlements and late gateway files."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R3",
+     "value_from_resume": [
+      "Owned the settlement reconciliation service end to end, including design, deployment, on-call rotation and roadmap, for a platform processing 40M transactions a month.",
+      "Carried the pager for the payments pipeline; led incident response for three P1 outages"
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R4",
+     "value_from_resume": "Owned the settlement reconciliation service end to end, including design, deployment, on-call rotation and roadmap, for a platform processing 40M transactions a month.",
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R5",
+     "value_from_resume": [
+      "Migrated the ledger datastore from MySQL to PostgreSQL with zero downtime over a six week dual-write period, then removed the old path.",
+      "Reduced p99 invoice generation latency from 2.4s to 310ms by restructuring the query plan and adding partial indexes."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    },
+    {
+     "rule_id": "R6",
+     "value_from_resume": [
+      "Carried the pager for the payments pipeline; led incident response for three P1 outages",
+      "Designed idempotent retry semantics for gateway callbacks after duplicate credits were traced to a webhook replay."
+     ],
+     "matched_clause": "partial",
+     "match": "partial",
+     "note": "Led response to three major outages and designed the duplicate-credit fix; the resume does not say who found the root cause."
+    },
+    {
+     "rule_id": "R8",
+     "value_from_resume": [
+      "Introduced Kafka to stream invoice lifecycle events to the accounting system, replacing a nightly batch that regularly ran past the finance close.",
+      "Designed idempotent retry semantics for gateway callbacks after duplicate credits were traced to a webhook replay."
+     ],
+     "matched_clause": "pass",
+     "match": "pass",
+     "note": ""
+    }
+   ],
+   "red_flags_found": [],
+   "strengths": [
+    {
+     "rule_id": "P1",
+     "claim": "The candidate owned a settlement reconciliation service from design through on-call, on a platform handling 40 million transactions a month.",
+     "value_from_resume": "Owned the settlement reconciliation service end to end, including design, deployment, on-call rotation and roadmap, for a platform processing 40M transactions a month."
+    },
+    {
+     "rule_id": "P2",
+     "claim": "They cut unmatched transactions needing manual intervention from 4.1% to 0.7% by rewriting the matching engine.",
+     "value_from_resume": "Cut unmatched transactions requiring manual intervention from 4.1% to 0.7% by rewriting the matching engine to handle partial settlements and late gateway files."
+    },
+    {
+     "rule_id": "P3",
+     "claim": "They designed safe retries for gateway callbacks after a replay had caused duplicate credits.",
+     "value_from_resume": "Designed idempotent retry semantics for gateway callbacks after duplicate credits were traced to a webhook replay."
+    },
+    {
+     "rule_id": "P5",
+     "claim": "They replaced a nightly batch with Kafka streaming of invoice events to the accounting system.",
+     "value_from_resume": "Introduced Kafka to stream invoice lifecycle events to the accounting system, replacing a nightly batch that regularly ran past the finance close."
+    },
+    {
+     "rule_id": "P7",
+     "claim": "They moved a live ledger from MySQL to PostgreSQL with zero downtime using a six-week dual-write period.",
+     "value_from_resume": "Migrated the ledger datastore from MySQL to PostgreSQL with zero downtime over a six week dual-write period, then removed the old path."
+    },
+    {
+     "rule_id": "R3",
+     "claim": "They carried the pager for a live payments pipeline and led the response to three major outages.",
+     "value_from_resume": "Carried the pager for the payments pipeline; led incident response for three P1 outages"
+    },
+    {
+     "rule_id": "R5",
+     "claim": "They tuned database queries and indexes to bring slow invoice generation down from 2.4 seconds to 310 milliseconds.",
+     "value_from_resume": "Reduced p99 invoice generation latency from 2.4s to 310ms by restructuring the query plan and adding partial indexes."
+    }
+   ]
+  }
+ ]
+}

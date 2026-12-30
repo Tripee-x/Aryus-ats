@@ -1,0 +1,245 @@
+{
+ "scoring_calibration": {
+  "top": "Owned a reconciliation, settlement or ledger service end to end, designed it to stay correct under failure, and measurably raised match rates or cut manual intervention.",
+  "mid": "Ran production backend services in a money-movement domain but owned only part of the system, with correctness work or improvements described without clear results.",
+  "weak": "Built backend features or integrated a payments API, with no ownership of a money system, no correctness design and no improvement to its accuracy or manual effort."
+ },
+ "scoring_rubric": {
+  "baseline_checks": [
+   {
+    "rule_id": "R1",
+    "label": "At least 4 years of experience",
+    "claim": "At least 4 years of experience",
+    "partial": "",
+    "fails": "",
+    "jd_quote": "4+ years building and operating production backend services",
+    "resume_field": "total_experience_years",
+    "reject_if_missing": true,
+    "weight": 15,
+    "predicate": {
+     "type": "min_years",
+     "field": "total_experience_years",
+     "value": 4
+    }
+   },
+   {
+    "rule_id": "R2",
+    "label": "Hands-on backend engineering role",
+    "claim": "Has held a hands-on backend engineering role, writing production server-side code as their own output.",
+    "partial": "A full-stack or mixed role where backend code was their own output but only a smaller or loosely described share of the work.",
+    "fails": "The engineering title covers only frontend or mobile work; the work is data science or ML engineering rather than backend services.",
+    "jd_quote": "Senior Backend Engineer",
+    "resume_field": "work_experience",
+    "reject_if_missing": true,
+    "weight": 18,
+    "predicate": null
+   },
+   {
+    "rule_id": "R3",
+    "label": "Operated production services people depended on",
+    "claim": "At least one role shows them running a backend service in production that real users or clients depended on: live traffic, uptime responsibility, on-call or incident handling.",
+    "partial": "Built a backend service that went live, but their own part in operating it, or who depended on it, is unclear.",
+    "fails": "The work described is prototypes or proofs of concept; the work is an internal tool with no sign that anyone depended on it.",
+    "jd_quote": "systems with real users, real … load, and real consequences when they broke",
+    "resume_field": "work_experience",
+    "reject_if_missing": false,
+    "weight": 16,
+    "predicate": null
+   },
+   {
+    "rule_id": "R4",
+    "label": "Direct work in payments or money movement",
+    "claim": "A role shows direct work on systems that move or account for money (payments, banking, lending, brokerage, accounting), such as ledger, settlement, reconciliation or transaction processing.",
+    "partial": "Worked on a system in a money-movement domain, but their own work was at its edge or its link to the movement of or accounting for money is unclear.",
+    "fails": "The only payments work is integrating a provider's API, such as Stripe or Razorpay, into a product.",
+    "jd_quote": "Direct experience in a money-movement domain: payments, banking, lending,",
+    "resume_field": "work_experience",
+    "reject_if_missing": false,
+    "weight": 17,
+    "predicate": null
+   },
+   {
+    "rule_id": "R5",
+    "label": "PostgreSQL or MySQL depth in production",
+    "claim": "A role shows in-depth PostgreSQL or MySQL work on a production system: schema design, query optimisation, transaction isolation or debugging data integrity problems.",
+    "partial": "A role used PostgreSQL or MySQL as the service's datastore, with no specific design, tuning, transaction or integrity work described.",
+    "fails": "PostgreSQL or MySQL appears only in the skills list.",
+    "jd_quote": "Strong relational database skills, specifically Postgres or MySQL at",
+    "resume_field": "work_experience",
+    "reject_if_missing": false,
+    "weight": 15,
+    "predicate": {
+     "type": "corroborated",
+     "any_of": [
+      "PostgreSQL",
+      "MySQL"
+     ],
+     "in": "work_experience"
+    }
+   },
+   {
+    "rule_id": "R6",
+    "label": "Diagnosed incidents and decided the fix",
+    "claim": "A role shows them personally handling a production incident or system failure through to its root cause and the fix they decided on.",
+    "partial": "Took part in resolving production problems, but who found the cause or decided the fix is shared or not explicit.",
+    "fails": "Closed assigned tickets on a system somebody else was responsible for; the incident work described was led by another person or team.",
+    "jd_quote": "handled the incident, diagnosed the root cause, and decided the fix",
+    "resume_field": "work_experience",
+    "reject_if_missing": false,
+    "weight": 15,
+    "predicate": null
+   },
+   {
+    "rule_id": "R7",
+    "label": "Backend work in Go, Java or similar",
+    "claim": "A role shows backend work in Go, Java, Kotlin, C#, or Node.js with TypeScript.",
+    "partial": "",
+    "fails": "",
+    "jd_quote": "Comfortable in a typed or enterprise backend language: Go, Java, Kotlin,",
+    "resume_field": "work_experience",
+    "reject_if_missing": false,
+    "weight": 11,
+    "predicate": {
+     "type": "corroborated",
+     "any_of": [
+      "Go",
+      "Java",
+      "Kotlin",
+      "C#",
+      "TypeScript"
+     ],
+     "in": "work_experience"
+    }
+   },
+   {
+    "rule_id": "R8",
+    "label": "Distributed systems work",
+    "claim": "A role shows work on distributed systems: building or running software whose parts run across several services or nodes and must stay coordinated.",
+    "partial": "Worked on a service within a multi-service or multi-node system, but their own work on how the parts coordinate is not described.",
+    "fails": "Distributed systems appears only in the skills list.",
+    "jd_quote": "",
+    "resume_field": "work_experience",
+    "reject_if_missing": false,
+    "weight": 7,
+    "predicate": null
+   }
+  ],
+  "p0_weights": [
+   {
+    "rule_id": "P1",
+    "label": "Owned a reconciliation or ledger service",
+    "claim": "Owned a reconciliation, settlement or ledger service end to end, from its design through to running it in production.",
+    "partial": "Owned a component or one stage of such a service, shared its ownership, or owned another money-related service end to end.",
+    "fails": "The service was owned by another person or team and the candidate's lines describe only assisting with it.",
+    "jd_quote": "Own the reconciliation service end to end: design, deployment, monitoring,",
+    "resume_field": "work_experience",
+    "weight": 28,
+    "predicate": null
+   },
+   {
+    "rule_id": "P2",
+    "label": "Improved match rates or cut manual work",
+    "claim": "Describes a measurable improvement they made to a money system's accuracy or manual effort, such as a higher match rate, fewer manual interventions or fewer breaks.",
+    "partial": "Describes improving accuracy or cutting manual work in such a system without a stated result, or with a measured result on a narrower process.",
+    "fails": "The only improvement cited is a business figure, such as sales or sign-ups, unrelated to accuracy or manual effort.",
+    "jd_quote": "Improve match rates and cut manual intervention.",
+    "resume_field": "work_experience",
+    "weight": 25,
+    "predicate": null
+   },
+   {
+    "rule_id": "P3",
+    "label": "Designed for correctness under failure",
+    "claim": "Designed a transactional system to stay correct under failure, shown by a concrete mechanism such as idempotent retries, exactly-once handling or an audit trail.",
+    "partial": "Worked on retries, deduplication, consistency or audit logging in a transactional system, but the design or their own part in it is only briefly described.",
+    "fails": "",
+    "jd_quote": "Design for correctness under failure: idempotent retries, exactly-once",
+    "resume_field": "work_experience",
+    "weight": 26,
+    "predicate": null
+   },
+   {
+    "rule_id": "P4",
+    "label": "Event streaming in a transactional system",
+    "claim": "A role shows Kafka, Pulsar or a similar event streaming platform carrying transactional events, such as payments, orders or ledger entries.",
+    "partial": "A role used an event streaming platform, but whether the events were transactional is unclear.",
+    "fails": "The streaming work served only analytics; the platform appears only in the skills list.",
+    "jd_quote": "Event streaming experience — Kafka, Pulsar, or similar — in a transactional",
+    "resume_field": "work_experience",
+    "weight": 15,
+    "predicate": {
+     "type": "corroborated",
+     "any_of": [
+      "Kafka",
+      "Pulsar",
+      "Kinesis"
+     ],
+     "in": "work_experience"
+    }
+   },
+   {
+    "rule_id": "P5",
+    "label": "Worked under an audit or regulatory regime",
+    "claim": "A role shows work on a system subject to a regulatory or audit regime, such as PCI-DSS, RBI guidelines, SOX or an external financial audit.",
+    "partial": "Mentions compliance or audit support in a role without naming the regime or what their work on it was.",
+    "fails": "",
+    "jd_quote": "Exposure to regulatory or audit regimes: PCI-DSS, RBI guidelines, SOX, or",
+    "resume_field": "work_experience",
+    "weight": 15,
+    "predicate": null
+   },
+   {
+    "rule_id": "P6",
+    "label": "Migrated a datastore without downtime",
+    "claim": "A role shows them migrating a live datastore without downtime.",
+    "partial": "Migrated a datastore, but the downtime involved is not stated or their part in the migration was limited.",
+    "fails": "",
+    "jd_quote": "Experience migrating a datastore without downtime.",
+    "resume_field": "work_experience",
+    "weight": 15,
+    "predicate": null
+   }
+  ],
+  "red_flag_checks": [
+   {
+    "rule_id": "RF1",
+    "label": "Payments work is only API integration",
+    "check": "The payments work described consists only of integrating a provider's API, such as Stripe or Razorpay, into a product.",
+    "resume_field": "work_experience",
+    "score_penalty": 5
+   },
+   {
+    "rule_id": "RF2",
+    "label": "Listed skills no role uses",
+    "check": "The skills section lists payments, Kafka or database technologies that no role or project description uses.",
+    "resume_field": [
+     "skills",
+     "work_experience",
+     "projects"
+    ],
+    "score_penalty": 3
+   },
+   {
+    "rule_id": "RF3",
+    "label": "All roles outside backend engineering",
+    "check": "Every role described is frontend, mobile, data science or machine learning work.",
+    "resume_field": "work_experience",
+    "score_penalty": 5
+   },
+   {
+    "rule_id": "RF4",
+    "label": "Senior title, assisting-level work",
+    "check": "A role's title claims senior or lead scope while its own lines describe assisting others or closing assigned tickets.",
+    "resume_field": "work_experience",
+    "score_penalty": 5
+   }
+  ]
+ },
+ "interview_probes": [
+  "Tell me about a reconciliation break or data mismatch you traced: what did you suspect first, and what turned out to be wrong?",
+  "When you took over a fragile service, what did you stabilise first, and what did you choose to leave alone?",
+  "Where did you decide exactly-once handling was worth its cost, and where did you accept something simpler?",
+  "Describe a disagreement with finance or operations users about what your system should do. How was it settled?",
+  "How did you decide which manual interventions to automate, and which attempt did you drop?"
+ ]
+}

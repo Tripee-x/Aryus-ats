@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They built internal billing tooling and maintained the reporting pipeline at Alpha Systems for about two and a half years. The other two roles were advisory, and accountability is not stated.",
+ "domain_proximity": "Internal billing tooling is the closest they come to money movement. Nothing mentions payments, settlement, ledgers or reconciliation, and company type and scale are not stated.",
+ "craft_signals": "They built billing tooling, maintained a reporting pipeline and advised two mid-size clients on data migration. No programming language, database, production load or incident is named.",
+ "experience_profile": "They were hands-on in a backend role from January 2022 to July 2024, with part-time consulting and weekend advisory work running alongside it for most of that time.",
+ "trajectory": "The three roles overlap rather than follow one another, so no step up is visible. They added consulting and advisory work within six months of starting the backend role.",
+ "hm_flag": "Ask what the billing tooling did, who depended on it, and what happened when its numbers were wrong. The resume calls it internal and gives no stack, users or incidents."
+}

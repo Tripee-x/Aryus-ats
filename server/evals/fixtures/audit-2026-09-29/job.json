@@ -1,0 +1,27 @@
+{
+  "id": "27a76cf2-399f-473c-b6f7-bd5245f4c528",
+  "title": "Senior Software Engineer",
+  "description": "Senior Software Engineer, Parcel Platform\nAbout The Role\n\nWrenlow Parcels runs the tracking and routing software that regional couriers use every day. This role joins the backend group that keeps parcel events flowing from depot scanners to customers. You will own a set of services from the first sketch to the night they misbehave, and you will have a say in how the next ones are built.\n\nKey Responsibilities\n\nBuild the REST services that depots and couriers call, in Python (Django/FastAPI) or Node.js.\nShape backend systems that stay fast and keep working when parcel volume jumps before a holiday.\nRun the Kafka event streams that carry each scan from one service to the next within seconds.\nPick and tune the right store for each job, whether that is PostgreSQL, MongoDB, or Cassandra.\nUse Redis where a repeated lookup slows a courier down.\nPackage services with Docker and run them on Kubernetes alongside the platform team.\nKeep the CI/CD pipelines quick enough that shipping several times a day feels routine.\nLeave code that the next person can read, test, and change without asking you first.\nBring proposals to design reviews and help the group settle architecture questions.\nJoin the on-call rota, trace live incidents to their cause, and fix what let them happen.\nCoach newer engineers through reviews and pairing so that the whole group improves.\nPlan work with product, testing, and depot operations, and see it through to release.\n\nRequired Skills And Experience\n\n7-10 years of backend or software engineering work.\nPython as your main language, with production Django or FastAPI behind you; Node.js is a plus.\nREST APIs and microservices that you designed and that real users depended on.\nProduction use of Kafka or another event streaming platform.\nComfort with relational and NoSQL stores: PostgreSQL, MongoDB, and Cassandra.\nDay-to-day use of Docker and Kubernetes.\nCI/CD experience with a tool such as Jenkins, GitLab CI, or GitHub Actions.\nA clear grasp of distributed systems: what breaks at scale, and the price of consistency and fault tolerance.\nSound judgement about data structures, algorithms, and system design.\nPatience for debugging: you find the cause before you change the code.",
+  "minExperience": 7,
+  "maxExperience": 10,
+  "requiredSkills": [
+    "Python",
+    "Django",
+    "Fastapi",
+    "Rest APIs",
+    "Microservices",
+    "Kafka",
+    "Postgresql",
+    "Mongodb",
+    "Cassandra",
+    "Redis",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Distributed Systems"
+  ],
+  "preferredSkills": [
+    "Node.js"
+  ],
+  "screeningEngine": "advanced"
+}

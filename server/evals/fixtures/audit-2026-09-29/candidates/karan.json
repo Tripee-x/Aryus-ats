@@ -1,0 +1,686 @@
+{
+  "slug": "karan",
+  "sourcePdf": "05_Karan_Exampuri_Weak.pdf",
+  "resumeTextSource": "Application.resumeText as stored by the app at upload (decrypted)",
+  "candidate": {
+    "id": "d2c6a4c7-3776-4850-ac93-76bdbc666fd0",
+    "name": "Karan Exampuri"
+  },
+  "application": {
+    "id": "4740b491-0a66-40c3-bb37-2daf32f9dc1a",
+    "jobId": "27a76cf2-399f-473c-b6f7-bd5245f4c528",
+    "resumeFileName": "05_Karan_Exampuri_Weak.pdf",
+    "resumeHash": null,
+    "resumeText": "Karan Exampuri\n\nSoftware Engineer | Full Stack Developer\n\nRaipur, India | karan.exampuri@example.test | +91 00000 00005\n\nPROFESSIONAL SUMMARY\n\nPassionate and hardworking software engineer with 2 years of experience. Quick learner, team player, and eager to\nwork on Python, Django, FastAPI, Node.js, Kafka, Cassandra, MongoDB, PostgreSQL, Redis, Docker, Kubernetes,\nCI/CD, microservices and distributed systems.\n\nTECHNICAL SKILLS\n\nSkills: Python, Django, FastAPI, Node.js, Kafka, Cassandra, MongoDB, PostgreSQL, Redis, Docker, Kubernetes,\nJenkins, GitHub Actions, GitLab CI/CD, Microservices, Distributed Systems, System Design, REST APIs, React,\nHTML, CSS, Bootstrap, jQuery, WordPress, MS Excel\n\nSoft Skills: Communication, leadership, teamwork, time management\n\nWORK EXPERIENCE\n\nSoftware Developer | Webquill Digital Solutions\n\nRaipur | Oct 2023 – Present\n\n• \nWorking on websites for clients using React and WordPress.\n\n• \nFixed UI bugs and made pages responsive.\n\n• \nHelped the team with backend tasks when needed.\n\nWeb Development Intern | Nexorin Infotech\n\nRaipur | Jan 2023 – Jul 2023\n\n• \nMade landing pages using HTML, CSS and Bootstrap.\n\n• \nLearned Git and basic Python.\n\nPROJECTS\n\nShopping List App — Made a shopping list app using React and Firebase.\n\nTrain Times App — Used a timetable API to show trains for any station.\n\nEDUCATION\n\nBCA — Ashvara Technical University (affiliated college) | 2019 – 2022 | 64%\n\nCERTIFICATIONS\n\nPython for Everybody — Coursera\n\nDocker and Kubernetes — Udemy (in progress)",
+    "parsedResumeJson": {
+      "name": "Karan Exampuri",
+      "work_experience": [
+        {
+          "company": "Software Developer",
+          "role": "Webquill Digital Solutions",
+          "type": null,
+          "description": "Working on websites for clients using React and WordPress. Fixed UI bugs and made pages responsive. Helped the team with backend tasks when needed. Web Development Intern | Nexorin Infotech",
+          "location": "Raipur",
+          "start_date": "2023-10",
+          "end_date": "present",
+          "duration_months": 35
+        },
+        {
+          "company": "Web Development Intern",
+          "role": "Nexorin Infotech",
+          "type": "internship",
+          "description": "Made landing pages using HTML, CSS and Bootstrap. Learned Git and basic Python.",
+          "location": "Raipur",
+          "start_date": "2023-01",
+          "end_date": "2023-07",
+          "duration_months": 6
+        }
+      ],
+      "total_experience_years": 2,
+      "education": [
+        {
+          "degree": "BCA",
+          "institution": "Ashvara Technical University (affiliated college)",
+          "year": 2022,
+          "grade": "64%",
+          "start_year": 2019,
+          "end_year": 2022
+        }
+      ],
+      "skills": [
+        "Python",
+        "Django",
+        "FastAPI",
+        "Node.js",
+        "Kafka",
+        "Cassandra",
+        "MongoDB",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "GitHub Actions",
+        "GitLab CI/CD",
+        "Microservices",
+        "Distributed Systems",
+        "System Design",
+        "REST APIs",
+        "React",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "jQuery",
+        "WordPress",
+        "MS Excel",
+        "Communication",
+        "leadership",
+        "teamwork",
+        "time management"
+      ],
+      "certifications": [
+        "Python for Everybody — Coursera",
+        "Docker and Kubernetes — Udemy (in progress)"
+      ],
+      "projects": [
+        {
+          "name": "Shopping List App",
+          "description": "Made a shopping list app using React and Firebase.",
+          "technologies": [
+            "React",
+            "Firebase"
+          ]
+        },
+        {
+          "name": "Train Times App",
+          "description": "Used a timetable API to show trains for any station."
+        }
+      ],
+      "career_gaps_months": [
+        {
+          "after_role": "Nexorin Infotech @ Web Development Intern",
+          "before_role": "Webquill Digital Solutions @ Software Developer",
+          "gap_months": 3
+        }
+      ],
+      "education_to_career_gap_months": 7
+    },
+    "ingestionIntegrityJson": {
+      "hiddenTextFindings": []
+    },
+    "totalExperience": null,
+    "relevantExperience": null,
+    "atsScore": 0,
+    "atsBreakdown": "{\"technical\":{\"score\":0,\"mappingSummary\":\"Held back by one essential requirement: total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 2, below the required 7 — this counts every role, n…\",\"pros\":[\"Has hands-on front-end delivery experience building and fixing client-facing web pages. — “Working on websites for clients using React and WordPress.”\"],\"concerns\":[\"total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 2, below the required 7 — this counts every role, n…\",\"Missing: Designed and shipped production REST APIs. No role names a REST API or microservice the candidate designed and shipped; the only backend mention is helping with tasks when needed.\",\"Missing: Debugged and resolved production incidents. No role mentions on-call, incident response, or debugging live production systems; the only debugging described is front-end UI fixes.\"]},\"hr\":{\"score\":0,\"consistency\":\"No inconsistencies flagged in the parsed resume.\",\"educationGap\":\"No education gaps detected.\",\"careerGap\":\"3 month gap between Nexorin Infotech @ Web Development Intern and Webquill Digital Solutions @ Software Developer.\",\"pros\":[],\"concerns\":[\"Kafka, Cassandra, Redis and Kubernetes are listed as skills but no role or project connects any of them to a system or outcome.\",\"No role mentions on-call, incident response, or debugging live systems despite the senior-sounding software engineer framing.\"],\"mustHavePct\":0,\"flags\":[\"Kafka, Cassandra, Redis and Kubernetes are listed as skills but no role or project connects any of them to a system or outcome.\",\"No role mentions on-call, incident response, or debugging live systems despite the senior-sounding software engineer framing.\"],\"timeline\":{\"careerGaps\":[\"3-month gap between Nexorin Infotech @ Web Development Intern and Webquill Digital Solutions @ Software Developer\"],\"educationGaps\":[],\"ambiguities\":[]}},\"engine\":\"advanced\",\"p0Score\":0,\"band\":\"Reject\",\"p0Threshold\":75,\"scoreId\":\"dfa63b8f-cc0c-4b53-954e-1810b635671d\",\"mustHaves\":[{\"label\":\"Total_experience_years >= 7 (from the job's minimum experience field)\",\"status\":\"Not met\",\"quote\":\"total time worked across every role = 2, below the required 7 — this counts every role, not time in any particular discipline.\"}],\"keyPoints\":[\"Held back by one essential requirement: total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 2, below the required 7 — this counts every role, n…\",\"Must-haves: 0 of 1 met. The one not met is Total_experience_years >= 7 (from the job's minimum experience field).\",\"Experience: 2 years against 7 required — short by 5, below the stated bar but not disqualifying on its own.\",\"Skill checks: 0 of 5 evidenced. Not evidenced: Designed and shipped production REST APIs; Kafka or streaming in production; Containerized and shipped on Kubernetes.\",\"Worth knowing: Kafka, Cassandra, Redis and Kubernetes are listed as skills but no role or project connects any of them to a system or outcome. No role mentions on-call, incident response, or debugging live systems despite the senior-sounding software engineer framing. 3-month gap between Nexorin Infotech @ Web Development Intern and Webquill Digital Solutions @ Software Developer.\"],\"recruiterRead\":{\"ownershipArc\":\"Two years total, and the current role at Webquill Digital Solutions is client websites in React and WordPress plus UI bug fixes, with backend work only 'when needed' — no system, service or team owned.\",\"domainProximity\":\"Far from this role: the day-to-day is front-end and WordPress client sites, and the distributed-systems stack appears only in a self-described skills list, not in any work described.\",\"craftSignals\":\"Nothing here shows a production backend service, REST API, Kafka pipeline, datastore selection or Kubernetes operation — Kafka, Cassandra, MongoDB, PostgreSQL, Docker and Kubernetes are listed as skills with no project or job attached.\",\"experienceProfile\":\"Hands-on junior work at two small Raipur shops, a six-month internship followed by roughly two years as a software developer; company type and scale are not stated.\",\"trajectory\":\"Flat so far — intern to software developer, with the current role still front-end and WordPress rather than a widening of backend scope.\",\"hmFlag\":\"The resume claims two years of experience against a role asking for seven to ten, and the listed distributed-systems stack has no supporting work history behind it.\",\"redFlagNotes\":\"Skills list reads as aspirational rather than evidenced — Kafka, Cassandra, Kubernetes and CI/CD appear nowhere in the work bullets; 'Docker and Kubernetes' certification is marked in progress.\"}}",
+    "matchedSkills": [
+      "Python",
+      "Django",
+      "Fastapi",
+      "Rest APIs",
+      "Microservices",
+      "Kafka",
+      "Cassandra",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Distributed Systems",
+      "Node.js"
+    ],
+    "missingSkills": [],
+    "aiSummary": "Below the bar — 0 of 1 must-haves evidenced — Has hands-on front-end delivery experience building and fixing client-facing web pages.",
+    "status": "ats_reviewed",
+    "pipelineStage": "shortlist",
+    "screeningMode": "deferred",
+    "createdAt": "2026-09-29T02:16:26.412"
+  },
+  "score": {
+    "id": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+    "applicationId": "4740b491-0a66-40c3-bb37-2daf32f9dc1a",
+    "rubricVersionId": "72ceb942-f2d9-4756-9789-3a07563b3157",
+    "screeningRunId": null,
+    "classification": "Reject",
+    "overallScore": 0,
+    "p0Score": 0,
+    "baselinePass": false,
+    "confidence": "low",
+    "needsHumanReview": false,
+    "reasoning": "Server hard-filter gate: candidate explicitly failed a hard baseline filter. Neither baseline check is a hard filter (both reject_if_missing: false), so baseline_pass is true and the candidate cannot be rejected on a filter; YoE = 2 years (from verifiable_fields) against a 7-10 year target. Both baseline checks fail on evidence: no named production REST API or microservice is owned, and no role mentions on-call, incident response, or live-system debugging. P0 evidence is absent — the work is React/WordPress client sites and UI bug fixes, with Kafka, Cassandra, Kubernetes and Redis appearing only in the skills list, placing this well below the 50-point calibration floor.",
+    "summaryJson": {
+      "score": 0,
+      "verdictLabel": "Below the bar",
+      "coveragePercent": 100,
+      "reason": "Held back by one essential requirement: total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 2, below the required 7 — this counts every role, n…",
+      "keyPoints": [
+        "Held back by one essential requirement: total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 2, below the required 7 — this counts every role, n…",
+        "Must-haves: 0 of 1 met. The one not met is Total_experience_years >= 7 (from the job's minimum experience field).",
+        "Experience: 2 years against 7 required — short by 5, below the stated bar but not disqualifying on its own.",
+        "Skill checks: 0 of 5 evidenced. Not evidenced: Designed and shipped production REST APIs; Kafka or streaming in production; Containerized and shipped on Kubernetes.",
+        "Worth knowing: Kafka, Cassandra, Redis and Kubernetes are listed as skills but no role or project connects any of them to a system or outcome. No role mentions on-call, incident response, or debugging live systems despite the senior-sounding software engineer framing. 3-month gap between Nexorin Infotech @ Web Development Intern and Webquill Digital Solutions @ Software Developer."
+      ],
+      "headline": "Karan Exampuri: below the bar — 0 of 1 must-haves evidenced.",
+      "provisionalVerdict": "Below the bar",
+      "confidenceLabel": "Low confidence",
+      "oneLine": "Below the bar — 0 of 1 must-haves evidenced — Has hands-on front-end delivery experience building and fixing client-facing web pages.",
+      "whyStrong": [
+        "Has hands-on front-end delivery experience building and fixing client-facing web pages. — “Working on websites for clients using React and WordPress.”"
+      ],
+      "whyCautious": [
+        "total_experience_years >= 7 (from the job's minimum experience field) — total time worked across every role = 2, below the required 7 — this counts every role, n…",
+        "Missing: Designed and shipped production REST APIs. No role names a REST API or microservice the candidate designed and shipped; the only backend mention is helping with tasks when needed.",
+        "Missing: Debugged and resolved production incidents. No role mentions on-call, incident response, or debugging live production systems; the only debugging described is front-end UI fixes."
+      ],
+      "mustHaves": [
+        {
+          "label": "Total_experience_years >= 7 (from the job's minimum experience field)",
+          "status": "Not met",
+          "quote": "total time worked across every role = 2, below the required 7 — this counts every role, not time in any particular discipline."
+        }
+      ],
+      "reviewNeeded": [
+        "Automatically rejected: a computed requirement failed (for example years of experience), full coverage, no edge-case flags, and a wide rather than narrow miss — this did not need a human to confirm i…"
+      ],
+      "contributions": [
+        {
+          "ruleId": "P1-work-experience-shows-the-9283d2",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural decisions, absorbed the failures, and impro…",
+          "kind": "Differentiator",
+          "status": "Not met",
+          "weight": 26,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Working on websites for clients using React and WordPress.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P2-work-experience-describes-a-88dfbc",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput ceiling, or latency — where the tradeoffs wer…",
+          "kind": "Differentiator",
+          "status": "Not met",
+          "weight": 22,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Made a shopping list app using React and Firebase.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P3-work-experience-shows-a-833b65",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to shaping what gets built — drove architectural d…",
+          "kind": "Differentiator",
+          "status": "Not met",
+          "weight": 15,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Learned Git and basic Python.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "P4-work-experience-shows-the-c75c8f",
+          "verificationLevel": "unchecked",
+          "evaluator": "model",
+          "requirement": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review rigor, design guidance, or setting patterns…",
+          "kind": "Differentiator",
+          "status": "Not met",
+          "weight": 11,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "",
+          "verification": "Too short to check",
+          "computed": false
+        },
+        {
+          "ruleId": "R2-work-experience-contains-at-bc5ff4",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that ran in production, with the service or API na…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 6,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Helped the team with backend tasks when needed.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        },
+        {
+          "ruleId": "R1-work-experience-shows-the-6c9b37",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience shows the candidate has held hands-on backend/software engineering roles producing production backend code as their own professional output, wi…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 5,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "total time worked across every role = 2, below the 7–10 band — this counts every role, not time in any particular discipline.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R4-work-experience-or-projects-223652",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience or projects describes building event-driven systems with Kafka or an equivalent streaming platform (Pulsar, Kinesis, RabbitMQ, NATS) for real-t…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 5,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Kafka / Pulsar / Kinesis / RabbitMQ / NATS appears only in the skills list; no work_experience entry describes doing it.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R5-work-experience-contains-at-de8072",
+          "verificationLevel": "computed",
+          "evaluator": "deterministic",
+          "requirement": "work_experience contains at least one role where the candidate containerized applications with Docker and deployed or operated them on Kubernetes, with CI/CD p…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 5,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Docker / Kubernetes appears only in the skills list; no work_experience entry describes doing it.",
+          "verification": "Calculated from the dates and fields on the resume",
+          "computed": true
+        },
+        {
+          "ruleId": "R6-work-experience-contains-at-290b24",
+          "verificationLevel": "exact",
+          "evaluator": "model",
+          "requirement": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call rotation, incident response, debugging live…",
+          "kind": "Essential",
+          "status": "Not met",
+          "weight": 5,
+          "pointsEarned": 0,
+          "counted": true,
+          "quote": "Fixed UI bugs and made pages responsive.",
+          "verification": "Quoted from the resume",
+          "computed": false
+        }
+      ],
+      "undecided": [],
+      "scoreBasis": {
+        "realized": 0,
+        "evaluated": 0,
+        "redFlagPenalty": 16,
+        "evaluatedWeight": 100,
+        "totalWeight": 100
+      },
+      "modelVsComputed": {
+        "computed": 0,
+        "modelClaimed": 8,
+        "difference": -8,
+        "classificationChanged": true
+      },
+      "redFlags": [
+        {
+          "note": "Kafka, Cassandra, Redis and Kubernetes are listed as skills but no role or project connects any of them to a system or outcome.",
+          "quote": "Skills: Python, Django, FastAPI, Node.js, Kafka, Cassandra, MongoDB, PostgreSQL, Redis, Docker, Kubernetes, … Helped the team with backend tasks when needed.",
+          "verification": "Quoted from the resume"
+        },
+        {
+          "note": "No role mentions on-call, incident response, or debugging live systems despite the senior-sounding software engineer framing.",
+          "quote": "Fixed UI bugs and made pages responsive.",
+          "verification": "Quoted from the resume"
+        }
+      ],
+      "dropped": {
+        "strengths": 0,
+        "redFlags": 0,
+        "evidenceCards": 1
+      }
+    },
+    "resumeQualityJson": {
+      "score": 80,
+      "blocking": [],
+      "scoreable": true,
+      "wordCount": 218,
+      "ambiguities": [],
+      "documentTooThin": false,
+      "populatedFields": 5,
+      "textExtractable": true,
+      "missingCriticalFields": []
+    },
+    "integrityJson": [],
+    "lensDegraded": false,
+    "lensJson": {
+      "hm_flag": "The resume claims two years of experience against a role asking for seven to ten, and the listed distributed-systems stack has no supporting work history behind it.",
+      "file_name": "resume.pdf",
+      "trajectory": "Flat so far — intern to software developer, with the current role still front-end and WordPress rather than a widening of backend scope.",
+      "craft_signals": "Nothing here shows a production backend service, REST API, Kafka pipeline, datastore selection or Kubernetes operation — Kafka, Cassandra, MongoDB, PostgreSQL, Docker and Kubernetes are listed as skills with no project or job attached.",
+      "ownership_arc": "Two years total, and the current role at Webquill Digital Solutions is client websites in React and WordPress plus UI bug fixes, with backend work only 'when needed' — no system, service or team owned.",
+      "red_flag_notes": "Skills list reads as aspirational rather than evidenced — Kafka, Cassandra, Kubernetes and CI/CD appear nowhere in the work bullets; 'Docker and Kubernetes' certification is marked in progress.",
+      "domain_proximity": "Far from this role: the day-to-day is front-end and WordPress client sites, and the distributed-systems stack appears only in a self-described skills list, not in any work described.",
+      "experience_profile": "Hands-on junior work at two small Raipur shops, a six-month internship followed by roughly two years as a software developer; company type and scale are not stated."
+    },
+    "modelInfo": {
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "latency_ms": 4708
+    },
+    "evidenceCoverage": 1,
+    "verifiedQuoteRate": 1,
+    "coverageLimited": false,
+    "scoreMetricsJson": {
+      "coverage": 1,
+      "per_rule": [
+        {
+          "earned": 0,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R1-work-experience-shows-the-6c9b37",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 6,
+          "counted": true,
+          "rule_id": "R2-work-experience-contains-at-bc5ff4",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R4-work-experience-or-projects-223652",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R5-work-experience-contains-at-de8072",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 5,
+          "counted": true,
+          "rule_id": "R6-work-experience-contains-at-290b24",
+          "verdict": "fail",
+          "rule_type": "baseline"
+        },
+        {
+          "earned": 0,
+          "weight": 26,
+          "counted": true,
+          "rule_id": "P1-work-experience-shows-the-9283d2",
+          "verdict": "fail",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 0,
+          "weight": 22,
+          "counted": true,
+          "rule_id": "P2-work-experience-describes-a-88dfbc",
+          "verdict": "fail",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 0,
+          "weight": 15,
+          "counted": true,
+          "rule_id": "P3-work-experience-shows-a-833b65",
+          "verdict": "fail",
+          "rule_type": "p0"
+        },
+        {
+          "earned": 0,
+          "weight": 11,
+          "counted": true,
+          "rule_id": "P4-work-experience-shows-the-c75c8f",
+          "verdict": "fail",
+          "rule_type": "p0"
+        }
+      ],
+      "red_flags": [
+        {
+          "note": "Kafka, Cassandra, Redis and Kubernetes are listed as skills but no role or project connects any of them to a system or outcome.",
+          "rule_id": "RF2-skills-lists-kafka-kubernetes-e6961b",
+          "score_penalty": 8,
+          "verification_level": "multi"
+        },
+        {
+          "note": "No role mentions on-call, incident response, or debugging live systems despite the senior-sounding software engineer framing.",
+          "rule_id": "RF4-no-role-in-work-e4d9ec",
+          "score_penalty": 8,
+          "verification_level": "exact"
+        }
+      ],
+      "cap_reason": "hard_requirement_failed",
+      "thresholds": {
+        "graded": true,
+        "min_coverage": 0.6,
+        "p0_threshold": 75,
+        "must_have_credit_floor": 0.6667
+      },
+      "total_weight": 100,
+      "quotes_checked": 5,
+      "realized_score": 0,
+      "evaluated_score": 0,
+      "quotes_verified": 5,
+      "coverage_limited": false,
+      "evaluated_weight": 100,
+      "must_have_credit": 0,
+      "must_have_weight": 26,
+      "red_flag_penalty": 16,
+      "red_flags_dropped": 0,
+      "verified_quote_rate": 1,
+      "must_have_credit_floor": 0.6667,
+      "must_have_floor_missed": true,
+      "stated_must_have_missed": false,
+      "failed_stated_must_haves": [],
+      "must_have_evaluated_weight": 26
+    },
+    "modelReportedJson": {
+      "p0Score": 5,
+      "confidence": null,
+      "overallScore": 8,
+      "classification": "Baseline"
+    },
+    "capReason": "hard_requirement_failed",
+    "mustHaveCredit": 0,
+    "mustHaveWeight": 26,
+    "mustHaveEvaluatedWeight": 26,
+    "gateJson": {
+      "ceiling": "Reject",
+      "coverage": {
+        "ratio": 1,
+        "total": 1,
+        "proven": 1,
+        "unproven": 0,
+        "forced_review": false,
+        "structurally_unprovable": false
+      }
+    },
+    "edgeCaseFlags": [],
+    "secondOpinionJson": {
+      "ran": true,
+      "mode": "conditional",
+      "agreed": true,
+      "reason": "first pass was low confidence",
+      "samples": 3,
+      "outvoted": [],
+      "softened": [],
+      "disagreements": [],
+      "rules_compared": 10,
+      "rules_outvoted": 0,
+      "rules_softened": 0,
+      "samples_failed": 0,
+      "classifications": [
+        "Reject",
+        "Reject",
+        "Reject"
+      ],
+      "rules_disagreed": 0,
+      "first_classification": "Reject",
+      "second_classification": "Reject"
+    },
+    "promptHash": "15f9f3ed9eca02f6",
+    "promptTokens": 11097,
+    "reviewedById": null,
+    "reviewedAt": null,
+    "reviewNote": null,
+    "createdAt": "2026-09-29T02:16:38.324",
+    "updatedAt": "2026-09-29T02:16:38.324",
+    "resumeHash": "c5ab6cc1338fa036c066d84aca28b8239970ef51102514338bc869d553ea7be1"
+  },
+  "evidence": [
+    {
+      "id": "0d5b2d81-3289-4397-a7ab-2d98e4cc2631",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "HF-MIN-YEARS-7",
+      "verdict": "fail",
+      "evidenceQuote": "total time worked across every role = 2, below the required 7 — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:min_years",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "3cfd01c4-a02a-4538-986d-116ac078e87e",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "P1-work-experience-shows-the-9283d2",
+      "verdict": "fail",
+      "evidenceQuote": "Working on websites for clients using React and WordPress.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate owned a high-throughput, low-latency system end-to-end — made the architectural...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "7927ff49-113c-4d9d-9591-daf8b9338fd8",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "P2-work-experience-describes-a-88dfbc",
+      "verdict": "fail",
+      "evidenceQuote": "Made a shopping list app using React and Firebase.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience describes a genuinely hard distributed systems problem — consistency, fault tolerance, throughput...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "b3392447-551a-4da6-baa4-69d18c4b98fb",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "P3-work-experience-shows-a-833b65",
+      "verdict": "fail",
+      "evidenceQuote": "Learned Git and basic Python.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows a clear inflection point where the candidate's scope grew from executing assigned work to...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "48fc94e1-b324-45de-9736-108f59564b24",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "P4-work-experience-shows-the-c75c8f",
+      "verdict": "fail",
+      "evidenceQuote": "leadership",
+      "quoteVerified": null,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience shows the candidate mentored engineers and raised the technical bar of a team — through code review...",
+      "confidence": "low",
+      "verificationLevel": "unchecked",
+      "evaluator": "model",
+      "reviewReasons": [
+        "unchecked_fail"
+      ]
+    },
+    {
+      "id": "68426253-fab0-40ac-88c3-0e591041fba4",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "R1-work-experience-shows-the-6c9b37",
+      "verdict": "fail",
+      "evidenceQuote": "total time worked across every role = 2, below the 7–10 band — this counts every role, not time in any particular discipline.",
+      "quoteVerified": null,
+      "sourceField": "total_experience_years",
+      "reasonCode": "deterministic:range",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "da85627b-147a-4b40-b04b-d4fb40a30b19",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "R2-work-experience-contains-at-bc5ff4",
+      "verdict": "fail",
+      "evidenceQuote": "Helped the team with backend tasks when needed.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role where the candidate designed and built REST APIs or microservices that...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    },
+    {
+      "id": "01757275-7cca-4ec6-9092-86b384be6a69",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "R4-work-experience-or-projects-223652",
+      "verdict": "fail",
+      "evidenceQuote": "Kafka / Pulsar / Kinesis / RabbitMQ / NATS appears only in the skills list; no work_experience entry describes doing it.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "2c3e7057-c6d7-4c61-86b6-503946212b0c",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "R5-work-experience-contains-at-de8072",
+      "verdict": "fail",
+      "evidenceQuote": "Docker / Kubernetes appears only in the skills list; no work_experience entry describes doing it.",
+      "quoteVerified": null,
+      "sourceField": null,
+      "reasonCode": "deterministic:corroborated",
+      "confidence": "high",
+      "verificationLevel": "computed",
+      "evaluator": "deterministic",
+      "reviewReasons": null
+    },
+    {
+      "id": "2dd29d7b-b05f-4713-8cf8-ebde13705782",
+      "candidateScoreId": "dfa63b8f-cc0c-4b53-954e-1810b635671d",
+      "ruleId": "R6-work-experience-contains-at-290b24",
+      "verdict": "fail",
+      "evidenceQuote": "Fixed UI bugs and made pages responsive.",
+      "quoteVerified": true,
+      "sourceField": "work_experience",
+      "reasonCode": "work_experience contains at least one role with explicit evidence of production operations responsibility — on-call...",
+      "confidence": "medium",
+      "verificationLevel": "exact",
+      "evaluator": "model",
+      "reviewReasons": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "role": "Senior Backend Engineer, Payments Reconciliation",
+  "role_type": "engineering",
+  "role_context": {
+    "seniority_level": "senior",
+    "archetype": "operator",
+    "people_management": false,
+    "org_stage": "unknown",
+    "domain_constraints": "Money movement: payments, banking, lending, brokerage, accounting or similar. Settlement and reconciliation, not consuming a payments API."
+  },
+  "one_liner": "Someone who has run a production backend service where money had to balance, was the person who diagnosed the break and decided the fix, and would take over a fragile reconciliation platform and make it dependable rather than ask to rebuild it.",
+  "baseline_signals": [
+    "Has 4+ years building and operating production backend services.",
+    "Work shows evidence of backend services with real users, real load and real consequences when they broke, operated as well as built, not prototypes or internal tools that nobody depended on.",
+    "Background shows direct work in a money-movement domain (payments, banking, lending, brokerage, accounting or similar) on the side that holds the ledger, settlement or reconciliation, not only integrating a payments API such as Stripe or Razorpay into a product.",
+    "Work shows evidence of Postgres or MySQL at production scale: schema design, query optimisation, transaction isolation, or debugging data integrity problems under load.",
+    "Experience demonstrates owning a system: handled the incident, diagnosed the root cause and decided the fix, not closing tickets against a system somebody else was responsible for.",
+    "Has built production backend services in a typed or enterprise backend language: Go, Java, Kotlin, C#, or Node.js with TypeScript."
+  ],
+  "p0_signals": [
+    "Has owned a reconciliation, settlement or ledger service end to end: its design, deployment, monitoring, incident response and what it should do next.",
+    "Track record reflects measurable improvement of a money system, such as a higher match rate, fewer manual interventions or fewer breaks.",
+    "Has designed for correctness under failure in a transactional system: idempotent retries, exactly-once handling where it matters, or an audit trail that stood up to review.",
+    "Nice to have — Has run event streaming (Kafka, Pulsar or similar) in a transactional context, worked under an audit regime (PCI-DSS, RBI guidelines, SOX or external financial audit), or migrated a datastore without downtime."
+  ],
+  "red_flags": [
+    { "flag": "The payments work described is integrating a provider's API (Stripe, Razorpay or similar) into a product, with no ledger, settlement or reconciliation work.", "risk_type": "domain_mismatch" },
+    { "flag": "The skills section lists payments, Kafka or database technologies that no role description uses.", "risk_type": "skills_unsupported" },
+    { "flag": "Every role is frontend, mobile, data science or machine learning work.", "risk_type": "domain_mismatch" },
+    { "flag": "The title claims senior or lead scope while the role's own lines describe assisting others or closing assigned tickets.", "risk_type": "seniority_mismatch" }
+  ],
+  "jd_quality_score": 9,
+  "vague_requirements": ["someone has to care", "\"close enough\" is not a valid answer"],
+  "inferred_not_explicit": false,
+  "conflicting_requirements": [],
+  "gap_questions": [
+    {
+      "question": "Does experience with ledgers or reconciliation outside payments, such as lending or insurance, count in full?",
+      "options": ["Counts in full", "Counts in part", "Payments or banking only"],
+      "impacts": "baseline",
+      "field_target": "baseline_signals"
+    },
+    {
+      "question": "Must the candidate have carried a pager for a production system before?",
+      "options": ["Required", "Preferred", "Not required"],
+      "impacts": "baseline",
+      "field_target": "baseline_signals"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "ownership_arc": "They owned a merchant settlement service end to end for over two years, carrying the pager through two P1 outages. They now own settlement file ingestion service, including its Postgres schema and on-call rotation.",
+ "domain_proximity": "All four roles sit on the money-holding side: settlement services, a wallet ledger posting service and reconciliation matching. Transaction volumes and company scale are not stated.",
+ "craft_signals": "They rebuilt a reconciliation matching job in Go, cutting manual intervention from 5% to 1.2%, and built a wallet ledger posting service in Java, taking duplicate-credit incidents through to root cause.",
+ "experience_profile": "Hands-on backend engineer with about 5.3 years across four employers: over two years at the first, ten months at each of the next two, and in the current role since September 2025.",
+ "trajectory": "The title has stayed Backend Engineer throughout, while the work moved across settlement, reconciliation matching, ledger posting and settlement file ingestion. Ownership of a live service appears in both the first and current roles.",
+ "hm_flag": "Ask how they resolved the duplicate-credit incidents: what the root cause was, who decided the fix, and what stopped a repeat. The resume says they reached root cause but does not describe the remedy."
+}
